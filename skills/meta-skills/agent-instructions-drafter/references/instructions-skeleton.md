@@ -70,7 +70,7 @@ Section 7, When unsure
 
 One line per skill in a menu agent, one line per stage in a pipeline agent. Shape: trigger phrases first, skill name last, negative scope when a sibling exists.
 
-"Review, check, lint or validate a skill file: use skill-file-reviewer. Not for writing an agent's instructions; that is agent-instructions-drafter."
+"Write, draft or tidy the minutes of a meeting: use meeting-minutes-writer. Not for action items, task lists or follow-up emails alone; that is transcript-to-actions."
 
 When the cap forces grouping, one line per group: "Anything about <area> (<phrases>): one of <skill-a>, <skill-b>, <skill-c>; pick by the artefact the user names, and ask if two fit."
 
