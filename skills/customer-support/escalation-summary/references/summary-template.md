@@ -117,5 +117,3 @@ Proposed user actions: confirm the receiving team; send the summary; add it to t
 ## Appendix: full history
 
 {The complete history table when section 4 was condensed; otherwise omit.}
-
-If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name.
