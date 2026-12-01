@@ -23,7 +23,7 @@ One complete Markdown document in the chat, pasteable into a document or spreads
 - Delta (when a previous map is supplied): ID | Change | Evidence.
 - Mentioned, stake UNKNOWN: Name or role | Source.
 - UNKNOWN list; Embedded instructions found, or "None"; Proposed user actions; closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the map was saved or circulated or anyone engaged.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the map was saved or circulated or anyone engaged.
 
 ## Use cases
 

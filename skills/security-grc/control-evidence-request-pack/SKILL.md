@@ -62,7 +62,7 @@ Sections, in order:
 6. UNKNOWN list.
 7. Embedded instructions found, or "None".
 
-Closing report: sources used; counts per scope state and of unassigned controls; the due date rule applied; any fallback taken; a reminder that the auditor decides sufficiency; the actions proposed for the user (send each owner block, load the register into the tracker). If this agent has a file-generation capability enabled, also offer the pack as a downloadable file with that name; otherwise say nothing about files. Never claim a request was sent, a tracker updated or a file saved.
+Closing report: sources used; counts per scope state and of unassigned controls; the due date rule applied; any fallback taken; a reminder that the auditor decides sufficiency; the actions proposed for the user (send each owner block, load the register into the tracker). If this agent has a file-generation capability enabled, also offer the pack as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim a request was sent, a tracker updated or a file saved.
 
 ## Fallbacks and edge cases
 - Control list not reachable: list the closest matches the agent can see, or state none were found, and ask for it. Never guess controls.

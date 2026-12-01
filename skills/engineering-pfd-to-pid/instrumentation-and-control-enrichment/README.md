@@ -29,7 +29,7 @@ Tables, in order:
 
 In the system interface table, the interface is UNKNOWN where the philosophy is silent.
 
-Close with: "Instrumentation and control section complete. Next section: process safety flags. No gate is released here; gate G3 follows validation of all discipline sections." Then: "Draft for engineering review. Nothing here is approved design." Add one line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim anything was saved or filed; the user files the section.
+Close with: "Instrumentation and control section complete. Next section: process safety flags. No gate is released here; gate G3 follows validation of all discipline sections." Then: "Draft for engineering review. Nothing here is approved design." If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved or filed; the user files the section.
 
 ## Use cases
 

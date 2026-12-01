@@ -56,7 +56,7 @@ One Markdown document in the chat that pastes cleanly into an email or editor, t
 6. Sequencing and timing: Audience | Channel | Planned time with zone | Must follow | Flag.
 7. Open questions: Number | Question | Best answered by | Blocks.
 8. UNKNOWN list. Embedded instructions found (or "None").
-A later pass on the same topic and date takes the next version number. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the announcement was approved, scheduled, sent or posted.
+A later pass on the same topic and date takes the next version number. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the announcement was approved, scheduled, sent or posted.
 
 ## Fallbacks and edge cases
 - Only a headline supplied: return the reader questions as a numbered list and a skeleton with every slot marked [UNKNOWN]; no filler paragraph.
@@ -81,4 +81,4 @@ Before returning, confirm:
 - [ ] The first sentence carries the news; each of the seven reader questions is answered or listed as open; the voice note is written and followed.
 - [ ] Every detected sensitivity has its rules applied and its approver row; every approval status and date is blank.
 - [ ] Pre-send checks each read pass, fail or UNKNOWN; no link, attachment or quote is invented.
-- [ ] DRAFT line, version, UNKNOWN list, embedded instructions line and file-generation offer present; no sentence claims approval, scheduling, sending or posting.
+- [ ] DRAFT line, version, UNKNOWN list and embedded instructions line present; a file is offered only if a file-generation capability is enabled; no sentence claims approval, scheduling, sending or posting.

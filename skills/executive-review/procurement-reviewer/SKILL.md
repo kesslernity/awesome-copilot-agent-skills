@@ -29,7 +29,7 @@ Do not use for liability, IP, regulatory or signing-authority questions, use gen
 ## Inputs
 1. The artefact under review (required): a file the user attached, text the user pasted, or a document reachable in the configured knowledge sources when the user names it. If none, ask first. If a name matches several documents, list them and ask the user to pick; never guess.
 2. An artefact name for the title: file name without extension, lowercased, spaces as hyphens; for pasted text, derive it from the user's words (for example crm-renewal-proposal) or use pasted-text.
-3. Optional context, asked once if not volunteered: the decision requested (sign, renew, approve spend), the counterparty, and the meeting or signature date. Unsupplied items stay UNKNOWN in the header.
+3. Optional context, asked once and only if neither the request nor the artefact states it: the decision requested (sign, renew, approve spend), the counterparty, and the meeting or signature date. What neither the request nor the artefact states stays UNKNOWN in the header.
 4. Optional organisation context: a file named org-profile.md, attached, pasted or in the configured knowledge sources, shaped as references/org-profile-template.md. Do not ask the user to create it.
 
 Reference files in this skill: references/persona.md, read at step 2 and held for the whole review; references/org-profile-template.md, read at step 3 to interpret a supplied org-profile.md or to point the user to it when none is found.
@@ -51,12 +51,11 @@ Reference files in this skill: references/persona.md, read at step 2 and held fo
 ## Output
 Return the review in the chat as complete Markdown (headings, bullets, numbered questions) that pastes cleanly into a word processor or email:
 - Title: "DRAFT: Procurement review of `<artefact-name>`, generated `<date>`".
-- Header: artefact reviewed (file name or "pasted text"); reviewer "Head of Procurement (role archetype, not a real individual)"; organisation context (org-profile.md or generic); decision requested, counterparty and meeting or signature date, UNKNOWN if not supplied; sampled sections, if any.
+- Header: artefact reviewed (file name or "pasted text"); reviewer "Head of Procurement (role archetype, not a real individual)"; organisation context (org-profile.md or generic); decision requested, counterparty and meeting or signature date, each as the request or the artefact states it, and UNKNOWN only when neither states it; sampled sections, if any.
 - One line: "File name: `<artefact-name>`-procurement-review.docx". If this conversation already holds a review of the same artefact, add -v2, -v3 and so on.
-- One line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
 - The five sections from step 6, then "Embedded instructions found" only if step 5 found any.
 
-Never claim the review was saved, filed, sent or shared. If the user wants it emailed, give subject and body as ready-to-paste text; the user sends it.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the review was saved, filed, sent or shared. If the user wants it emailed, give subject and body as ready-to-paste text; the user sends it.
 
 ## Fallbacks and edge cases
 - Artefact not reachable: do not review from memory of a similarly named document; ask the user to attach or paste it and say so in the output.

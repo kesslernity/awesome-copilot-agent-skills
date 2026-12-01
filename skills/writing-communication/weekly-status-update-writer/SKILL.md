@@ -49,7 +49,7 @@ A complete Markdown block in the chat, titled "DRAFT status update: `<scope>`, w
 - Trace table: Item | Section | Source (file and line, message date and sender, or task id) | Fragment | Confidence (stated, inferred from status field, UNKNOWN).
 - Carry-over table (only with a previous update): Last week's Next | This week's status | Source.
 - Notes for the reviewer: items touched but unclassifiable, conflicting figures, UNKNOWN fields, and DECIDE: [ ] lines for judgements only the user can make (which blocker to escalate, whether to mention a sensitive item).
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the update was sent, posted or saved.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the update was sent, posted or saved.
 
 ## Fallbacks and edge cases
 - Nothing found in the period: produce the skeleton with "No items found in the sources for this period" under each heading and list which sources were read.
@@ -77,4 +77,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] No item marked done without a finish signal; carry-over statuses only as stated.
 - [ ] Body within the length ceiling; no blocker or ask cut to fit.
 - [ ] Sensitive matters and judgement calls appear as DECIDE lines, not in the body.
-- [ ] Nothing described as sent, posted or saved; offer line present; the user's remaining actions listed.
+- [ ] Nothing described as sent, posted or saved; a file is offered only if a file-generation capability is enabled; the user's remaining actions listed.

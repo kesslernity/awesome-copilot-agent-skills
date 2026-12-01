@@ -57,7 +57,7 @@ One complete Markdown document in the chat, headed by the title, first line "DRA
 - Buyer sheets: one per buyer (per requester when the buyer column is missing), Q-IDs in reading order.
 - Checks not run: Pattern | Missing column or input.
 - UNKNOWN list, Embedded instructions found (or "None"), closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, sent, blocked, held or released.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, sent, blocked, held or released.
 
 ## Fallbacks and edge cases
 - Invoice or payment extract only: state in the first line and in Scope that the source is not a PO extract; offer a column map first; P1, P3 and P6 assume PO rows and go under Checks not run with "not a PO extract"; run the remaining patterns only where the map supplies their columns.
@@ -87,4 +87,4 @@ Before the closing report, confirm every item; fix anything unchecked first.
 - [ ] Overlapping observations on the same POs merged into one row.
 - [ ] No word or phrase from the Rules forbidden list (fraud through appears to be hiding), score, rating or severity rank anywhere, including the first line.
 - [ ] Unparseable rows and unreachable sources in the UNKNOWN list, not dropped.
-- [ ] Title, first-line notice, offer line and the user's actions present; nothing claimed as saved, sent, blocked or released.
+- [ ] Title, first-line notice and the user's actions present; a file is offered only if a file-generation capability is enabled; nothing claimed as saved, sent, blocked or released.

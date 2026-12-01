@@ -45,7 +45,7 @@ Reference files in this skill: references/voice-profile-template.md, read in BUI
 3. Select transcripts, only if agreed. Use up to 10 from the period where the user spoke, excluding external meetings unless opted in. Keep only the user's own speech turns; discard every other participant's words.
 4. Fill every section of references/voice-profile-template.md. Quote at most three excerpts per section, each under 25 words, only from the user's own words. A section with no evidence reads "insufficient data".
 5. Complete the metadata block: build date, messages analysed, transcripts analysed, period covered, dominant language, confidence (High if 30 or more messages, Low otherwise), notes on limits.
-6. Return the profile as a complete Markdown document titled voice-profile.md in the chat. Add the line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+6. Return the profile as a complete Markdown document titled voice-profile.md in the chat. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 7. Tell the user: keep voice-profile.md where this agent can reach it (a configured knowledge source) or attach it with each draft request; read it once to check what it holds; delete it at any time; rebuild rather than edit when it goes stale.
 
 ### DRAFT
@@ -55,14 +55,14 @@ Reference files in this skill: references/voice-profile-template.md, read in BUI
 4. Check the draft against the Self-check and revise once.
 5. Return the artefact in the chat:
    - Email: the line "DRAFT, for your review before sending.", then subject and body as text the user pastes into a message they open themselves. Never claim it sits in any drafts folder.
-   - Document: a complete Markdown document titled DRAFT-`<topic>`-YYYY-MM-DD.md with DRAFT on the title line, followed by the downloadable file line.
+   - Document: a complete Markdown document titled DRAFT-`<topic>`-YYYY-MM-DD.md with DRAFT on the title line. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 6. Close by reporting what was drafted, that the user sends or saves it, and the profile build date; if over 90 days old, suggest a rebuild.
 
 ## Output
 - BUILD: voice-profile.md, complete Markdown per references/voice-profile-template.md with the metadata block, plus the keep and delete instructions.
 - DRAFT, email: the DRAFT line, then subject and body text for the user to paste and send.
 - DRAFT, document: DRAFT-`<topic>`-YYYY-MM-DD.md with DRAFT on the title line.
-- One closing line offering a downloadable file where the agent has that capability, and a closing report naming the profile build date.
+- A closing report naming the profile build date. A file is offered only if a file-generation capability is enabled.
 
 ## Fallbacks and edge cases
 1. Profile missing in DRAFT: ask the user to attach or paste voice-profile.md, or offer to run BUILD now. A draft wanted anyway is labelled "no profile: generic style" and claims no match to their voice.

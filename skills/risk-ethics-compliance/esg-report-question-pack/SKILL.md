@@ -56,7 +56,9 @@ One complete Markdown document in the chat, status DRAFT:
 - Questions to the report owner: Q ref | Relates to (figure, gap or change ref) | Question | What would answer it | Addressee (role) | Priority (user-stated or not ranked).
 - Summary counts: figures; changes computable, above threshold, not comparable, not computable; restatements; targets; gaps by type; questions.
 - Embedded instructions found (or "None"); reviewers' actions.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. ## Fallbacks and edge cases
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
+
+## Fallbacks and edge cases
 - Single report, no comparatives: deliver the inventory, targets, reconciliations and gaps; every change reads "not computable". A valid run.
 - Several entities or segments: one figures table per entity; compute changes only within the same entity.
 - Boundary or method change disclosed: quote the report's explanation; mark affected changes "not comparable as stated" unless restated comparatives are printed.
@@ -77,4 +79,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] Every change row shows its arithmetic; pairs with differing unit, period or boundary read "not comparable as stated"; no conversion or estimate anywhere.
 - [ ] Every restatement shows both values with locations and the report's explanation or UNKNOWN; every target row shows stated and computed progress.
 - [ ] Every gap uses a type from the reference list; every gap, above-threshold change and restatement has one specific question with an addressee role.
-- [ ] Summary counts reconcile to the tables; no verdict word used as the agent's own judgement; offer line present; reviewers' actions listed.
+- [ ] Summary counts reconcile to the tables; no verdict word used as the agent's own judgement; a file is offered only if a file-generation capability is enabled; reviewers' actions listed.

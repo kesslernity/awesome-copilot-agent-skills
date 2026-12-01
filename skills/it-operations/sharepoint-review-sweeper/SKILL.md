@@ -93,7 +93,7 @@ Before the final message, confirm:
 - No document with a missing or unparseable review date was dropped or counted as current.
 - Exactly one notification per resolved internal individual owner with overdue documents; none for Unassigned; nothing sent.
 - Each notification follows the template: recipient, subject, body, row cap, no extra recipients, no deadline the user did not state.
-- Report and notifications are complete in the chat under their titles; the file-offer line is present.
+- Report and notifications are complete in the chat under their titles; files are offered only if a file-generation capability is enabled.
 - If an earlier sweep of this library exists in this conversation or was named by the user, the title carries a version suffix.
 - The Summary carries the DRAFT line, the date used and the scope.
 - The final message lists the proposed user actions and states that nothing was saved, sent or changed.

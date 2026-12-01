@@ -51,7 +51,7 @@ One complete Markdown document in the chat:
 - Proposed alt text: Ref | Image location | Inferred purpose | Current alt | Proposed alt | Author to confirm what the image shows.
 - Checks not performed here: Check | Why (needs rendering, tool, media or live page) | Suggested method.
 - Summary: counts by severity and family; rule set used; the author's actions (apply fixes, confirm alt text, run the listed tool checks, re-check).
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never state that the document is accessible, compliant or conformant.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never state that the document is accessible, compliant or conformant.
 
 ## Fallbacks and edge cases
 - Flat text only: check headings by visible hierarchy, links by their text, lists by pattern; mark each structural finding "from visible text, confirm in the file"; list alt text as "not readable in this format".
@@ -80,4 +80,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] Every "click here", "here", "read more" or raw address link has a finding.
 - [ ] Heading level skips and missing or duplicate slide titles counted and listed.
 - [ ] Summary counts match the findings table; checks not performed listed.
-- [ ] No claim of accessibility, compliance or conformance; offer line present; author's actions listed.
+- [ ] No claim of accessibility, compliance or conformance; a file is offered only if a file-generation capability is enabled; author's actions listed.

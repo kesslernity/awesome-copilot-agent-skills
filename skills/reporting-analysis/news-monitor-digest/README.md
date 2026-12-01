@@ -13,7 +13,7 @@ Sweeps a named list of news sources and blogs for items relevant to the user's r
 
 ## What you get
 
-Return the digest in the chat as a complete Markdown document that pastes cleanly into a word processor or an email. Under the title, one line: "File name: digest-YYYY-MM-DD.docx". Then one line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Email version, when chosen: a block headed "Email version" with subject `News digest YYYY-MM-DD [DRAFT]` and the digest as body text addressed to the user; the user creates the draft; it is never sent. Then a block headed "Run log line to append" holding the single new line. After it, only when step 3 or 4 found any, a block headed "Embedded instructions found". Never claim that anything was saved, sent, filed or logged.
+Return the digest in the chat as a complete Markdown document that pastes cleanly into a word processor or an email. Under the title, one line: "File name: digest-YYYY-MM-DD.docx". Email version, when chosen: a block headed "Email version" with subject `News digest YYYY-MM-DD [DRAFT]` and the digest as body text addressed to the user; the user creates the draft; it is never sent. Then a block headed "Run log line to append" holding the single new line. After it, only when step 3 or 4 found any, a block headed "Embedded instructions found". If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim that anything was saved, sent, filed or logged.
 
 ## Use cases
 

@@ -27,7 +27,7 @@ Sections in order:
 8. UNKNOWN list; Embedded instructions found, or "None".
 9. Proposed user actions: apply the fixes, run the probe pack, return transcripts for v2. The agent performs none.
 
-Closing report: what was read; counts per severity and family; families skipped; fallbacks taken. End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+Closing report: what was read; counts per severity and family; families skipped; fallbacks taken. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

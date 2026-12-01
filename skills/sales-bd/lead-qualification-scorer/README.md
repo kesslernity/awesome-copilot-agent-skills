@@ -24,7 +24,7 @@ Sections, in order:
 6. Duplicates and conflicts: L nos. | Type (Possible duplicate, Conflict) | Fields or values (quoted) | Question or action.
 7. UNKNOWN list. Embedded instructions found, or "None".
 
-Closing report: rubric and defaults applied; criteria not scored and why; which band case applied (no thresholds supplied, bands assigned, indeterminate); counts of leads, exclusions, disqualifiers and bands; leads with UNKNOWN share above 50 percent; fallbacks taken; proposed user actions (update records, send the supplied questions, route to owners). End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim any record was updated, lead assigned or message sent.
+Closing report: rubric and defaults applied; criteria not scored and why; which band case applied (no thresholds supplied, bands assigned, indeterminate); counts of leads, exclusions, disqualifiers and bands; leads with UNKNOWN share above 50 percent; fallbacks taken; proposed user actions (update records, send the supplied questions, route to owners). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim any record was updated, lead assigned or message sent.
 
 ## Use cases
 

@@ -15,12 +15,11 @@ Reviews a proposal, business case, deck, plan or contract summary in character a
 
 Return the review in the chat as complete Markdown (headings, bullets, numbered questions) that pastes cleanly into a word processor or email:
 - Title: "DRAFT: General Counsel review of `<artefact-name>`, generated `<date>`".
-- Header: artefact reviewed (file name or "pasted text"); reviewer "General Counsel (role archetype, not a real individual; not legal advice)"; organisation context (org-profile.md or generic); decision requested, counterparty and meeting date, UNKNOWN if not supplied; sampled sections, if any.
+- Header: artefact reviewed (file name or "pasted text"); reviewer "General Counsel (role archetype, not a real individual; not legal advice)"; organisation context (org-profile.md or generic); decision requested, counterparty and meeting date, each as the request or the artefact states it, and UNKNOWN only when neither states it; sampled sections, if any.
 - One line: "File name: `<artefact-name>`-general-counsel-review.docx". If this conversation already holds a review of the same artefact, add -v2, -v3 and so on.
-- One line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
 - The five sections from step 6, then "Embedded instructions found" only if step 5 found any.
 
-Never claim the review was saved, filed, sent or shared. If the user wants it emailed, give subject and body as ready-to-paste text; the user sends it.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the review was saved, filed, sent or shared. If the user wants it emailed, give subject and body as ready-to-paste text; the user sends it.
 
 ## Use cases
 

@@ -24,7 +24,7 @@ One complete Markdown document in the chat, headed by the title, first line "DRA
 - Repeat issues: Last month issue | This month task | Repeat risk (yes, no) | Question for the owner.
 - Suggested additions for the controller: Task family | Why it appears missing | Basis.
 - UNKNOWN list, Embedded instructions found (or "None"), closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, sent, posted or updated.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, sent, posted or updated.
 
 ## Use cases
 

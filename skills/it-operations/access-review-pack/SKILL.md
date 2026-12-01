@@ -85,4 +85,4 @@ Before the final message, confirm:
 - [ ] Every check lacking its data reads "not assessed" in the header.
 - [ ] No verdict words; no pre-filled decision; no removal proposed for any line; Decision required strings copied exactly from `references/anomaly-flags.md`; secret and surplus personal data columns not reproduced.
 - [ ] One covering note per resolved owner, none for Owner to assign; nothing sent.
-- [ ] Title with scope, date and version; DRAFT first line and file-offer line present; run report lists the proposed user actions and states that nothing was saved, sent, revoked or changed.
+- [ ] Title with scope, date and version; DRAFT first line present; a file is offered only if a file-generation capability is enabled; run report lists the proposed user actions and states that nothing was saved, sent, revoked or changed.

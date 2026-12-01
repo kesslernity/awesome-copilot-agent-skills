@@ -30,7 +30,7 @@ Sections:
 
 Closing report: sources and how reached; parameters; counts by match and check state; fallbacks taken; nothing approved, procured, installed or listed.
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

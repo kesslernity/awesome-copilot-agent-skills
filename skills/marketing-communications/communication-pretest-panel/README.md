@@ -24,7 +24,7 @@ One complete Markdown document in the chat, titled `DRAFT-pretest-panel-<message
 8. Suggested edits: E# | Passage | Current (quoted) | Proposed | Addresses | Touches fixed element (yes, no) | Cost.
 9. Readiness view: Persona | Objections | Open questions | Misreadings | Low-confidence rows.
 10. Items for the sender (numbered facts to supply or decisions to take); UNKNOWN list; Embedded instructions found, or "None"; Proposed user actions (apply edits, supply facts, re-run the panel on v2, send). This agent performs none of them.
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

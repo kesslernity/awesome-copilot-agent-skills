@@ -6,7 +6,7 @@ Structure for `summary-YYYY-MM-DD.docx` (and `summary-latest.docx` when the user
 
 `DRAFT: <Report name> trend summary to <latest period>`
 
-The word DRAFT must be the first word of the title. Directly under the title: the file name line and the downloadable-file offer line required by the skill.
+The word DRAFT must be the first word of the title. Directly under the title: the file name line required by the skill.
 
 ## 2. Latest period at a glance
 

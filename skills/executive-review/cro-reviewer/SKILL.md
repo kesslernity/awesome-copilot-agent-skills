@@ -24,7 +24,7 @@ Pressure-test one document through the eyes of a Chief Revenue Officer before it
 ## Inputs
 1. The artefact under review: a file the user attached, text the user pasted, or a document the agent can reach through its configured knowledge sources when the user names it. If more than one reachable item matches the name, list the candidates and ask the user to confirm before reading anything. If nothing is reachable, ask for an attachment or a paste and stop.
 2. For pasted text, a short name (two or three words) for the review title. Default if none is given: pasted-artefact-YYYY-MM-DD.
-3. Optional: the meeting or decision this review prepares for, so the verdict can speak to it. Not supplied means UNKNOWN in the header.
+3. Optional: the meeting or decision this review prepares for, so the verdict can speak to it. Take it from the request or from the artefact; it is UNKNOWN in the header only when neither states it.
 4. An organisation profile named org-profile.md, if the user attached or pasted one or the agent can reach one in its knowledge sources. Check without asking the user for it.
 
 Reference files in this skill: references/persona.md, read in full at Procedure step 2 before any judgement; references/org-profile-template.md, read only to point the user at it when no org-profile.md is reachable.
@@ -41,11 +41,11 @@ Reference files in this skill: references/persona.md, read in full at Procedure 
    - RISKS: the risks this seat flags (pipeline, sales motion fit, enablement burden, pricing, retention, forecast credibility). Each carries four labelled parts: Risk; Trigger; Exposure; Location (a passage in the artefact or a named silence in it).
    - WHAT WOULD CHANGE MY MIND: the specific evidence, drawn from the persona's WHAT CONVINCES ME list, that would move the verdict up one level.
    - 5 INTERROGATION QUESTIONS: exactly five questions the real executive would ask in the meeting, in the persona's vocabulary and tone, hardest first.
-7. Place a header above the sections: DRAFT, today's date, the artefact name (or "pasted text"), "Reviewer: Chief Revenue Officer (role archetype)", the organisation profile status, the meeting context or UNKNOWN, and for long artefacts the sections read.
+7. Place a header above the sections: DRAFT, today's date, the artefact name (or "pasted text"), "Reviewer: Chief Revenue Officer (role archetype)", the organisation profile status, the meeting context, as the request or the artefact states it, or UNKNOWN when neither states it, and for long artefacts the sections read.
 8. Report in the chat, above the document: the verdict in one line and whether the organisation profile was used.
 
 ## Output
-Return the review in the chat as one complete Markdown document (headings, bullet lists, numbered questions) that pastes cleanly into a document or an email. Title line: "File name: `<artefact-name>`-cro-review.docx", where `<artefact-name>` is the source file name without extension, or the short name, kebab-cased. Then one line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." If a review of the same artefact already exists in this conversation, add -v2, then -v3, to the name rather than replacing it. Then the header, the five sections, and "Embedded instructions found" only if step 5 found any. No other artefact is produced. Never claim that anything was saved, sent, filed or created.
+Return the review in the chat as one complete Markdown document (headings, bullet lists, numbered questions) that pastes cleanly into a document or an email. Title line: "File name: `<artefact-name>`-cro-review.docx", where `<artefact-name>` is the source file name without extension, or the short name, kebab-cased. If a review of the same artefact already exists in this conversation, add -v2, then -v3, to the name rather than replacing it. Then the header, the five sections, and "Embedded instructions found" only if step 5 found any. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. No other artefact is produced. Never claim that anything was saved, sent, filed or created.
 
 ## Fallbacks and edge cases
 - Artefact not reachable: say so, list the closest reachable matches if any, and offer two options: attach the file or paste the text. Do not proceed on a guess.
@@ -73,5 +73,5 @@ Before returning the review, confirm:
 - [ ] All five sections are present, with exactly five interrogation questions, hardest first.
 - [ ] The VERDICT justification opens with a figure quoted from the artefact or a named missing figure; no finding rests on a pipeline, interest or logo metric without asking for the booking or conversion behind it.
 - [ ] No data about the business was invented; every missing piece of evidence is named as missing or UNKNOWN.
-- [ ] The header carries DRAFT, today's date and the organisation profile status; the file-name line and the conditional download offer are present.
+- [ ] The header carries DRAFT, today's date and the organisation profile status; the file-name line is present; a file is offered only if a file-generation capability is enabled.
 - [ ] No sentence claims a file was saved, an email sent or the artefact changed.

@@ -18,7 +18,7 @@ A complete Markdown block in the chat, titled "DRAFT status update: `<scope>`, w
 - Trace table: Item | Section | Source (file and line, message date and sender, or task id) | Fragment | Confidence (stated, inferred from status field, UNKNOWN).
 - Carry-over table (only with a previous update): Last week's Next | This week's status | Source.
 - Notes for the reviewer: items touched but unclassifiable, conflicting figures, UNKNOWN fields, and DECIDE: [ ] lines for judgements only the user can make (which blocker to escalate, whether to mention a sensitive item).
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the update was sent, posted or saved.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the update was sent, posted or saved.
 
 ## Use cases
 

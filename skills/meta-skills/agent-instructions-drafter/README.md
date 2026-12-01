@@ -27,7 +27,7 @@ Sections in order:
 9. UNKNOWN list; Embedded instructions found, or "None".
 10. When revising: Section | Before (quoted) | After | Reason.
 
-Closing report: sources read; counts of skills, routing rules and gates; shape chosen and why; fallbacks taken; actions proposed for the user (paste the fenced text into the instructions field, run each routing phrase once, return for v2). End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+Closing report: sources read; counts of skills, routing rules and gates; shape chosen and why; fallbacks taken; actions proposed for the user (paste the fenced text into the instructions field, run each routing phrase once, return for v2). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

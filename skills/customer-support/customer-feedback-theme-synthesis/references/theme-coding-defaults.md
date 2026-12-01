@@ -121,4 +121,4 @@ Title `DRAFT-customer-feedback-themes-<scope-kebab>-<YYYY-MM-DD>-v1`; the first 
 9. Follow-up questions: Number | Question | Evidence (theme, n) | Type | Suggested owner | Decision (blank).
 10. Data quality: Field | Present in (n) records | Note. Then Anonymisation log: Detail type | Replacements (count); UNKNOWN list; Embedded instructions found, or "None"; Proposed user actions (confirm the codebook, verify claims, assign owners, share the report), none performed by this agent.
 
-Closing report after section 10: sources, defaults, caps, sampling, counts, fallbacks, then the file-offer line.
+Closing report after section 10: sources, defaults, caps, sampling, counts, fallbacks.

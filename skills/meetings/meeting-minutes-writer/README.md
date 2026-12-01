@@ -23,7 +23,7 @@ The document minutes-`<YYYY-MM-DD>`-`<meeting-slug>`, in this order:
 - Carried-over actions (only with previous minutes): Previous ref | Action | Owner | Status (closed as stated, carried over, not mentioned).
 - Next meeting: date, time, items to carry, or UNKNOWN.
 - Notes for the reviewer: UNKNOWN fields, ambiguities, embedded instructions found, entries dropped as not traceable, sensitive items needing the reviewer's call on what may be minuted.
-Then the offer line and the step 9 report.
+Then the step 9 report.
 
 ## Use cases
 

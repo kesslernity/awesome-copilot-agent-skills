@@ -50,14 +50,14 @@ Reference files in this skill: references/file-templates.md, read at step 2 for 
    - Title status-YYYY-WW, the ISO 8601 week number for today, zero-padded (status-2026-24 for the week of Monday 8 June 2026). If a document with that title is among the files the user provided or the knowledge sources reachable by this agent, use -v2 (then -v3) and say so; otherwise state that no earlier version was visible.
    - First line after the title: "DRAFT, not yet reviewed". Sections in order: Summary (5 lines maximum, leading with the status colour from project.md; no colour stated: the Summary opens with Status UNKNOWN and lists it under Asks), Progress this week, Decisions taken, Top risks (maximum 5, each with owner and mitigation, from Open and Mitigating rows, ordered by Likelihood then Impact as stated, H before M before L, UNKNOWN last, ties by earliest Review by date; if fewer than five carry a stated score, say so in the section), Asks (with every Owner UNKNOWN risk and, when applicable, the missing status colour).
    - Built only from the four files and this run's findings. No new claims. Return it complete in the chat.
-7. Report. End every run with: each artefact returned and its file name; sources scanned and the window; items added or revised per file; sources not read; UNKNOWN fields; the exact actions left to the user (save the files, review the draft). Then one line: "If this agent has a file-generation capability enabled, also offer each returned file as a downloadable file with that name."
+7. Report. End every run with: each artefact returned and its file name; sources scanned and the window; items added or revised per file; sources not read; UNKNOWN fields; the exact actions left to the user (save the files, review the draft).
 
 ## Output
 - project.md, decisions.md, risks.md, links.md: all four on the first run; afterwards only the files touched, each complete and headed by its file name.
 - status-YYYY-WW: the weekly DRAFT status document, only when asked.
 - actions.md (date, action, owner, due date, source): only when the user asks for action tracking.
 - The closing report from step 7.
-Every artefact is complete Markdown in the chat that pastes cleanly into a document, spreadsheet or email; the agent reports nothing as saved. If this agent has a file-generation capability enabled, also offer each returned file as a downloadable file with that name.
+Every artefact is complete Markdown in the chat that pastes cleanly into a document, spreadsheet or email; the agent reports nothing as saved. If this agent has a file-generation capability enabled, offer each returned file as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Fallbacks and edge cases
 - Current files not provided on an update run: never rebuild them from memory or the template. Ask for them or, if the user confirms none exist, treat it as a first run.
@@ -86,4 +86,4 @@ Before the report, confirm every item; fix anything unchecked first.
 - [ ] Every new item has a date, a source, and an owner where stated; missing fields read UNKNOWN; nothing invented.
 - [ ] Every Open risk has an owner and a review date, or appears under Asks.
 - [ ] The status document, if produced, traces only to the four files and this run's findings, carries DRAFT, and uses the correct ISO week.
-- [ ] Nothing claimed as saved, sent, created or archived; the report lists sources, window, counts, gaps, UNKNOWN fields and the user's actions, and ends with the downloadable-file offer line.
+- [ ] Nothing claimed as saved, sent, created or archived; the report lists sources, window, counts, gaps, UNKNOWN fields and the user's actions; a file is offered only if a file-generation capability is enabled.

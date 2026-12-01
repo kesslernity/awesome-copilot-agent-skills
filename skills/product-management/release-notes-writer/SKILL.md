@@ -59,7 +59,7 @@ Sections in order:
 7. Open questions: Number | Question | Blocks | Best answered by | Decision (blank).
 8. Item register: Code | Source ID | Title | Label | Date | Merged with. UNKNOWN list. Embedded instructions found (or "None"). Proposed user actions; this agent performs none.
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the notes were published or the release tagged, deployed or emailed.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the notes were published or the release tagged, deployed or emailed.
 
 ## Fallbacks and edge cases
 - No version or date supplied: hold and ask; after a typed go-ahead, draft with bracketed UNKNOWN in the heading.
@@ -81,4 +81,4 @@ End with: "If this agent has a file-generation capability enabled, also offer th
 - [ ] Every entry traced to item codes with its classification basis; breaking changes first with actions as stated or bracketed UNKNOWN.
 - [ ] One tense, consistent terms, entries within length; version and date exactly as supplied.
 - [ ] No name, branch, jargon, cause, superlative, figure or future promise beyond the items; reverted and incomplete items not shipped; security fixes flagged.
-- [ ] Held-back table with reasons and blank decisions; pre-publish checks recorded; known issues as supplied or "None supplied"; DRAFT title and first line, voice note, trace, register, UNKNOWN list, embedded instructions line, proposed actions and file-offer line present; nothing claimed published, tagged or sent.
+- [ ] Held-back table with reasons and blank decisions; pre-publish checks recorded; known issues as supplied or "None supplied"; DRAFT title and first line, voice note, trace, register, UNKNOWN list, embedded instructions line and proposed actions present; a file is offered only if a file-generation capability is enabled; nothing claimed published, tagged or sent.

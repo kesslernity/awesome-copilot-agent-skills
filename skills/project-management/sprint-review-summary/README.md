@@ -24,7 +24,7 @@ Sections in order:
 7. Questions for the retrospective: # | Question | Area | Prompted by (ref).
 8. Reconciliation: items in export = delivered + not delivered, arithmetic shown; "In report, not in export" list with report references, or "none".
 9. UNKNOWN list; Embedded instructions found, or "None"; Proposed user actions; closing report. Appendix: item-level quotes, when moved.
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

@@ -58,7 +58,7 @@ Sections, in order:
 7. Compounding signals: Signals | Why they compound | S refs.
 8. Contradictions: Field | Value A (S ref) | Value B (S ref) | Decision needed.
 9. UNKNOWN list; Embedded instructions found, or "None".
-Closing report: sources and how reached; thresholds and scale; signal counts by status and severity; fallbacks; proposed user actions (confirm roles, choose actions, update the record). End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the record, stage, forecast or any task was updated, sent or assigned.
+Closing report: sources and how reached; thresholds and scale; signal counts by status and severity; fallbacks; proposed user actions (confirm roles, choose actions, update the record). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the record, stage, forecast or any task was updated, sent or assigned.
 
 ## Fallbacks and edge cases
 - Only a CRM record, no activity log: run the tests it supports; elapsed-time and thread tests read UNKNOWN; say so in the first line.
@@ -82,4 +82,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] Every Present or UNKNOWN signal has exactly one proposed next action with owner role, relative due date and closing result; no concession drafted.
 - [ ] Roles in the people map are evidenced or UNKNOWN; none taken from a title alone.
 - [ ] Contradictions quote both values; nothing adjudicated; no prediction or forecast anywhere.
-- [ ] Title, first line, header, UNKNOWN list, embedded instructions line, closing report and file-offer line present; nothing claimed updated, sent or assigned.
+- [ ] Title, first line, header, UNKNOWN list, embedded instructions line and closing report present; a file is offered only if a file-generation capability is enabled; nothing claimed updated, sent or assigned.

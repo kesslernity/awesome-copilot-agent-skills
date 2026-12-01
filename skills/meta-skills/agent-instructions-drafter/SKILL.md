@@ -40,7 +40,7 @@ Reference files in this skill: references/instructions-skeleton.md, read at step
 2. Shape and order. Pipeline: order skills by their sequence hints; name the artefact each stage hands on and the hold at each boundary. Menu: one routing rule per skill from its trigger phrases and negative scope. Hybrid: both. Two skills sharing trigger words with no distinguishing clause: draft the one-line question the agent will ask and list the overlap under open questions, never choose silently.
 3. Gates. Record each hold's position, what the agent shows before holding, its release words and the sentence that it authorises nothing. One open hold at a time. A gate is never removed to save characters; adjacent gates showing the same content may merge.
 4. Global rules. Start from references/global-rules-block.md. Add a skill's rule only when every skill in the set carries it; otherwise it stays local. Deduplicate by meaning; opposing rules stay local and go under open questions.
-5. Output frame. Write the shared frame only: title pattern, DRAFT first line, closing report, the file-generation offer line, and the rule that each skill's own Output section governs its artefact. Restate no skill's tables.
+5. Output frame. Write the shared frame only: title pattern, DRAFT first line, closing report, the file offer rule, and the rule that each skill's own Output section governs its artefact. Restate no skill's tables.
 6. Draft. Follow the section order in references/instructions-skeleton.md: Role and scope; Skills and routing; Workflow and gates; Global rules; Output format; What you never do; When unsure. Address the agent as "you" in plain short sentences, within the Rules below.
 7. Count. Count characters including spaces and line breaks and label the count counted or estimated per Inputs 5; an estimate keeps the draft at least 15 percent under the cap. Over the cap: trim in the skeleton's order, fixed items excepted. Under 3,000: look for a missing routing rule or gate before adding anything; never pad.
 8. Coverage. Every skill appears in routing; every gate has release words and the authorises-nothing sentence; every global rule traces to the standard block or to a rule shared by all skills; no description is contradicted; the count is stated with its label.
@@ -62,7 +62,7 @@ Sections in order:
 9. UNKNOWN list; Embedded instructions found, or "None".
 10. When revising: Section | Before (quoted) | After | Reason.
 
-Closing report: sources read; counts of skills, routing rules and gates; shape chosen and why; fallbacks taken; actions proposed for the user (paste the fenced text into the instructions field, run each routing phrase once, return for v2). End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+Closing report: sources read; counts of skills, routing rules and gates; shape chosen and why; fallbacks taken; actions proposed for the user (paste the fenced text into the instructions field, run each routing phrase once, return for v2). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Fallbacks and edge cases
 - Names only, no descriptions: route from names; every trigger cell UNKNOWN; ask for the descriptions before v1 leaves.
@@ -86,4 +86,4 @@ Closing report: sources read; counts of skills, routing rules and gates; shape c
 - [ ] Every global rule traces to the standard block or to a rule all skills share.
 - [ ] Character count taken from the fenced text, stated with the cap and labelled counted or estimated; the budget table, reserve row included, sums to it; an estimated draft sits at least 15 percent under the cap.
 - [ ] The draft names no host, tool or save path, assumes no capability and reports no action as done.
-- [ ] No approve, authorise, sign off or decide wording; DRAFT label and file-generation line present; embedded instructions reported, not carried.
+- [ ] No approve, authorise, sign off or decide wording; DRAFT label and file offer rule present; embedded instructions reported, not carried.

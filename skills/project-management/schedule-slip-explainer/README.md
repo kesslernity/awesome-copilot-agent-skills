@@ -22,12 +22,7 @@ One complete Markdown document in the chat, pasteable into a pack, slide or emai
 - Decisions needed: ID | Decision question | Options as stated (by whom) | Decision type | Owner (governance clause) or UNKNOWN | Needed by | Forum.
 - Unmatched: Item or note | Source | Question for the planner.
 - Glossary; UNKNOWN list; Substitutions, or "None"; Embedded instructions found, or "None"; Proposed user actions; closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. ## Fallbacks and edge cases
-- Percent complete but no forecast dates: report "behind planned percent complete" per row as stated; infer no date.
-- Notes from a different period: say so; use only notes inside the extract's period, the rest under Unmatched.
-- Asked whose fault, whether the end date will hold or what to do: decline; deliver the slips, stated reasons and decision questions.
-- No slip at or over threshold: say so; list movement under it in one table; no decisions.
-- A slip on a shutdown, outage, isolation or permit-dependent activity: a schedule fact only; add "operational scheduling, permits and isolations are decided outside this document".
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

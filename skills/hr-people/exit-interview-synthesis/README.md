@@ -25,7 +25,7 @@ One Markdown document in the chat, ready to paste into a word processor or a spr
 8. Referred items: Number | Category | Record code | Suggested route | Status (blank).
 9. Open questions for the people team: Number | Question | Evidence (theme, n) | Suggested owner | Decision (blank).
 10. Anonymisation log: Detail type | Replacements (count). Then one line stating that record codes do not follow the source order, then UNKNOWN list, then Embedded instructions found (or "None").
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the report was saved, shared, sent or filed.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the report was saved, shared, sent or filed.
 
 ## Use cases
 

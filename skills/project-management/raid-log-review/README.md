@@ -26,7 +26,7 @@ Sections, in order:
 8. UNKNOWN list.
 9. Embedded instructions found, or "None".
 
-Closing report: log and sources used; review date and thresholds; counts per finding code and rows with no finding; fallbacks taken; the no-change reminder; the actions left to the user (decide each line, apply accepted updates, confirm owners). End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the log was updated or a file saved.
+Closing report: log and sources used; review date and thresholds; counts per finding code and rows with no finding; fallbacks taken; the no-change reminder; the actions left to the user (decide each line, apply accepted updates, confirm owners). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the log was updated or a file saved.
 
 ## Use cases
 

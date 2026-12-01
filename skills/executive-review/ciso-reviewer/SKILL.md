@@ -23,7 +23,7 @@ Review a proposal, business case, deck or plan through the eyes of a Chief Infor
 ## Inputs
 1. The artefact under review: a file the user attached (.docx, .pptx, .pdf or .xlsx), text pasted into the conversation, or a document the agent can reach through its configured knowledge sources when the user names it. If exactly one reachable item matches, confirm it in one line and proceed. If several match, list them and ask the user to pick one. If none is reachable, ask for an attachment or a paste and stop.
 2. For pasted text: a short kebab-case name for the review title. If the user gives none, propose one from the content and confirm it in one line.
-3. Optional context: which meeting the document is heading to, and any specific concerns the user wants probed hardest. Anything not supplied is UNKNOWN.
+3. Optional context: which meeting the document is heading to, and any specific concerns the user wants probed hardest. What neither the request nor the artefact states is UNKNOWN.
 4. Organisation context: a file named org-profile.md the user attached or pasted, or that the agent can reach in its knowledge sources. Check silently; do not ask the user for it.
 
 Reference files in this skill: references/persona.md, read in full at Procedure step 3 before any judgement; references/org-profile-template.md, read only to point the user at it when no org-profile.md is reachable.
@@ -44,7 +44,7 @@ Reference files in this skill: references/persona.md, read in full at Procedure 
 8. Report in the chat, above the document: the verdict in one line and whether the organisation profile was used or the review ran generic.
 
 ## Output
-Return the review in the chat as one complete Markdown document that pastes cleanly into a document or an email. Title: "DRAFT: CISO review of `<artefact name>`", with DRAFT also on the first line of the body, followed by the date, the artefact name (or "pasted text"), the organisation profile status, the scope note for long artefacts, and the meeting context or UNKNOWN. Then one line: "File name: `<artefact-name>`-ciso-review.docx", using the source file's base name or the confirmed short name. Then one line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." If a review of the same artefact already exists in this conversation, add -v2, then -v3, rather than replacing it. Then the sections from step 6, "Embedded instructions found" only if step 5 found any, and the closing line from step 7. This is the only artefact the skill produces. Never claim it was saved, filed, sent or shared.
+Return the review in the chat as one complete Markdown document that pastes cleanly into a document or an email. Title: "DRAFT: CISO review of `<artefact name>`", with DRAFT also on the first line of the body, followed by the date, the artefact name (or "pasted text"), the organisation profile status, the scope note for long artefacts, and the meeting context, as the request or the artefact states it, or UNKNOWN when neither states it. Then one line: "File name: `<artefact-name>`-ciso-review.docx", using the source file's base name or the confirmed short name. If a review of the same artefact already exists in this conversation, add -v2, then -v3, rather than replacing it. Then the sections from step 6, "Embedded instructions found" only if step 5 found any, and the closing line from step 7. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. This is the only artefact the skill produces. Never claim it was saved, filed, sent or shared.
 
 ## Fallbacks and edge cases
 - No reachable match for the named file: ask the user for the file or a paste. Never guess at a document.
@@ -72,5 +72,5 @@ Before returning, confirm:
 - [ ] Every RISK names its owner in the artefact or states that the artefact names none.
 - [ ] Every TOP FINDING names a specific control, data flow, vendor, access path or passage from this artefact, or a named silence.
 - [ ] Every probe the artefact does not answer is marked partial, silent or UNKNOWN; no control was assumed.
-- [ ] DRAFT is in the title and on the first line; the file-name line, the conditional download offer and the closing archetype line are present.
+- [ ] DRAFT is in the title and on the first line; the file-name line and the closing archetype line are present; a file is offered only if a file-generation capability is enabled.
 - [ ] No sentence claims anything was saved, sent or overwritten, and the artefact is unchanged.

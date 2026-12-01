@@ -31,7 +31,7 @@ Sections:
 
 Closing report: inputs used and how reached; template used (project or default); counts of documents, flags by code and UNKNOWN; fallbacks taken; a reminder that nothing was numbered, issued or sent.
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the transmittal was numbered, issued, sent, uploaded or acknowledged.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the transmittal was numbered, issued, sent, uploaded or acknowledged.
 
 ## Use cases
 

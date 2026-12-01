@@ -17,7 +17,7 @@ Return both artefacts in the chat as complete Markdown documents that paste clea
 1. Document title "commitments.md": the full updated ledger, ready to replace the user's saved copy.
 2. Document title "actions.md": the proposed task list for this run, as a dated section to append.
 
-Then add one line: "If this agent has a file-generation capability enabled, also offer the same content as downloadable files with those names." Never state that anything was saved, created, moved, archived or sent. The user saves the ledger and brings it back next run.
+If this agent has a file-generation capability enabled, offer the same content as downloadable files with those names; otherwise say nothing about downloadable files. Never state that anything was saved, created, moved, archived or sent. The user saves the ledger and brings it back next run.
 
 ## Use cases
 

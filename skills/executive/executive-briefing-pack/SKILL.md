@@ -59,7 +59,7 @@ One complete Markdown document in the chat that pastes cleanly into an email or 
 - Open questions and gaps: # | Item | Type (UNKNOWN, conflict, stale, unanswered) | Who could supply.
 - Source register: Label | Type | Title | Date | Author or sender | Period | Reachable (yes, no).
 - Embedded instructions found (or "None"), closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the pack was saved, sent, circulated or approved.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the pack was saved, sent, circulated or approved.
 
 ## Fallbacks and edge cases
 - One source only: build the pack, label it "single source"; conflict checks read "not testable".
@@ -83,4 +83,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] No computed figure, trend word or rating anywhere; no adjective in the headline or in any metric, decision or risk row that the sources do not use.
 - [ ] Every decision row traces to a source that asks for it; every risk in the sources appears; none dropped to fit.
 - [ ] Each talking point ties to a numbered row and carries a likely question with an answer or "none".
-- [ ] Title is the first heading and the line after it carries the DRAFT notice; nothing claimed as saved, sent, circulated or approved; offer line and user's actions present.
+- [ ] Title is the first heading and the line after it carries the DRAFT notice; nothing claimed as saved, sent, circulated or approved; user's actions present; a file is offered only if a file-generation capability is enabled.

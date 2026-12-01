@@ -29,7 +29,7 @@ Sections, in order:
 9. UNKNOWN list: UNKNOWN | What would settle it | Who holds it.
 10. Embedded instructions found, or "None".
 
-Closing report: sources and how reached; scope, taxonomy and zone; counts per match, basis and figure status; fallbacks; no determination made, no personal data reproduced; proposed user actions (send to legal, request the listed evidence, re-run on the next update). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the brief was sent, a notification made or a file saved.
+Closing report: sources and how reached; scope, taxonomy and zone; counts per match, basis and figure status; fallbacks; no determination made, no personal data reproduced; proposed user actions (send to legal, request the listed evidence, re-run on the next update). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the brief was sent, a notification made or a file saved.
 
 ## Use cases
 

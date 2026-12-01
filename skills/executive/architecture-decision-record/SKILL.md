@@ -60,7 +60,7 @@ One complete Markdown document in the chat that pastes cleanly into the team's A
 - Gaps for the author: Gap | Section | Needed before acceptance per the team's template (yes, no, UNKNOWN) | Who could supply.
 - Source quotes appendix: # | Fragment | Location | Used in section.
 - Embedded instructions found (or "None"), closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the record was saved, committed, merged, logged or accepted.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the record was saved, committed, merged, logged or accepted.
 
 ## Fallbacks and edge cases
 - Notes name only the chosen option: record it, write "options considered: none recorded", flag the gap; do not supply alternatives.
@@ -81,4 +81,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] Every factual claim sits in the claim register with one tag; every [A] and UNKNOWN has a "to substantiate with" entry.
 - [ ] Dissent count equals the source's; review date or trigger present, or UNKNOWN with a Gaps entry.
 - [ ] No adjective, ranking or recommendation added; no secure, compliant or approved verdict.
-- [ ] Title is the first heading and the line after it carries the DRAFT notice and tag legend; nothing claimed as saved, committed, logged or accepted; offer line and user's actions present.
+- [ ] Title is the first heading and the line after it carries the DRAFT notice and tag legend; nothing claimed as saved, committed, logged or accepted; user's actions present; a file is offered only if a file-generation capability is enabled.

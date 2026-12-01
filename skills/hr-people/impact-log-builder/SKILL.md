@@ -52,7 +52,7 @@ Two Markdown documents in the chat, each pasting cleanly into a spreadsheet or a
 1. `impact-log-<owner-initials>-<YYYY-MM-DD>-v1`. First line: "DRAFT impact log for `<owner role>`, period `<from>` to `<to>`, updated `<date>`. Private working record; the owner decides what is shared." Table: Number | Date | Outcome (verb, object, result) | Who benefited | Evidence level (direct, attributed, claimed) | Evidence (quote or locator) | Source item and date | Criterion tag (or none) | Logged on | Status (current, superseded). Then "Activity noted, no outcome yet": Date | Activity | Source. Then "Edits to existing rows": Row | Field | Original | New | Source (or "None").
 2. `impact-log-gaps-<owner-initials>-<YYYY-MM-DD>`. Table: Number | Row or period | Gap (claimed only, no date, no beneficiary, no figure, disagreeing sources, empty month) | Evidence the owner could look for | Who could confirm (role) | Owner action (blank). Then "Open questions", "UNKNOWN list" and "Embedded instructions found" (or "None").
 If a log for the same owner and date is visible in this conversation or the user says one exists, use the next version number.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, sent, filed or shared.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, sent, filed or shared.
 
 ## Fallbacks and edge cases
 - "Update my log" with no new material: ask what to add; never re-derive rows from memory without the source in view.
@@ -79,4 +79,4 @@ Before returning, confirm:
 - [ ] Figures match the source exactly with units; disagreeing sources show both values and an open question.
 - [ ] Verbs match the source's description of the owner's part; no credit reassigned or strengthened.
 - [ ] No rating, ranking, score, pay or readiness wording; no protected characteristic or health data.
-- [ ] Names follow the naming setting; DRAFT line, version, UNKNOWN list, embedded instructions line and file-generation offer present; nothing claimed saved, sent or filed.
+- [ ] Names follow the naming setting; DRAFT line, version, UNKNOWN list and embedded instructions line present; a file is offered only if a file-generation capability is enabled; nothing claimed saved, sent or filed.

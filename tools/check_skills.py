@@ -47,7 +47,7 @@ def check(skill_dir):
     if len(body) >= 20000: fails.append(f"{skill_dir}: instructions {len(body)} chars, must be under 20,000")
     if len(body) < 1500: fails.append(f"{skill_dir}: instructions only {len(body)} chars, suspiciously short")
     for h in HEADINGS:
-        if h not in body: fails.append(f"{skill_dir}: missing heading {h!r}")
+        if not re.search(rf"^{re.escape(h)}[ \t]*$", body, re.M): fails.append(f"{skill_dir}: missing heading {h!r} (it must stand alone on its line)")
     for needle, why in FORBIDDEN:
         if needle in s: fails.append(f"{skill_dir}: forbidden text ({why}): {needle!r}")
     for p in skill_dir.rglob("*"):

@@ -28,7 +28,7 @@ Sections in order:
 10. DECIDE items: Decision | What the content offers | Owner. Pass mark, scoring and attempts always appear.
 11. Proposed user actions: Action | Object | Reason (review every item, set the pass mark, pilot, load to the platform). This agent performs none.
 
-Closing report: sources, defaults used, allocation versus delivered counts, fallbacks applied. End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+Closing report: sources, defaults used, allocation versus delivered counts, fallbacks applied. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

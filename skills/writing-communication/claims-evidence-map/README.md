@@ -21,7 +21,7 @@ One complete Markdown document in the chat:
 - Not mapped: Ref | Text | Reason (opinion, intention, recommendation, out of scope).
 - Summary counts: claims found (the count of C refs), Supported, Partly supported, Contradicted, UNKNOWN, not mapped (the count of N refs).
 - Embedded instructions found (or "None"); reviewer's actions.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never state that a claim is true, false, verified or cleared for publication.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never state that a claim is true, false, verified or cleared for publication.
 
 ## Use cases
 

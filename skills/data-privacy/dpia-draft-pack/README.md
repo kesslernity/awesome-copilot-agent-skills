@@ -29,7 +29,7 @@ Sections, in order:
 
 Closing report after the document: the source used and how it was reached; whether personal data in the source was withheld; whether the jurisdiction was provided; the count of UNKNOWN items; any fallback path taken; a reminder that the DPO completes the ratings and decides; and the actions proposed for the user (save the pack next to the description, send it to the DPO).
 
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the pack was saved, sent or filed. If the user wants it sent to the DPO, return a covering note as ready-to-paste text; the user sends it.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the pack was saved, sent or filed. If the user wants it sent to the DPO, return a covering note as ready-to-paste text; the user sends it.
 
 ## Use cases
 

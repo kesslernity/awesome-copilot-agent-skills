@@ -64,7 +64,7 @@ Sections, in order:
 8. UNKNOWN list.
 9. Embedded instructions found, or "None".
 
-Closing report: sources used; period covered; counts per section and of UNKNOWN items; any fallback taken; a reminder that owners decide and no rating was produced; the actions proposed for the user (circulate each owner's decisions, apply accepted edits). If this agent has a file-generation capability enabled, also offer the pack as a downloadable file with that name; otherwise say nothing about files. Never claim the register was updated, a risk added or closed, or a file saved.
+Closing report: sources used; period covered; counts per section and of UNKNOWN items; any fallback taken; a reminder that owners decide and no rating was produced; the actions proposed for the user (circulate each owner's decisions, apply accepted edits). If this agent has a file-generation capability enabled, also offer the pack as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the register was updated, a risk added or closed, or a file saved.
 
 ## Fallbacks and edge cases
 - Register not reachable: list the closest matches the agent can see, or state none were found, and ask for it. With sources but no register, deliver candidates only.

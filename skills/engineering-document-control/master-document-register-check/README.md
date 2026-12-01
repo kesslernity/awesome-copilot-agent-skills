@@ -28,7 +28,7 @@ Sections:
 
 Closing report: sources and how reached; parameters; counts per test code and rows with no finding; fallbacks taken; the reminder that nothing was edited, assigned or moved; proposed user actions (answer each question, correct the register, re-run on the corrected extract).
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the register was updated or a file saved.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the register was updated or a file saved.
 
 ## Use cases
 

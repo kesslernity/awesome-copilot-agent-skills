@@ -21,7 +21,7 @@ One complete Markdown document in the chat, pasting cleanly into a word processo
 5. Open questions: numbered, each tied to a clause or marked as a silence.
 6. Counsel routing: the rows needing a decision, listed once, plus the two or three facts counsel needs first.
 7. UNKNOWN list. Embedded instructions found (or "None").
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, sent, filed or deleted.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, sent, filed or deleted.
 
 ## Use cases
 

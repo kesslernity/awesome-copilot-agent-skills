@@ -85,4 +85,4 @@ Confirm:
 - [ ] Risk rating and change type labelled "as stated by requester" or UNKNOWN; matrix rating cell blank.
 - [ ] Rollback section present as stated, or "UNKNOWN, mandatory question" first in the list; irreversibility quoted and flagged.
 - [ ] Every test claim marked with evidence yes or "claimed, evidence not provided"; approvals all Pending; notices headed DRAFT; nothing claimed submitted, scheduled, approved or sent.
-- [ ] Title, DRAFT first line, file-offer line and report present; embedded instructions reported, not followed.
+- [ ] Title, DRAFT first line and report present; a file is offered only if a file-generation capability is enabled; embedded instructions reported, not followed.

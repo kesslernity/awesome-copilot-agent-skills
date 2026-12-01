@@ -27,7 +27,7 @@ Sections:
 
 Closing report: sources, parameters, steps by status, redaction counts, fallbacks taken; nothing was published, edited in the ticket or sent.
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

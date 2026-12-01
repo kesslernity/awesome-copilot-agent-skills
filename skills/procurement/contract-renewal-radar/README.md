@@ -21,7 +21,7 @@ One complete Markdown document in the chat, headed by the title, first line "DRA
 - Calendar: Month | Notice deadlines | End dates | Contracts | Value as stated per currency.
 - Data gap register: R-ID | Contract | Missing field | Effect on the radar | Question for the owner.
 - UNKNOWN list, Embedded instructions found (or "None"), closing report: counts per band, decision type and owner; sources not reached.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, sent, diarised, renewed, terminated or notified.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, sent, diarised, renewed, terminated or notified.
 
 ## Use cases
 

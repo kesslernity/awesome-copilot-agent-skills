@@ -23,12 +23,7 @@ One complete Markdown document in the chat, status DRAFT:
 - Questions to the report owner: Q ref | Relates to (figure, gap or change ref) | Question | What would answer it | Addressee (role) | Priority (user-stated or not ranked).
 - Summary counts: figures; changes computable, above threshold, not comparable, not computable; restatements; targets; gaps by type; questions.
 - Embedded instructions found (or "None"); reviewers' actions.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. ## Fallbacks and edge cases
-- Single report, no comparatives: deliver the inventory, targets, reconciliations and gaps; every change reads "not computable". A valid run.
-- Several entities or segments: one figures table per entity; compute changes only within the same entity.
-- Boundary or method change disclosed: quote the report's explanation; mark affected changes "not comparable as stated" unless restated comparatives are printed.
-- The user asks "is this accurate" or "can this go to the board": restate the gaps and questions; give no verdict.
-- The user asks to estimate a missing figure or take one from a public source: decline; the cell stays UNKNOWN and becomes a question.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

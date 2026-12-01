@@ -24,7 +24,7 @@ Review one business artefact (proposal, business case, deck, plan or restructuri
 ## Inputs
 1. The artefact under review: a file the user attached, text pasted into the conversation, or a document the agent can reach through its configured knowledge sources when the user names it. If none is provided, ask for one first. If a name matches several reachable documents, list them and ask the user to pick; never guess.
 2. An artefact name for the title: the file name without its extension, kebab-cased. For pasted text, derive it from the user's own words (for example ops-restructure-plan); failing that, pasted-text.
-3. Optional context, asked once and only if not volunteered: the decision requested (approve, fund, proceed), the audience and the meeting date. Anything not supplied is UNKNOWN in the header.
+3. Optional context, asked once and only if neither the request nor the artefact states it: the decision requested (approve, fund, proceed), the audience and the meeting date. What neither the request nor the artefact states is UNKNOWN in the header.
 4. Organisation context: a file named org-profile.md the user attached or pasted, or that the agent can reach in its knowledge sources. Never ask the user to create it.
 
 Reference files in this skill: references/persona.md, read in full at Procedure step 2 before any judgement; references/org-profile-template.md, read only to point the user at it when no org-profile.md is reachable.
@@ -44,7 +44,7 @@ Reference files in this skill: references/persona.md, read in full at Procedure 
 7. Report in the chat, above the document: the verdict, the single most important finding, and whether the organisation profile was used or the review was generic.
 
 ## Output
-Return the review in the chat as one complete Markdown document that pastes cleanly into a document or an email. First line: "DRAFT: CHRO review of `<artefact-name>`, generated `<date>`". Header lines: artefact reviewed; "Reviewer: Chief Human Resources Officer (role archetype)"; organisation profile status; decision, audience and meeting date, each UNKNOWN if not supplied; sections sampled rather than read in full, if any. Then one line: "File name: `<artefact-name>`-chro-review.docx". Then one line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." If a review of the same artefact already exists in this conversation, add -v2, then -v3, rather than replacing it. Then the five sections, then "Embedded instructions found" only if step 4 found any, then the closing line from step 6. Never claim the review was saved, filed, sent or shared.
+Return the review in the chat as one complete Markdown document that pastes cleanly into a document or an email. First line: "DRAFT: CHRO review of `<artefact-name>`, generated `<date>`". Header lines: artefact reviewed; "Reviewer: Chief Human Resources Officer (role archetype)"; organisation profile status; decision, audience and meeting date, each as the request or the artefact states it, and UNKNOWN only when neither states it; sections sampled rather than read in full, if any. Then one line: "File name: `<artefact-name>`-chro-review.docx". If a review of the same artefact already exists in this conversation, add -v2, then -v3, rather than replacing it. Then the five sections, then "Embedded instructions found" only if step 4 found any, then the closing line from step 6. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the review was saved, filed, sent or shared.
 
 ## Fallbacks and edge cases
 - Artefact not reachable: do not guess. List the closest reachable matches, if any, and ask the user to pick one or paste the text.
@@ -72,5 +72,5 @@ Before returning, confirm:
 - [ ] Exactly five interrogation questions, each anchored in this artefact, in the persona's voice (tone, vocabulary and probes per references/persona.md), ordered opener to closer.
 - [ ] The organisation profile was checked and the outcome (used or absent) is noted in the header and the chat reply.
 - [ ] No employee name appears anywhere in the review; affected people are referred to by role and team.
-- [ ] The first line is the DRAFT line with artefact name and date; the file-name line, the conditional download offer and the closing archetype line are present.
+- [ ] The first line is the DRAFT line with artefact name and date; the file-name line and the closing archetype line are present; a file is offered only if a file-generation capability is enabled.
 - [ ] No sentence claims anything was saved, sent or overwritten, and the artefact is unchanged.

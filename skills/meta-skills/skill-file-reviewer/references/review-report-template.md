@@ -74,4 +74,4 @@ The original is not changed; the user replaces the file. Every change traces to 
 
 ## Closing report
 
-After section 7: what was read and how it was reached; the three counts, each labelled counted or estimated; strictness and rule set; fallbacks taken; the actions proposed for the user (apply the replacements, supply the folder listing, re-run the review); the sentence "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never state that the file was edited, saved or uploaded.
+After section 7: what was read and how it was reached; the three counts, each labelled counted or estimated; strictness and rule set; fallbacks taken; the actions proposed for the user (apply the replacements, supply the folder listing, re-run the review). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never state that the file was edited, saved or uploaded.

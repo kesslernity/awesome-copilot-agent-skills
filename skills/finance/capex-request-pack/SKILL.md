@@ -61,7 +61,7 @@ One complete Markdown document in the chat, headed by the title from Inputs 8, f
 - Approvals route: Step | Approver role | Basis (clause or row) | Condition | Status (not yet sought).
 - Completeness: UNKNOWN item | Section | Blocks submission (yes, no, UNKNOWN) | Basis (template, delegation, generic default) | Who could supply.
 - Embedded instructions found (or "None"), closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, sent, submitted or approved.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, sent, submitted or approved.
 
 ## Fallbacks and edge cases
 - No cost figures: UNKNOWN totals, label the pack "not submittable until costs are supplied", list the quotes needed.
@@ -86,4 +86,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] Every approvals step cites a clause or row and reads "not yet sought", or the route is UNKNOWN.
 - [ ] Completeness lists every UNKNOWN with section, blocking status, its basis and who could supply it.
 - [ ] First line carries the DRAFT notice; title carries short name, date and version.
-- [ ] Nothing claimed as saved, sent, submitted or approved; the offer line and the user's actions are present.
+- [ ] Nothing claimed as saved, sent, submitted or approved; the user's actions are present; a file is offered only if a file-generation capability is enabled.

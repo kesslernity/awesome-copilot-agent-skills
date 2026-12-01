@@ -26,7 +26,7 @@ Sections in order:
 7. Follow-up questions and DECIDE items: Number | Question or decision | Evidence (need, role, n) | Type | Suggested owner | Decision.
 8. Data quality: sources (Source | Type | Period | Records | Reached); anonymisation log by type; UNKNOWN list (Item | Not stated | Effect); Embedded instructions found (or "None"); Proposed user actions (Action | Object | Reason), none performed by this agent.
 
-Closing report: sources, defaults, caps, sampling, reconciliation counts, suppressions, fallbacks. End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+Closing report: sources, defaults, caps, sampling, reconciliation counts, suppressions, fallbacks. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

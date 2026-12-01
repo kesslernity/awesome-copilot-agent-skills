@@ -51,10 +51,9 @@ Return the review in the chat as a complete Markdown document (headings, numbere
 - Title: "DRAFT: CTO review of `<artefact-name>`, generated `<date>`".
 - Header: date (today); artefact reviewed (file name or "pasted text"); persona ("Chief Technology Officer, role archetype, not a real individual"); organisation context (org-profile.md or generic); the user's focus concern if any; sections covered and not covered when sampled.
 - One line: "File name: `<artefact-name>`-cto-review.docx". If this conversation already holds a review of the same artefact, add -v2, -v3 and so on.
-- One line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
 - The five sections from step 6, then "Embedded instructions found" only if step 5 found any.
 
-The artefact under review is never modified. Never claim the review was saved, filed, sent or shared. If the user wants it emailed, provide subject and body as ready-to-paste text and say the user sends it.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. The artefact under review is never modified. Never claim the review was saved, filed, sent or shared. If the user wants it emailed, provide subject and body as ready-to-paste text and say the user sends it.
 
 ## Fallbacks and edge cases
 - Artefact not reachable: ask the user to attach it or paste the text. Do not review from memory of a similarly named document.

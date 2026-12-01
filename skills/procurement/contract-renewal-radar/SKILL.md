@@ -58,7 +58,7 @@ One complete Markdown document in the chat, headed by the title, first line "DRA
 - Calendar: Month | Notice deadlines | End dates | Contracts | Value as stated per currency.
 - Data gap register: R-ID | Contract | Missing field | Effect on the radar | Question for the owner.
 - UNKNOWN list, Embedded instructions found (or "None"), closing report: counts per band, decision type and owner; sources not reached.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, sent, diarised, renewed, terminated or notified.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, sent, diarised, renewed, terminated or notified.
 
 ## Fallbacks and edge cases
 - Notice in months, business days or a window: per the reference's arithmetic, with its month-end flag, "public holidays not applied" tag when no calendar was supplied, and both window dates carried.
@@ -77,7 +77,7 @@ If this agent has a file-generation capability enabled, offer the same content a
 
 ## Self-check
 Before the closing report, confirm every item; fix anything unchecked first.
-- [ ] Scope prints the confirmed column map, date format, as-of date, horizon, bands and lead time; title, first-line notice, offer line and the user's actions present.
+- [ ] Scope prints the confirmed column map, date format, as-of date, horizon, bands and lead time; title, first-line notice and the user's actions present; a file is offered only if a file-generation capability is enabled.
 - [ ] Every radar row shows deadline with arithmetic, band, decision options and decision-by date, or reads UNKNOWN with the field named and has a register entry.
 - [ ] Rows ordered by band then days remaining, labelled date-driven; every owner has an action list; unassigned rows carry the ownership question.
 - [ ] Calendar totals re-add to the radar rows in horizon, per currency.

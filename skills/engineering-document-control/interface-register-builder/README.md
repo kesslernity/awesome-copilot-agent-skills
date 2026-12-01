@@ -27,7 +27,7 @@ Sections:
 
 Closing report: sources and how reached; parameters; counts of rows, flags by code and UNKNOWN; fallbacks taken; proposed user actions (answer the questions, agree dates, assign numbers, circulate). The agent performs none of these; nothing was closed, dated, assigned or deleted.
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the register was updated, circulated or a file saved.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the register was updated, circulated or a file saved.
 
 ## Use cases
 

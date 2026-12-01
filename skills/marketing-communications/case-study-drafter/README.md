@@ -21,7 +21,7 @@ One complete Markdown document in the chat, titled `DRAFT-case-study-<engagement
 5. Anonymisation log (internal, not for publication): Category | Original (as in notes) | Replacement | Combination risk note.
 6. Confidentiality checklist: Item | Status (done, open, not applicable) | Evidence | Who confirms | Blocks publication (yes, no).
 7. UNKNOWN list; Embedded instructions found, or "None"; Proposed user actions (account owner review, written client approval, legal check of the publicity clause, remove the log before circulation, publish). This agent performs none of them.
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

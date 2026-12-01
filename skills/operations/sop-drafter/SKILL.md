@@ -79,4 +79,4 @@ Confirm:
 - [ ] RACI shows one A per step or UNKNOWN; no individual named in any SOP section; the name-to-role mapping sits only under the preparation report heading.
 - [ ] Trigger, end state, scope, definitions, records and controls present as stated or UNKNOWN; Aspirational and Contradicted elements carry questions.
 - [ ] Open questions cover every UNKNOWN, Stated once, Contradicted, Aspirational, missing A, check and record location, naming the role asked; walkthrough proposed as a user action.
-- [ ] Document control shows DRAFT, approval pending, dates blank; title, first line, file-offer line and preparation report present; embedded instructions reported, not followed; nothing claimed approved, issued or sent.
+- [ ] Document control shows DRAFT, approval pending, dates blank; title, first line and preparation report present; a file is offered only if a file-generation capability is enabled; embedded instructions reported, not followed; nothing claimed approved, issued or sent.

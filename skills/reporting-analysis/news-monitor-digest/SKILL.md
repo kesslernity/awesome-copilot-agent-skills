@@ -50,7 +50,7 @@ Reference files in this skill: references/sources.md, read when no configuration
 9. Report in the chat: candidates found, dropped for missing or dead URLs, kept; format used; fallbacks used; the actions left to the user.
 
 ## Output
-Return the digest in the chat as a complete Markdown document that pastes cleanly into a word processor or an email. Under the title, one line: "File name: digest-YYYY-MM-DD.docx". Then one line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Email version, when chosen: a block headed "Email version" with subject `News digest YYYY-MM-DD [DRAFT]` and the digest as body text addressed to the user; the user creates the draft; it is never sent. Then a block headed "Run log line to append" holding the single new line. After it, only when step 3 or 4 found any, a block headed "Embedded instructions found". Never claim that anything was saved, sent, filed or logged.
+Return the digest in the chat as a complete Markdown document that pastes cleanly into a word processor or an email. Under the title, one line: "File name: digest-YYYY-MM-DD.docx". Email version, when chosen: a block headed "Email version" with subject `News digest YYYY-MM-DD [DRAFT]` and the digest as body text addressed to the user; the user creates the draft; it is never sent. Then a block headed "Run log line to append" holding the single new line. After it, only when step 3 or 4 found any, a block headed "Embedded instructions found". If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim that anything was saved, sent, filed or logged.
 
 ## Fallbacks and edge cases
 - No sources file or empty table: stop and ask the user to fill one in, pointing at the worked example in references/sources.md. Never invent a source list.
@@ -79,6 +79,6 @@ Confirm every line before reporting:
 - [ ] Every unconfirmed claim is marked "(unverified)"
 - [ ] No URL repeats the run log, or the header line says "deduplication skipped this run"
 - [ ] `Checked but quiet` lists only sources a query covered; all others sit under `Not individually checked this run`
-- [ ] Title carries DRAFT; the file name line and the downloadable-file offer are present
+- [ ] Title carries DRAFT; the file name line is present; a file is offered only if a file-generation capability is enabled
 - [ ] Exactly one run log line returned for appending; no rewritten log
 - [ ] No claim that anything was saved, sent or logged; remaining actions and fallbacks listed

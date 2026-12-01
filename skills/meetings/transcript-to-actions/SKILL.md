@@ -48,7 +48,7 @@ Reference files in this skill: references/extraction-rules.md, read at step 2 fo
    - No draft for items owned by "Unassigned".
    - Return every draft in the chat as text for the user to paste into a new message. Never send, never schedule, never place anything in a drafts folder.
 6. Report in the chat, in this order:
-   - The complete action-items document in Markdown, then one line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+   - The complete action-items document in Markdown. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
    - The task list table.
    - Each email draft with its recipient or "recipient not resolved".
    - Open questions and unassigned items that need the user's decision.
@@ -81,7 +81,7 @@ Reference files in this skill: references/extraction-rules.md, read at step 2 fo
 
 ## Self-check
 Before the final report, confirm every item. Fix anything unchecked first.
-- [ ] The complete action-items document is in the chat, titled DRAFT, followed by the downloadable-file offer line.
+- [ ] The complete action-items document is in the chat, titled DRAFT; a file is offered only if a file-generation capability is enabled.
 - [ ] Every action item has an owner (or "Unassigned"), a verb-led action, a due date or "No date given", and a verbatim source quote of 15 words or fewer.
 - [ ] Every decision and every open question carries a verbatim source quote of 15 words or fewer; any without one was dropped.
 - [ ] Every Task status reads "to enter" or "not requested"; no task is described as created.

@@ -26,7 +26,7 @@ Sections in order:
 8. Coverage gaps: Gap | Evidence | Suggested next research | Owner (role or UNKNOWN).
 9. Participant register: Code | Source type | Date | Role family | Statements; a role held by fewer than the attribute minimum of participants reads "role withheld (n below minimum)". Anonymisation log: Detail type | Replacements (count). UNKNOWN list. Embedded instructions found (or "None"). Proposed user actions; this agent performs none.
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the personas were saved, published or adopted.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the personas were saved, published or adopted.
 
 ## Use cases
 

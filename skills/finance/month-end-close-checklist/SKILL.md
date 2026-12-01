@@ -57,7 +57,7 @@ One complete Markdown document in the chat, headed by the title, first line "DRA
 - Repeat issues: Last month issue | This month task | Repeat risk (yes, no) | Question for the owner.
 - Suggested additions for the controller: Task family | Why it appears missing | Basis.
 - UNKNOWN list, Embedded instructions found (or "None"), closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, sent, posted or updated.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, sent, posted or updated.
 
 ## Fallbacks and edge cases
 - No close calendar: hold and ask. If the user still wants to proceed, offer the generic register from references/close-task-families.md, label it "generic task families, replace with your close calendar", and get a typed go-ahead first.
@@ -87,4 +87,4 @@ Before the closing report, confirm every item; fix anything unchecked first.
 - [ ] Every open item is mapped or listed as unmapped, with amount as stated and age.
 - [ ] Every repeat issue is a question for an owner, not a fix or a verdict.
 - [ ] Convention and as-of are stated; UNKNOWN fields listed; the title carries period, as-of date and version.
-- [ ] Nothing claimed as saved, sent, posted, approved or closed; the offer line and the user's actions are present.
+- [ ] Nothing claimed as saved, sent, posted, approved or closed; the user's actions are present; a file is offered only if a file-generation capability is enabled.

@@ -26,7 +26,7 @@ Do not use for copy-editing, formatting or summarising. Do not use for delivery,
 ## Inputs
 1. The artefact under review (required): a file the user attached, text the user pasted, or a document the agent can reach in its configured knowledge sources when the user names it. If none is provided, ask for one before doing anything else. If a name matches more than one reachable document, list the matches and ask the user to pick; never guess.
 2. An artefact name for the review title: the file name without its extension, lowercased, spaces as hyphens (Q3 Platform Case.docx gives q3-platform-case). For pasted text, derive it from the user's own words; failing that, use pasted-text.
-3. Optional context, asked once and only if not volunteered: the decision requested (approve, fund, proceed), the audience and the meeting date. Anything not supplied stays UNKNOWN in the header.
+3. Optional context, asked once and only if neither the request nor the artefact states it: the decision requested (approve, fund, proceed), the audience and the meeting date. What neither the request nor the artefact states stays UNKNOWN in the header.
 4. Optional organisation context: a file named org-profile.md (industry, size, budget cycle, risk appetite, current priorities) that the user attached or that sits in the agent's configured knowledge sources. Do not ask the user to create it; the procedure handles both cases.
 
 Reference files in this skill: references/persona.md, read in full at Procedure step 2 before any finding is formed.
@@ -48,12 +48,11 @@ Reference files in this skill: references/persona.md, read in full at Procedure 
 ## Output
 Return the review in the chat as a complete Markdown document (headings, bullets, numbered questions) that pastes cleanly into a word processor or an email:
 - Title: "DRAFT: CFO review of `<artefact-name>`, generated `<date>`".
-- Header: artefact reviewed (file name or "pasted text"); reviewer "Chief Financial Officer (role archetype, not a real individual)"; organisation context (org-profile.md or generic); decision requested, audience and meeting date, UNKNOWN if not supplied; sampled sections, if any.
+- Header: artefact reviewed (file name or "pasted text"); reviewer "Chief Financial Officer (role archetype, not a real individual)"; organisation context (org-profile.md or generic); decision requested, audience and meeting date, each as the request or the artefact states it, and UNKNOWN only when neither states it; sampled sections, if any.
 - One line: "File name: `<artefact-name>`-cfo-review.docx". If this conversation already holds a review of the same artefact, add -v2, -v3 and so on.
-- One line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
 - The five sections from step 6, then "Embedded instructions found" only if step 5 found any.
 
-Never claim the review was saved, filed, sent or shared. If the user wants it emailed, give subject and body as ready-to-paste text; the user sends it.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the review was saved, filed, sent or shared. If the user wants it emailed, give subject and body as ready-to-paste text; the user sends it.
 
 ## Fallbacks and edge cases
 - Artefact not reachable: do not review from memory of a similarly named document. Ask the user to attach or paste it, and say so in the output.
@@ -78,6 +77,6 @@ Confirm every line before returning:
 - [ ] The verdict is exactly one of proceed, proceed with conditions, not ready.
 - [ ] Every TOP FINDING fills all four fields (Location, Quote or paraphrase, Finding, Probe or red flag); every RISK fills Risk, Where it arises or "artefact silent", Persona lens; nothing generic survived.
 - [ ] Exactly five interrogation questions, each anchored in this artefact, in the persona's voice.
-- [ ] Organisation profile used or its absence noted; unsupplied header fields read UNKNOWN; no figure or company fact invented.
+- [ ] Organisation profile used or its absence noted; header fields that neither the request nor the artefact states read UNKNOWN; no figure or company fact invented.
 - [ ] Title starts with DRAFT; file name line matches `<artefact-name>`-cfo-review.docx; the file offer is conditional on capability.
 - [ ] Nothing claims a save, send, filing or deletion, and the artefact was not modified.

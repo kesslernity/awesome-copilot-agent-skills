@@ -57,7 +57,7 @@ One Markdown document in the chat that pastes cleanly into a word processor, spr
 7. Load check: Measure | Scope (Week N, Day N, Owner, Activity) | Count | Cap | Flag | Proposed move.
 8. Manager confirmation list: Number | Item | Draft value | Why confirm | Decision (blank).
 9. UNKNOWN list. Embedded instructions found (or "None").
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim a request was raised, an invite sent, access granted or a task created.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim a request was raised, an invite sent, access granted or a task created.
 
 ## Fallbacks and edge cases
 - No systems list: the access section becomes a question list for the manager (daily systems, approvers, request routes).
@@ -81,4 +81,4 @@ Before returning, confirm:
 - [ ] Every access row comes from the systems list, has status "request to raise", and a "needed by" before the first activity depending on it.
 - [ ] Every owner is the manager, the buddy, the hire or a person named in the inputs; defaults are marked; nothing is scheduled before its dependency; each load-check flag has a proposed move.
 - [ ] Checkpoints hold agenda and outcomes only; no sentence rates or judges the hire; probation appears only in the policy's words.
-- [ ] The confirmation list holds every defaulted owner, derived date, UNKNOWN approver, inferred outcome and load-check choice, plus the adjustments line; DRAFT line, UNKNOWN list and file-generation offer present.
+- [ ] The confirmation list holds every defaulted owner, derived date, UNKNOWN approver, inferred outcome and load-check choice, plus the adjustments line; DRAFT line and UNKNOWN list present; a file is offered only if a file-generation capability is enabled.

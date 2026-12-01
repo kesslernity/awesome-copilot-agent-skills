@@ -19,7 +19,7 @@ One complete Markdown document in the chat:
 - Proposed alt text: Ref | Image location | Inferred purpose | Current alt | Proposed alt | Author to confirm what the image shows.
 - Checks not performed here: Check | Why (needs rendering, tool, media or live page) | Suggested method.
 - Summary: counts by severity and family; rule set used; the author's actions (apply fixes, confirm alt text, run the listed tool checks, re-check).
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never state that the document is accessible, compliant or conformant.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never state that the document is accessible, compliant or conformant.
 
 ## Use cases
 

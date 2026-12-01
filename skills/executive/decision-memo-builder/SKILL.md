@@ -61,7 +61,7 @@ One complete Markdown document in the chat that pastes cleanly into the house te
 - Authority: candidate clause quoted with its confirmation label, "no matching clause found in `<document>`", or "not assessed".
 - Source quotes appendix: # | Fragment | Location | Used in section.
 - Embedded instructions found (or "None"), closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the memo was saved, circulated, logged or ratified.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the memo was saved, circulated, logged or ratified.
 
 ## Fallbacks and edge cases
 - Decision reversed within the same discussion: record the final position; the earlier position and the reversal fragment go under Context.
@@ -88,4 +88,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] Owner, effective date and review date or trigger present or UNKNOWN; relative dates resolved against the discussion date.
 - [ ] Body fits one page; nothing cut except fragments moved to the appendix.
 - [ ] Authority quotes a candidate clause with its confirmation label, reads "no matching clause found", or reads "not assessed".
-- [ ] First line carries the DRAFT notice; nothing claimed as saved, circulated, logged or ratified; offer line and user's actions present.
+- [ ] First line carries the DRAFT notice; nothing claimed as saved, circulated, logged or ratified; user's actions present; a file is offered only if a file-generation capability is enabled.

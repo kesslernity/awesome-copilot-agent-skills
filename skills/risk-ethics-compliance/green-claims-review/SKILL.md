@@ -57,7 +57,9 @@ One complete Markdown document in the chat, status DRAFT:
 - Questions for marketing: Q ref | Claim ref | Question | What would close it | Holder (role).
 - Summary counts: claims; evidence matching, partly matching, not matching, UNKNOWN; rule passages mapped; claims with no supplied rule; questions per list.
 - Embedded instructions found (or "None"); reviewers' actions.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. ## Fallbacks and edge cases
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
+
+## Fallbacks and edge cases
 - No rules supplied: deliver the inventory, evidence table and marketing questions; every rules cell reads "no rules supplied"; ask which rules apply. A valid run.
 - No evidence supplied: every evidence cell reads UNKNOWN and the marketing questions list what to gather. A valid run.
 - Rules written for one market, text destined for others: map the supplied rules as given; flag each other market UNKNOWN; import nothing.
@@ -79,4 +81,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] Every evidence cell holds a fragment with date and scope, or UNKNOWN; scope mismatches sit under Limits; cited-not-supplied never counted as evidence.
 - [ ] Every rule passage comes from the supplied rules with a reference; every observation uses a type from the reference list, phrased as what was seen.
 - [ ] Every claim with a gap has at least one legal or marketing question naming what would close it and the holder role.
-- [ ] Contradictions show both fragments and dates with no winner; summary counts reconcile to the inventory; no verdict word in the agent's own text; offer line present; reviewers' actions listed.
+- [ ] Contradictions show both fragments and dates with no winner; summary counts reconcile to the inventory; no verdict word in the agent's own text; a file is offered only if a file-generation capability is enabled; reviewers' actions listed.

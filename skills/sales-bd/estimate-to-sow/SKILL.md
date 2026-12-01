@@ -84,5 +84,5 @@ Before closing, confirm every item:
 - [ ] All arithmetic checks ran; every discrepancy is in the report with cell references; the user chose the route.
 - [ ] Every template placeholder is filled or marked `[TBC: field_name]`; none was silently deleted.
 - [ ] The draft's heading list and section count match the template's; any section whose word count differs from the template's by more than 10 percent, placeholders excluded, is flagged.
-- [ ] The title starts with `DRAFT-SOW-` with client, date and version; the DRAFT notice is the first body line; the closing report gives discrepancy count, route, `[TBC]` items, UNKNOWN list and the file offer.
+- [ ] The title starts with `DRAFT-SOW-` with client, date and version; the DRAFT notice is the first body line; the closing report gives discrepancy count, route, `[TBC]` items and UNKNOWN list; files are offered only if a file-generation capability is enabled.
 - [ ] No sentence claims a file was saved, sent, moved or deleted, and no sentence authorises anything.

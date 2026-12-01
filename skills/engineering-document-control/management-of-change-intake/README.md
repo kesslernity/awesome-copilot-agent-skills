@@ -29,7 +29,7 @@ Sections:
 
 Closing report: inputs and how reached; form used; counts of elements, identifiers, candidate documents, disciplines, questions and UNKNOWN; fallbacks taken; proposed user actions (confirm candidates with each discipline, obtain the number, route through the procedure), none performed by the agent; nothing was classified, approved or registered.
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the change was registered, approved, classified or a file saved.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the change was registered, approved, classified or a file saved.
 
 ## Use cases
 

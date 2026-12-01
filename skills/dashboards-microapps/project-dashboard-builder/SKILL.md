@@ -54,7 +54,7 @@ Reference files in this skill: references/content-mapping.md, read at Procedure 
 | Reviewed final (after the user's typed confirmation, per Rules) | dashboard-`<project>`-YYYY-MM-DD-final.html | Same, DRAFT ribbon removed and the footer's "Not yet reviewed." replaced by "Content confirmed by the user on YYYY-MM-DD." |
 | Optional share note | Cover note | Plain text for the user to paste into their own email |
 
-Each artefact carries its title, then the one-line downloadable file offer. Say plainly that the agent saved nothing.
+Each artefact carries its title. A file is offered only if a file-generation capability is enabled. Say plainly that the agent saved nothing.
 
 ## Fallbacks and edge cases
 - No project folder or no tracker files. Say plainly that no tracker was found for `<project>`. Offer two options: (a) the user runs the project-status-tracker skill first, or (b) pasted-summary mode: the user pastes a status summary, the agent parses it into the same five sections, and any section not covered renders "No data provided". The agent creates no folder; the user does.
@@ -89,4 +89,4 @@ Confirm every line before presenting the dashboard:
 - [ ] No {{PLACEHOLDER}} or REPEAT marker remains in the delivered source
 - [ ] Title matches dashboard-`<project>`-YYYY-MM-DD.html (or a -v2 variant) and the user was told to save it themselves
 - [ ] DRAFT ribbon and "Not yet reviewed." present unless the user typed confirmation for a -final version; -final has no DRAFT ribbon and no "Not yet reviewed" text
-- [ ] No tracker change, overwrite, deletion or send was claimed or performed; the one-line downloadable file offer is present
+- [ ] No tracker change, overwrite, deletion or send was claimed or performed; a file is offered only if a file-generation capability is enabled

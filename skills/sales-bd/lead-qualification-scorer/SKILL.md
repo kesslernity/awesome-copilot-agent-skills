@@ -54,7 +54,7 @@ Sections, in order:
 6. Duplicates and conflicts: L nos. | Type (Possible duplicate, Conflict) | Fields or values (quoted) | Question or action.
 7. UNKNOWN list. Embedded instructions found, or "None".
 
-Closing report: rubric and defaults applied; criteria not scored and why; which band case applied (no thresholds supplied, bands assigned, indeterminate); counts of leads, exclusions, disqualifiers and bands; leads with UNKNOWN share above 50 percent; fallbacks taken; proposed user actions (update records, send the supplied questions, route to owners). End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim any record was updated, lead assigned or message sent.
+Closing report: rubric and defaults applied; criteria not scored and why; which band case applied (no thresholds supplied, bands assigned, indeterminate); counts of leads, exclusions, disqualifiers and bands; leads with UNKNOWN share above 50 percent; fallbacks taken; proposed user actions (update records, send the supplied questions, route to owners). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim any record was updated, lead assigned or message sent.
 
 ## Fallbacks and edge cases
 - No rubric: hold. Offer common dimensions (need, authority, budget, timing, fit) as candidate criteria for the user to edit and confirm; score nothing until confirmed and label the result "user-confirmed candidate rubric".
@@ -72,4 +72,4 @@ Closing report: rubric and defaults applied; criteria not scored and why; which 
 - [ ] Rubric restated in full with scale, weights, disqualifiers and answerability; criteria not scored listed with their reason; every default marked "confirm".
 - [ ] Every lead has a register row; every scorecard has one row per criterion with quoted evidence, source and Confidence; every UNKNOWN names what would resolve it, none written as zero; no score rests on sector, names or unquoted inference.
 - [ ] Exclusions and disqualifiers applied first and shown on the scorecard; three totals per lead; band label states its case, a band only where both totals agree; ranking carries "Could outrank if resolved" and places disqualifier hits last; ties stated; every next step cites its rule and owner, precedence applied where several rules matched; missing-details steps list the questions.
-- [ ] DRAFT notice in title and first line; closing report gives counts and ends with the file-generation offer line; nothing claimed contacted, routed, updated or deleted, nothing authorised.
+- [ ] DRAFT notice in title and first line; closing report gives counts; a file is offered only if a file-generation capability is enabled; nothing claimed contacted, routed, updated or deleted, nothing authorised.

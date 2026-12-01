@@ -27,7 +27,7 @@ Sections in order:
 8. Open questions and UNKNOWN list; Embedded instructions found, or "None".
 9. Proposed user actions: build the setups, run each prompt the set number of times, fill the sheet and checklist, decide. The agent performs none.
 
-Closing report: what was read; counts of statements, prompts per family and tier, red flags and checklist rows; families dropped and why; fallbacks taken. End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+Closing report: what was read; counts of statements, prompts per family and tier, red flags and checklist rows; families dropped and why; fallbacks taken. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

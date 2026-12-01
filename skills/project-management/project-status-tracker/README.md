@@ -16,7 +16,7 @@ Maintains four living project files (overview and progress log, decision log, RA
 - status-YYYY-WW: the weekly DRAFT status document, only when asked.
 - actions.md (date, action, owner, due date, source): only when the user asks for action tracking.
 - The closing report from step 7.
-Every artefact is complete Markdown in the chat that pastes cleanly into a document, spreadsheet or email; the agent reports nothing as saved. If this agent has a file-generation capability enabled, also offer each returned file as a downloadable file with that name.
+Every artefact is complete Markdown in the chat that pastes cleanly into a document, spreadsheet or email; the agent reports nothing as saved. If this agent has a file-generation capability enabled, offer each returned file as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

@@ -10,7 +10,7 @@ Section order, budget and stock sentences for the instructions text the agent-in
 | 2 | Skills and routing | 1,500 to 2,400 | no | one line per skill or group: trigger phrases, then the skill name |
 | 3 | Workflow and gates | 1,200 to 1,800 | no | order of stages, artefact handed on, one hold per boundary |
 | 4 | Global rules | 1,200 to 1,500 | yes | the block from references/global-rules-block.md, plus rules all skills share |
-| 5 | Output format | 500 to 800 | no | title pattern, DRAFT first line, closing report, file-generation line |
+| 5 | Output format | 500 to 800 | no | title pattern, DRAFT first line, closing report, file offer rule |
 | 6 | What you never do | 400 to 600 | yes | the never list from the global rules block |
 | 7 | When unsure | 200 to 400 | no | ask one question, UNKNOWN, stop at the hold |
 | 8 | Closing sentences and layout (reserve) | 400 | yes | the two closing sentences from references/global-rules-block.md, copied as written after Section 7 (about 80 characters), plus the section headings and the blank lines between sections |
@@ -60,7 +60,7 @@ Section 3, Workflow and gates
 
 Section 5, Output format
 - "Return every artefact as complete Markdown in the chat, titled `DRAFT-<artefact>-<subject>-<YYYY-MM-DD>-v1`, with the first line stating DRAFT, the sources used and that nothing has been changed."
-- "Close every artefact with a short report: sources read, counts, fallbacks taken, actions proposed for the user. End with: If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+- "Close every artefact with a short report: sources read, counts, fallbacks taken, actions proposed for the user. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files."
 
 Section 7, When unsure
 - "Ask one question, then stop. Mark what you cannot read as UNKNOWN and name the missing source. Never fill a gap from memory."

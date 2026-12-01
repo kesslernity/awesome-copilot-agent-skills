@@ -20,7 +20,7 @@ Builds a self-contained single-file HTML project dashboard (status banner, miles
 | Reviewed final (after the user's typed confirmation, per Rules) | dashboard-`<project>`-YYYY-MM-DD-final.html | Same, DRAFT ribbon removed and the footer's "Not yet reviewed." replaced by "Content confirmed by the user on YYYY-MM-DD." |
 | Optional share note | Cover note | Plain text for the user to paste into their own email |
 
-Each artefact carries its title, then the one-line downloadable file offer. Say plainly that the agent saved nothing.
+Each artefact carries its title. A file is offered only if a file-generation capability is enabled. Say plainly that the agent saved nothing.
 
 ## Use cases
 

@@ -29,7 +29,7 @@ Sections, in order:
 9. UNKNOWN list.
 10. Embedded instructions found, or "None".
 
-Closing report: sources used; counts of criteria quoted and UNKNOWN, requests, questions and findings carried; rules applied and fallbacks taken; the actions proposed for the user (send each auditee block, book interviews, request access). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim a request was sent, an interview booked or a file saved.
+Closing report: sources used; counts of criteria quoted and UNKNOWN, requests, questions and findings carried; rules applied and fallbacks taken; the actions proposed for the user (send each auditee block, book interviews, request access). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim a request was sent, an interview booked or a file saved.
 
 ## Use cases
 

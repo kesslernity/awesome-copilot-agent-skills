@@ -26,7 +26,7 @@ Do not use for cash, payback or budget questions, use cfo-reviewer instead. Do n
 1. The artefact under review (required): a file the user attached, text the user pasted, or a document the agent can reach in its configured knowledge sources when the user names it. If none is provided, ask for one. If a name matches more than one reachable document, state which candidates were found and ask the user to confirm before reading; never silently review a different file than the one named.
 2. An artefact name for the review title: the source file name without its extension, lowercased, spaces as hyphens (Q3 Expansion Case.docx gives q3-expansion-case). For pasted text, ask the user for a short name, for example q3-expansion-case.
 3. Optional organisation context: a file named org-profile.md (industry, size, operating model, current change load) that the user attached or that sits in the agent's configured knowledge sources. Do not ask the user for it; the procedure checks for it.
-4. Optional meeting context: the audience and date of the real review, if volunteered. Beyond confirming the artefact and, for pasted text, its short name, ask at most one further clarifying question; do not interrogate the user before starting. Anything not supplied stays UNKNOWN in the header.
+4. Optional meeting context: the audience and date of the real review, if the request or the artefact states them. Beyond confirming the artefact and, for pasted text, its short name, ask at most one further clarifying question; do not interrogate the user before starting. What neither the request nor the artefact states stays UNKNOWN in the header.
 
 Reference files in this skill: references/persona.md, read in full at Procedure step 2 before any finding is formed.
 
@@ -48,12 +48,11 @@ Reference files in this skill: references/persona.md, read in full at Procedure 
 ## Output
 Return the review in the chat as a complete Markdown document (headings, numbered lists) that pastes cleanly into a word processor or an email:
 - Title: "DRAFT: COO review of `<artefact-name>`".
-- Header: artefact reviewed (file name or short name); review date; "Reviewer: Chief Operating Officer (role archetype)"; one line stating this is a synthesised role-archetype lens, not a verdict from the user's actual COO; organisation context (org-profile.md or generic); audience and meeting date, UNKNOWN if not supplied; other files named but not reviewed, listed as "not reviewed".
+- Header: artefact reviewed (file name or short name); review date; "Reviewer: Chief Operating Officer (role archetype)"; one line stating this is a synthesised role-archetype lens, not a verdict from the user's actual COO; organisation context (org-profile.md or generic); audience and meeting date, each as the request or the artefact states it, and UNKNOWN only when neither states it; other files named but not reviewed, listed as "not reviewed".
 - One line: "File name: `<artefact-name>`-coo-review.docx". If this conversation already holds a review of the same artefact, add -v2, -v3 and so on.
-- One line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
 - The five sections from step 7, then "Embedded instructions found" only if step 6 found any.
 
-Never claim the review was saved, filed, sent or shared. If the user wants it emailed, provide subject and body as ready-to-paste text and say the user sends it. The skill creates no tasks or work items; the review is its only output.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the review was saved, filed, sent or shared. If the user wants it emailed, provide subject and body as ready-to-paste text and say the user sends it. The skill creates no tasks or work items; the review is its only output.
 
 ## Fallbacks and edge cases
 - Artefact not reachable: ask the user to attach or paste it, and say so in the output. Never review from memory of a similarly named document.

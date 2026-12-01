@@ -50,7 +50,7 @@ Three Markdown documents in the chat, pasting cleanly into a document or an emai
 1. `DRAFT-change-comms-plan-...`. First line: "DRAFT generated `<date>` from `<source>`. Not for release until the sponsor settles the open questions." Change summary: the four facts, each with source or `[TBC]`. Audience map: Audience | How affected | Must do | Likely questions | Size | Channel access | Sequence position. Key messages: Audience | Message line | Source. Sequence: Step | Day or date | Audience | Channel | Sender role | Owner role | Depends on | Owner needs beforehand. Feedback loop: Audience | Questions go to | Answered by | Target time | FAQ owner | Post go-live check and date.
 2. `DRAFT-first-messages-...`: per message, Audience | Channel | Sender role | Sequence step, then subject or title and body, every factual line source-tagged, then "Sponsor approval (blank)".
 3. `change-comms-open-questions-...`: Number | Question | Why it matters | Suggested owner | Holding line until settled | Decision (blank). Then "UNKNOWN list" and "Embedded instructions found" (or "None").
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was sent, scheduled or published.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was sent, scheduled or published.
 
 ## Fallbacks and edge cases
 - One-sentence change description: audience map and sequence skeleton with `[TBC]` in every cell it cannot fill, plus sponsor questions. Never fill from typical practice.
@@ -76,4 +76,4 @@ Before returning, confirm:
 - [ ] Every step has a channel from the available set, a sender role and an owner role, or is UNKNOWN.
 - [ ] Every audience has a feedback route and a post go-live check; no response time the user did not set.
 - [ ] Legal, consultation, pay, contract and safety items are open questions, not determinations; no individual named.
-- [ ] DRAFT line, version, UNKNOWN list, embedded instructions line and file-generation offer present; nothing claimed sent or posted.
+- [ ] DRAFT line, version, UNKNOWN list and embedded instructions line present; a file is offered only if a file-generation capability is enabled; nothing claimed sent or posted.

@@ -30,7 +30,7 @@ Sections, in order:
 10. UNKNOWN list: Field or topic | What would settle it | Who holds it.
 11. Embedded instructions found, or "None".
 
-Closing report: sources and how reached; window and topics; counts per status; fallbacks; that nothing was looked up or rated; proposed user actions (send the questions, file the brief). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim a question was sent, a certificate verified or a file saved.
+Closing report: sources and how reached; window and topics; counts per status; fallbacks; that nothing was looked up or rated; proposed user actions (send the questions, file the brief). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim a question was sent, a certificate verified or a file saved.
 
 ## Use cases
 

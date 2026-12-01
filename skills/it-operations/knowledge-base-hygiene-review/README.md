@@ -27,7 +27,7 @@ Sections:
 
 Closing report: sources, parameters, counts per signal code and proposed action, fallbacks taken; nothing was edited, merged, moved, retired or deleted.
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

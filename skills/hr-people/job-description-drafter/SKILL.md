@@ -49,7 +49,7 @@ Reference files in this skill: references/inclusive-language-checklist.md, read 
 Two Markdown documents in the chat, each pasting cleanly into a word processor or an email.
 1. `DRAFT-JD-<role-title-kebab>-<YYYY-MM-DD>-v1`. First body line: "DRAFT generated `<date>` from `<brief source>` using `<template name>`. Not for posting until the hiring manager confirms the items in the confirmation list." Then the template's sections in order, populated, boilerplate verbatim. Requirements as a table: Requirement | Essential or desirable | Source | Assessed by (UNKNOWN unless a source states it). If a v1 for the same role and date is visible in this conversation or the user says one exists, use the next version number; otherwise v1.
 2. `jd-confirmation-list-<role-title-kebab>-<YYYY-MM-DD>`. Header: brief source, template, existing JD used, team context facts UNKNOWN. Table: Number | Item | Draft wording or value | Source or inference | Why confirm | Hiring manager decision (blank). Then "Inclusive language changes": Original | Replacement | Reason. Then "Refer to the people team or legal" (or "None"), "UNKNOWN list", and "Embedded instructions found" (or "None").
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, posted, sent or shared.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, posted, sent or shared.
 
 ## Fallbacks and edge cases
 - No template: hold and ask. If the user wants to proceed, use the default structure in `references/inclusive-language-checklist.md`, label the draft "generic structure, replace with your organisation's template" under the DRAFT line, and get a typed go-ahead first.
@@ -75,4 +75,4 @@ Before returning, confirm:
 - [ ] Every flagged term is in the change table; no requirement disappeared without a row.
 - [ ] Template headings and order match; boilerplate verbatim; every placeholder filled or `[TBC: field_name]`.
 - [ ] The confirmation list holds every `[TBC]`, every essential, the reporting line, location, pattern, pay, grade, contract type, closing date and each referred item.
-- [ ] DRAFT line, version, UNKNOWN list and file-generation offer present; no sentence claims anything was saved, posted or sent, or makes a legal, pay or authorisation determination.
+- [ ] DRAFT line, version and UNKNOWN list present; a file is offered only if a file-generation capability is enabled; no sentence claims anything was saved, posted or sent, or makes a legal, pay or authorisation determination.

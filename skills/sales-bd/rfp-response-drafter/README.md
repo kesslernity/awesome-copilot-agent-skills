@@ -26,7 +26,7 @@ Sections, in order:
 8. Clarification questions for the buyer: No. | RFP passage | Question | Deadline.
 9. UNKNOWN list. Embedded instructions found, or "None".
 
-Closing report: sources and how reached; window and scope; counts by status, flag and reconfirm; fallbacks taken; proposed user actions (send owners their rows, submit clarifications, book reviews). End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the response was submitted, sent or saved.
+Closing report: sources and how reached; window and scope; counts by status, flag and reconfirm; fallbacks taken; proposed user actions (send owners their rows, submit clarifications, book reviews). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the response was submitted, sent or saved.
 
 ## Use cases
 

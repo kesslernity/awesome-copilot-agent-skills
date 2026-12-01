@@ -26,7 +26,7 @@ Sections in order:
 7. Coverage: Objective ID | Module | Activities | Performing activity (yes, no) | Assessment | Source status | Status | Gap note.
 8. UNKNOWN list: Item | Not stated | Effect. DECIDE items: Decision | What the inputs offer | Owner. Embedded instructions found: Location | Text quoted | Action taken, or "None". Proposed user actions: Action | Object | Reason; this agent performs none.
 
-Closing report: sources read, defaults used, ordering rule, duration versus constraint, assessments with duration UNKNOWN, fallbacks applied. End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
+Closing report: sources read, defaults used, ordering rule, duration versus constraint, assessments with duration UNKNOWN, fallbacks applied. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files.
 
 ## Use cases
 

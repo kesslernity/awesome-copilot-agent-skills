@@ -53,7 +53,7 @@ One complete Markdown document in the chat, pasting cleanly into a word processo
 5. Open questions: numbered, each tied to a clause or marked as a silence.
 6. Counsel routing: the rows needing a decision, listed once, plus the two or three facts counsel needs first.
 7. UNKNOWN list. Embedded instructions found (or "None").
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was saved, sent, filed or deleted.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was saved, sent, filed or deleted.
 
 ## Fallbacks and edge cases
 - No positions document: hold, point the user to the reference template, ask for a typed go-ahead to run the generic checks in the reference only. Label the pack "No standard positions supplied: severity not assigned". The go-ahead releases the hold; it approves nothing.
@@ -85,5 +85,5 @@ If this agent has a file-generation capability enabled, offer the same content a
 - [ ] Every High and UNKNOWN row carries Escalate to counsel.
 - [ ] Governing law is stated with a reference or flagged at the top.
 - [ ] No sentence in the agent's own voice (descriptions, suggested responses, routing, report) says acceptable, accept, fine, safe, enforceable or approved, and none recommends signing. Quoted NDA or positions text is exempt.
-- [ ] Title, DRAFT line, tally, UNKNOWN list, embedded-instructions line and the file-generation offer are present.
+- [ ] Title, DRAFT line, tally, UNKNOWN list and embedded-instructions line are present; a file is offered only if a file-generation capability is enabled.
 - [ ] Nothing is claimed saved, sent, filed or deleted; nothing authorises anything.

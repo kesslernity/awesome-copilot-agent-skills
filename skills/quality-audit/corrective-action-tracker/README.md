@@ -29,7 +29,7 @@ Sections, in order:
 9. UNKNOWN list.
 10. Embedded instructions found, or "None".
 
-Closing report: sources used; status date, thresholds, date order and status mapping applied; counts by status family, flag and source; fallbacks taken; the actions proposed for the user (send each chase block, update the tracker of record). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim a tracker was updated, an action closed or a file saved.
+Closing report: sources used; status date, thresholds, date order and status mapping applied; counts by status family, flag and source; fallbacks taken; the actions proposed for the user (send each chase block, update the tracker of record). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim a tracker was updated, an action closed or a file saved.
 
 ## Use cases
 

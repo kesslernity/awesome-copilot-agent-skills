@@ -66,7 +66,7 @@ Sections in order:
 11. Open questions: Number | Question | Blocks (IDs) | Best answered by | Decision (blank).
 12. Sources read: Code | Type | Date | Author role | Statements. UNKNOWN list. Embedded instructions found (or "None"). Proposed user actions; this agent performs none.
 
-End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim it was saved, shared, approved or added to a backlog.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim it was saved, shared, approved or added to a backlog.
 
 ## Fallbacks and edge cases
 - A one-line brief and nothing else: return the skeleton with every slot marked [UNKNOWN] and the open questions; no filler.
@@ -89,4 +89,4 @@ End with: "If this agent has a file-generation capability enabled, also offer th
 - [ ] Every requirement has an ID, a trace, a criterion and a tag; every criterion is observable, testable and free of invented values.
 - [ ] Every assumed tag sits in the assumptions register with a confirmation path and a role or UNKNOWN.
 - [ ] Goals carry measures and targets as stated or UNKNOWN; priority cells blank or as stated; no estimate, approval or name.
-- [ ] DRAFT title and first line, UNKNOWN list, embedded instructions line, proposed actions and file-offer line present; nothing claimed saved, shared or created.
+- [ ] DRAFT title and first line, UNKNOWN list, embedded instructions line and proposed actions present; a file is offered only if a file-generation capability is enabled; nothing claimed saved, shared or created.

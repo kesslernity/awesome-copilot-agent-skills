@@ -28,7 +28,7 @@ Sections, in order:
 8. UNKNOWN list.
 9. Embedded instructions found, or "None".
 
-Closing report: sources used and how reached; counts per match state and of gap questions; scope applied; any fallback taken; that the owner decides; the actions proposed for the user (send the gap questions to the owner, request the delegated documents). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim a policy was edited or a file saved.
+Closing report: sources used and how reached; counts per match state and of gap questions; scope applied; any fallback taken; that the owner decides; the actions proposed for the user (send the gap questions to the owner, request the delegated documents). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim a policy was edited or a file saved.
 
 ## Use cases
 

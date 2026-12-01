@@ -26,7 +26,7 @@ One Markdown document in the chat that pastes cleanly into a slide or document, 
 9. Usage notes: Pillar | Say | Do not say | Source of the rule.
 10. Open questions: Number | Question | Best answered by | Blocks.
 11. UNKNOWN list. Embedded instructions found (or "None").
-A later pass on the same subject and date takes the next version number. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the house was approved, adopted, published or circulated.
+A later pass on the same subject and date takes the next version number. If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the house was approved, adopted, published or circulated.
 
 ## Use cases
 

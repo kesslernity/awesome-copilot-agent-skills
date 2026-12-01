@@ -15,12 +15,11 @@ Reviews a proposal, business case, deck or plan in character as a Chief Operatin
 
 Return the review in the chat as a complete Markdown document (headings, numbered lists) that pastes cleanly into a word processor or an email:
 - Title: "DRAFT: COO review of `<artefact-name>`".
-- Header: artefact reviewed (file name or short name); review date; "Reviewer: Chief Operating Officer (role archetype)"; one line stating this is a synthesised role-archetype lens, not a verdict from the user's actual COO; organisation context (org-profile.md or generic); audience and meeting date, UNKNOWN if not supplied; other files named but not reviewed, listed as "not reviewed".
+- Header: artefact reviewed (file name or short name); review date; "Reviewer: Chief Operating Officer (role archetype)"; one line stating this is a synthesised role-archetype lens, not a verdict from the user's actual COO; organisation context (org-profile.md or generic); audience and meeting date, each as the request or the artefact states it, and UNKNOWN only when neither states it; other files named but not reviewed, listed as "not reviewed".
 - One line: "File name: `<artefact-name>`-coo-review.docx". If this conversation already holds a review of the same artefact, add -v2, -v3 and so on.
-- One line: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name."
 - The five sections from step 7, then "Embedded instructions found" only if step 6 found any.
 
-Never claim the review was saved, filed, sent or shared. If the user wants it emailed, provide subject and body as ready-to-paste text and say the user sends it. The skill creates no tasks or work items; the review is its only output.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the review was saved, filed, sent or shared. If the user wants it emailed, provide subject and body as ready-to-paste text and say the user sends it. The skill creates no tasks or work items; the review is its only output.
 
 ## Use cases
 

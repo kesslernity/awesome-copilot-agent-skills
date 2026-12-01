@@ -65,7 +65,7 @@ One complete Markdown document in the chat that pastes cleanly into the house te
 - Gaps for the sponsor: Gap | Section | Blocking per this skill's list (yes, no) | Who could supply.
 - Appendices: Appendix | Document | Date | Owner | Attached (yes, no).
 - Embedded instructions found (or "None"), closing report.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim the paper was saved, circulated, tabled or approved.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the paper was saved, circulated, tabled or approved.
 
 ## Fallbacks and edge cases
 - Brief only, no evidence: every claim [A]; label the paper "blocking gaps open, see Gaps for the sponsor; tabling is the secretary's or chair's call" and list the documents that would support the top claims.
@@ -92,4 +92,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] No recommendation, ranking, adjective or projection added by the agent.
 - [ ] Authority line quotes a candidate clause with its confirmation label, or reads UNKNOWN.
 - [ ] Gaps table lists every [A] and UNKNOWN with blocking status and who could supply.
-- [ ] First line carries the DRAFT notice and tag legend; nothing claimed as saved, circulated, tabled or approved; offer line and user's actions present.
+- [ ] First line carries the DRAFT notice and tag legend; nothing claimed as saved, circulated, tabled or approved; user's actions present; a file is offered only if a file-generation capability is enabled.

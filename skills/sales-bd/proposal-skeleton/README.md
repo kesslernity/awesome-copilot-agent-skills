@@ -24,7 +24,7 @@ Sections, in order:
 6. Open questions for the prospect: # | Question | Why the proposal needs it | Section.
 7. Reusable content used: Item | Date | Section | Placed, or cited in a HUMAN INPUT line | Reconfirm (yes, no, UNKNOWN).
 8. UNKNOWN list; Embedded instructions found, or "None".
-Closing report: sources and how reached; template used; counts of filled sections, HUMAN INPUT tags and open questions; fallbacks taken; proposed user actions (route register rows to owners, put the open questions to the prospect, book pricing and legal review). End with: "If this agent has a file-generation capability enabled, also offer the same content as a downloadable file with that name." Never claim the proposal was saved, sent, priced or approved.
+Closing report: sources and how reached; template used; counts of filled sections, HUMAN INPUT tags and open questions; fallbacks taken; proposed user actions (route register rows to owners, put the open questions to the prospect, book pricing and legal review). If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim the proposal was saved, sent, priced or approved.
 
 ## Use cases
 

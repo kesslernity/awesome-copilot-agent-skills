@@ -52,7 +52,7 @@ One complete Markdown document in the chat:
 - Not mapped: Ref | Text | Reason (opinion, intention, recommendation, out of scope).
 - Summary counts: claims found (the count of C refs), Supported, Partly supported, Contradicted, UNKNOWN, not mapped (the count of N refs).
 - Embedded instructions found (or "None"); reviewer's actions.
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never state that a claim is true, false, verified or cleared for publication.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never state that a claim is true, false, verified or cleared for publication.
 
 ## Fallbacks and edge cases
 - No sources supplied: produce the claims map with every rating UNKNOWN and a full gap-question list; say so, this is a valid run.
@@ -81,4 +81,4 @@ Before closing, confirm every item; fix anything unchecked first.
 - [ ] Every claim not rated Supported has one specific gap question with a likely holder.
 - [ ] Contradictions show both fragments and dates; no winner chosen.
 - [ ] Supported + Partly supported + Contradicted + UNKNOWN equals claims found; the Not mapped count equals the N refs listed.
-- [ ] No truth, compliance, legal or safety verdict anywhere; offer line present; reviewer's actions listed.
+- [ ] No truth, compliance, legal or safety verdict anywhere; a file is offered only if a file-generation capability is enabled; reviewer's actions listed.

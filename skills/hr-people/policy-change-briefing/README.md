@@ -19,7 +19,7 @@ Four Markdown documents in the chat, ready to paste into a word processor or an 
 2. `DRAFT-employee-briefing-...`. First line: "DRAFT generated `<date>` from `<new version>` compared with `<previous version>`. Not for release until the open questions are settled." Then the step 4 sections.
 3. `DRAFT-manager-faq-...`: Number | Question | Answer | Clause reference | Status (answered, open question N). Closing note: "Answers restate the policy; they do not add to it."
 4. `open-questions-for-hr-...`: Number | Question | Clause | Why it matters | Suggested owner (policy owner, legal, payroll, `[TBC]`) | Holding line for managers | Decision (blank). Then the UNKNOWN list and Embedded instructions found (or "None").
-If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about files. Never claim anything was published, sent, saved or shared.
+If this agent has a file-generation capability enabled, offer the same content as a downloadable file with that name; otherwise say nothing about downloadable files. Never claim anything was published, sent, saved or shared.
 
 ## Use cases
 
