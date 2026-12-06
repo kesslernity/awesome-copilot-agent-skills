@@ -91,6 +91,18 @@ Keep that form if you edit a description. The checker fails on invalid YAML befo
 | Ninth skill will not add | Eight per agent; split into two agents (the executive review suite is two packs for this reason) |
 | Agent answers as if it saved or sent something | It did not; every skill here is instructed to propose actions for you to perform, and an instruction is not a technical control. Report it as a skill bug if the wording implies otherwise |
 
+### Why your agent ignores the skill
+
+The skill uploaded but the agent answers without it. Five checks, in this order:
+
+1. **Use the description's words.** The agent picks a skill by reading its description. Ask for the task in the description's own words before you change anything else.
+2. **One job per request.** Ask for one task, confirm the result, then ask for the next.
+3. **Check the Instructions.** Open the Instructions block from the skill's page, or the pack's `agent-instructions.md`, copy all of it and paste it into the agent's **Instructions** field. Both tell the agent which skill to use for which request.
+4. **Check the upload.** The skill should be listed under **Skills** in **Configure**. Upload the whole zip, never `SKILL.md` alone; for a pack, the zips inside the bundle's `skills/` folder, not the bundle.
+5. **Change the description last.** If the skill still does not run, the description may not match the way your team asks. Changing it means editing `SKILL.md`, keeping the `description: >-` block form, zipping the folder again and uploading the new zip; test again in **Preview**.
+
+For the Instructions field itself, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=setup_guide&utm_campaign=agent_skills_repo&utm_content=design_guide_setup_guide), $19, covers twelve patterns. Optional and paid; none of the checks above needs it. I am the author and the seller.
+
 ## 9. Try it in Copilot Cowork instead
 
 The file shape is the same folder-plus-`SKILL.md`. This repo rewrote these skills for agents, so they no longer assume Cowork's built-in skills or OneDrive save paths; they still read correctly there too. The sibling repository awesome-copilot-cowork-skills holds and maintains the Cowork-native versions.

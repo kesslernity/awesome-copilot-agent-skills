@@ -19,6 +19,8 @@ Skills in this pack (6, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one actuals versus budget extract and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_finance), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Explain the variances in this extract for the management pack." Expect a header line naming budget-variance-explainer and the draft title, a Scope table stating the sign convention and materiality rule applied, a reconciliation check, the ranked variance table, driver hypotheses phrased as questions with the role who could confirm each, a commentary draft with every driver marked "to confirm", and no sentence that asserts a cause.
 2. "Here is the accounts payable exception list; propose a next action for each line." Expect a header line naming invoice-exception-review, a Scope table with tolerances reading UNKNOWN unless a payables policy was supplied, one proposed action per line from the skill's fixed vocabulary, masked vendor detail differences, query drafts, and a numbered list of actions for the clerk. Nothing should read as released, approved or paid.

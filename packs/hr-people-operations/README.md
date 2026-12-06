@@ -17,6 +17,8 @@ Skills in this pack (4, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one policy document and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_hr_people_operations), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. Attach a leave policy and ask: "What does the leave policy say about carrying over unused annual leave?" Expect the line "Skill used: policy-question-answerer, mode draft-only", an outcome label, an answer under 250 words with a clause reference or UNKNOWN on every sentence, the tables of clauses relied on, aspects not covered and documents read, then the UNKNOWN list. Check that no figure is computed for the asker and nothing comes from outside the document.
 2. Attach two versions of a policy and ask: "What changed, and brief the managers." Expect one confirmation hold (which version is new, whether a change note exists, the audience), then after your reply the change log with both wordings per changed clause, the DRAFT employee briefing, the DRAFT manager FAQ with a clause reference or an open question number on every answer, and the open questions with holding lines. Check that every reduced entitlement is labelled a reduction and no reason appears that the change note does not give.

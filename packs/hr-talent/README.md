@@ -18,6 +18,8 @@ Skills in this pack (5, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one role brief and the job description template and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_hr_talent), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Draft a job description for this role from the attached brief; our template is attached too." Expect a header naming job-description-drafter and the sources, the DRAFT job description in the template's sections with a requirements table (Requirement | Essential or desirable | Source | Assessed by), then the confirmation list with numbered items for the hiring manager, the inclusive language change table, and [TBC: ...] for grade, salary, contract type and closing date. Nothing should appear that the brief, the template or you did not supply.
 2. "Now build the interview scorecard for it, two interviewers, 60 minutes." Expect the DRAFT scorecard: five to eight competencies each traced to a line of the job description, questions with probes, four-level anchors written as observable behaviours, a blank scoring sheet, a panel plan whose minutes fit the 60 available, and a confirmation list. Check that no question touches a prohibited topic and that no anchor uses adjectives or the word fit.

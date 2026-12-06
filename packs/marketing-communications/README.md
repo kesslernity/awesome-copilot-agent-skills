@@ -21,6 +21,8 @@ Skills in this pack (8, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one set of announcement facts with the style guide and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_marketing_communications), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Announce this change to all staff as an email; the facts and the style guide are attached." Expect a header line naming announcement-drafter and the draft title, a DRAFT notice reading not approved and not sent, a voice note, the announcement ready to paste, a fact trace tying every sentence to a stated fact or UNKNOWN, the reader questions table, an approvals checklist with every status blank, pre-send checks, and no sentence the facts do not support.
 2. "Write a case study from these engagement notes for our website." Expect a header line naming case-study-drafter, anonymisation level "full" applied by default, the draft with situation, approach and outcome, an outcome table with a grade and a source on every result, no quote unless one was supplied with speaker role and permission, an anonymisation log marked internal, and a confidentiality checklist left open with the items that block publication marked.

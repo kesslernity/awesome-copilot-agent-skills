@@ -69,6 +69,45 @@ def skill_readme(d, meta, cat):
     (d / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")   # GitHub renders it when the folder is opened; the zip builder never includes it
     return {"category": cat, "name": name, "title": title, "desc": desc}
 
+def start_here(p):
+    """START-HERE.md for a pack bundle: the upload steps, what to check when the upload fails or the agent ignores a skill,
+    and the way back to the pack's page. Pack bundles only: a single-skill zip ships its payload and nothing else, because
+    every file in a skill zip reaches the agent."""
+    title = (p / "README.md").read_text().splitlines()[0].lstrip("# ").replace("Pack: ", "") if (p / "README.md").exists() else p.name
+    n = len([l for l in (p / "skills.txt").read_text().splitlines() if l.strip()])
+    guide = f"https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=zip&utm_campaign=agent_skills_repo&utm_content=design_guide_zip_{p.name.replace('-', '_')}"
+    return "\n".join([
+        f"# Start here: {title}",
+        "",
+        f"This bundle holds {n} skill zips in `skills/`, the agent's Instructions (`agent-instructions.md`), the starters (`conversation-starters.md`) and the pack page (`README.md`). Unzip it first: you upload the zips inside `skills/`, never this bundle.",
+        "",
+        "Before you start: custom skills are a preview feature. You need a Microsoft 365 Copilot licence and Frontier access. If **Agents & Skills** does not appear in Copilot chat, ask your Microsoft 365 admin; the skills will not appear until then.",
+        "",
+        "## Build the agent",
+        "",
+        "1. In Copilot chat, select **Agents & Skills**, then **New agent**.",
+        "2. Open **Configure**. Open `agent-instructions.md`, copy all of it and paste it into **Instructions**. Expand **Skills**, select **Add**, and upload each zip from `skills/`, one at a time.",
+        "3. Open **Preview** and run the test prompts in `README.md` before you share the agent.",
+        "",
+        "Up to eight skills fit in one agent.",
+        "",
+        "## If the upload fails or the agent ignores a skill",
+        "",
+        "- **No Skills section in Configure.** Check your Frontier enrolment, then whether your tenant uses Microsoft Purview Information Barriers (those tenants cannot use custom skills in this preview).",
+        "- **Upload rejected.** Upload a whole zip from `skills/`, never `SKILL.md` on its own and never this bundle. On a YAML error, download a fresh copy of the bundle and try again; if you edited a `SKILL.md`, put its `description: >-` block back exactly as it shipped.",
+        "- **The skill never runs.** The agent picks a skill by reading its description. Use the description's words in your request, give the agent one job per request, and check that the Instructions from `agent-instructions.md` are pasted in full.",
+        "- **Knowledge files greyed out.** Skills and uploaded knowledge files cannot be combined yet. Point the agent at a SharePoint library or OneDrive folder instead.",
+        "- **A ninth skill is refused.** The limit is eight per agent.",
+        "",
+        "More in the setup guide: https://github.com/kesslernity/awesome-copilot-agent-skills/blob/main/docs/SETUP-GUIDE.md",
+        "",
+        f"Pack page: https://github.com/kesslernity/awesome-copilot-agent-skills/tree/main/packs/{p.name}",
+        "",
+        "Free under CC BY-SA 4.0. The agent prepares; you decide.",
+        "",
+        f"Optional, paid, and nothing above needs it: if you rewrite the Instructions for your own team, the Agent Instruction Block Design Guide, $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller. {guide}",
+        ""])
+
 def main():
     rows = []
     for f in sorted(SKILLS.rglob("SKILL.md")):
@@ -108,6 +147,7 @@ def main():
         with zipfile.ZipFile(ROOT / "dist" / "packs" / f"{p.name}.zip", "w", zipfile.ZIP_DEFLATED) as z:
             for f in ("agent-instructions.md", "conversation-starters.md", "README.md", "skills.txt"):
                 if (p / f).exists(): z.write(p / f, f)
+            z.writestr(zipfile.ZipInfo("START-HERE.md", date_time=(2026, 1, 1, 0, 0, 0)), start_here(p), zipfile.ZIP_DEFLATED)
             for sname in [l.strip() for l in (p / "skills.txt").read_text().splitlines() if l.strip()]:
                 zp = ROOT / "dist" / "zips" / f"{sname}.zip"
                 if zp.exists(): z.write(zp, f"skills/{sname}.zip")

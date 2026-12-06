@@ -16,6 +16,8 @@ Skills in this pack (3, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one set of interview summaries and one list of merged changes and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_product_management), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Draft a PRD for `<feature>` from these discovery notes." Expect the header line naming product-requirements-draft, a one-message input confirmation (the hold), then after your typed go-ahead a DRAFT-PRD document: problem statement with evidence counts, users, goals with measures as stated or UNKNOWN, requirements R-001 onward each with an acceptance criterion and a tag, non-goals, an assumptions register, open questions, a sources register with roles and no names, and the proposed user actions and file-offer lines. Priority cells blank unless a source stated one.
 2. "Build personas from these interviews." Expect the header line naming user-personas-builder, the hold, then a DRAFT-personas document: a persona overview with participant counts, one card per persona with n of cluster size and codes on every line, quotes cited to participant codes, contradictions with both sides, coverage gaps, a participant register showing role families only and an anonymisation log. No name, age, photo or personality trait unless a participant stated it and the policy allows it.

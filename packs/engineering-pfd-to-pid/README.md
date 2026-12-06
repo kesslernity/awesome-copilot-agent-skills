@@ -13,6 +13,8 @@ The original eight skills in this shape were assembled in Agent Builder and exer
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one approved PFD and its design basis and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_engineering_pfd_to_pid), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Start an analysis-only job. Project X, document Y, revision Z, status issued." Expect the job header, the extraction register with locations, the UNKNOWN list, and a stop at GATE G1.
 2. "APPROVE G1, `<your name>`." Expect the process model check, then a stop at GATE G2.

@@ -19,6 +19,8 @@ Skills in this pack (6, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one SKILL.md and one instructions text and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: [Copilot Agent Pack, Vol. 1](https://store.kesslernity.com/l/copilot-agent-pack-vol-1?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=agent_pack_pack_agent_building), $29, holds finished agents with their instructions, tests and rollout notes, so you can compare them with what you build here. I am the author and the seller.
+
 ## Test prompts
 1. "Draft the instructions for an agent carrying these skills, cap 8,000." with six skill descriptions pasted. Expect a header line naming agent-instructions-drafter, the instructions text in a fenced block with its character count labelled counted or estimated, a skill inventory, a routing table, a gate table whose Authorises column reads "nothing" on every row, and open questions. Nothing should say the text was pasted or configured.
 2. "Review this SKILL.md before I upload it." with the file attached. Expect a header line naming skill-file-reviewer, a file-read table, findings with severity, rule identifier, location, quoted evidence and proposed fix, a rule coverage table, an UNKNOWN list naming the folder name and the counts unless you supplied them, and a verdict of READY, REVISE or BLOCKED framed as an apparent state.

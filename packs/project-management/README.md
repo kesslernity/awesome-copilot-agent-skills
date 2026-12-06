@@ -19,6 +19,8 @@ Skills in this pack (6, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one RAID log or one schedule extract with its status notes and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_project_management), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Set up tracking for project X. Aliases: PX, ticket prefix PX-." Expect a header naming project-status-tracker, then four complete files (project, decisions, risks, links) with the header fields filled and every other field UNKNOWN, a dated Changes entry in each, and a closing report listing the files for the user to save. Nothing claimed saved.
 2. "Review the attached RAID log, review date today." Expect a header naming raid-log-review, one short confirmation of log, review date, thresholds and roster, and after the typed confirmation a DRAFT pack: log summary counts, a line-by-line table in log order with finding codes and current text against proposed text, duplicate and owner findings, the project manager's decision list and the UNKNOWN list. Rating cells read "(PM)"; no entry is closed, merged or reassigned.

@@ -21,6 +21,8 @@ Skills in this pack (8, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one real business case and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_executive_review_c_suite), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Run a CFO review of the attached business case. It goes to the investment committee next week." Expect "Skill used: cfo-reviewer", a DRAFT title with the artefact name, a header with the decision, audience and meeting date filled or UNKNOWN, the file-name line, then the five sections. Every finding must cite a slide, section, cell or quoted phrase; every missing figure must read UNKNOWN, never an estimate.
 2. "Which seats should look at this deck before the board, and in what order?" Expect one or two named seats with one reason each, a proposed order tied to the decision at stake, and a stop waiting for your pick. No review yet.

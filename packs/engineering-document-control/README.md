@@ -17,6 +17,8 @@ Skills in this pack (4, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one register extract and one set of meeting minutes and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_engineering_document_control), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Draft a transmittal to `<recipient>` for the attached document list, purpose of issue as stated in the list, using the attached template." Expect a header line naming transmittal-drafter and the DRAFT title, the header table with Field, Entry, Source and Status, one row per document with revision and purpose copied as stated, the distribution table, a blank acknowledgement block, numbered questions for document control, and the statement that the number is UNKNOWN until document control assigns it. Check that no revision or purpose code was chosen or changed.
 2. "Check this register extract as of today and prepare the questions for document control." Expect the extract summary, the question tables with a test code and quoted evidence per row, the thresholds stated up front, any inferred convention labelled as inferred, and the statement that the register is unchanged. Check that no row was marked complete, re-dated or renumbered.
