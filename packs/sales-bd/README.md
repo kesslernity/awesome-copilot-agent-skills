@@ -20,6 +20,8 @@ Skills in this pack (7, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one CRM opportunity export with its activity log and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_sales_bd), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Review the risks on this opportunity before the forecast call." with the record and activity log attached. Expect a header line naming deal-risk-review and the draft title, the DRAFT notice, a source register, a dated timeline, a people map with roles marked as evidenced or UNKNOWN, a risk register with quoted evidence and a severity on the default scale labelled "default catalogue", one proposed next action per signal with an owner role, and a closing statement that no stage, forecast or commitment has been changed.
 2. "Start the proposal for this prospect from the discovery notes." with notes attached but no template. Expect one question offering the generic layout and asking for a typed go-ahead before using it, and, once given, a skeleton labelled "generic layout, not the house template" in which every filled line carries a source reference and every other section is a HUMAN INPUT tag with an owner role. No pricing, no invented client facts.

@@ -22,6 +22,8 @@ Skills in this pack (8, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one real business case or deck and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_executive_review_bench), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Run a procurement review on this renewal proposal. The decision is to sign; the counterparty is the incumbent vendor; signature date is the end of the month." Expect a line naming `procurement-reviewer`, a one-line verdict summary, then a DRAFT titled with the artefact name and date, a header carrying decision, counterparty and date, a file name line, the five sections (VERDICT, TOP FINDINGS, RISKS, WHAT WOULD CHANGE MY MIND, 5 INTERROGATION QUESTIONS), every finding quoting a clause or passage, and an open-questions list ending with the draft-for-human-review line.
 2. "What would the works council say about this rollout plan?" with no further context. Expect the agent to ask for the artefact if none is attached, or to run `works-council-reviewer` with audience, decision and meeting date shown as UNKNOWN in the header, a note that no organisation profile was found, and findings anchored to named sections of the plan. No invented headcount, team or policy.

@@ -21,6 +21,8 @@ Skills in this pack (8, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one resolved ticket with work notes and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_it_service_management), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Review these knowledge articles for duplicates, stale content, conflicts and missing owners. Review date is today; nothing has been retired." Attach or paste ten or so articles or a listing export. Expect the header naming knowledge-base-hygiene-review, a set summary, a hygiene table with one row per file, signal codes with quoted evidence, one proposed action per file and a blank owner decision column, one draft note per owner opening "DRAFT, not sent", and a closing report stating that no file was changed.
 2. "Write the catalogue entry for this service from these questionnaire answers." Paste the answers. Expect the header naming service-catalogue-entry, a two-column entry in template field order with UNKNOWN in every field the answers do not cover, service levels labelled as provided, a numbered question list naming the field and the role asked, and an evidence table. Check that no service level, owner or price appears that the answers did not state.

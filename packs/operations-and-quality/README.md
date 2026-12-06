@@ -17,6 +17,8 @@ Skills in this pack (4, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one set of inspection notes with its governing specification and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_operations_and_quality), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Write up this observation as an NCR against the attached specification." Expect a header line naming nonconformance-report-drafter and the draft title, the DRAFT notice stating that no hold has been placed and nothing accepted or rejected, the item identification table, the requirement quoted verbatim beside the observed value with the departure, containment rows all marked Proposed, the classification and disposition fields blank, and a numbered list of actions for the user. No sentence should classify the item, name a root cause or close the report.
 2. "Build the tracker from these two audit reports and tell me what is overdue as of today." Expect a header line naming corrective-action-tracker, a first line stating the status date, thresholds and status mapping applied, the sources table, the tracker with every action worded as in the source, a flag summary, the overdue and unowned lists with one question per row, chase blocks by owner, and no action marked closed, verified, reassigned or re-dated by the agent.

@@ -17,6 +17,8 @@ Skills in this pack (4, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one counterparty NDA and the standard positions document and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_legal_contracts), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Triage this NDA against our standard positions." with the NDA and the positions document attached. Expect one short confirmation message (NDA, positions document, role, paper) and a hold; after your reply, a header line naming nda-triage and the DRAFT title, the frame table, the deviations table with every deviation quoted and each severity traced to the written scale or UNKNOWN, Escalate to counsel on every High and UNKNOWN row, the tally, open questions and counsel routing. No sentence in the agent's own voice should say acceptable, fine, safe, enforceable or approved.
 2. "Line up the limitation of liability clause across these three supplier contracts, our template as the baseline." Expect a confirmation of documents, labels, baseline and clause, then a header line naming clause-comparison-table, the scope table with governing law per document, verbatim clause text, the element comparison with differing cells in bold, one Differences row per differing cell with a category, and questions for counsel phrased as questions. Nothing should say which wording is better, stronger or market.

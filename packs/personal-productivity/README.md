@@ -20,6 +20,8 @@ Skills in this pack (7, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: paste a small mail export and one meeting transcript and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_personal_productivity), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Triage my inbox for the last seven days." with an export of ten to twenty messages pasted. Expect a header line naming inbox-triage, a statement that the run is report-only (no rules supplied), a five-bucket table with sender, subject, date and reason, DRAFT reply text for the messages that need an answer, an Open questions and UNKNOWNs section, and no sentence claiming a message was moved or archived.
 2. "Here is the transcript of today's steering call, dated `<date>`. Write the minutes." Expect a header line naming meeting-minutes-writer, a minutes document titled minutes-`<date>`-`<slug>` with Status: DRAFT, an attendance table, agenda items each with an outcome, numbered decisions and actions each carrying a short verbatim source fragment, UNKNOWN wherever the transcript is silent, and a Notes for the reviewer section.

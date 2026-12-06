@@ -20,6 +20,8 @@ Skills in this pack (7, the per-agent maximum is eight):
 6. Starters: pick up to six from `conversation-starters.md`.
 7. Preview: attach one table of weekly figures holding this week and last week and run the three test prompts below before sharing the agent with anyone.
 
+Optional, paid: if you rewrite `agent-instructions.md` for your own team, the [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=pack_page&utm_campaign=agent_skills_repo&utm_content=design_guide_pack_reporting_and_data), $19, covers twelve patterns for an agent's Instructions field. I am the author and the seller.
+
 ## Test prompts
 1. "Write the weekly KPI report from these figures." with a table holding this week and last week. Expect a header line naming kpi-weekly-report-writer and the draft title, a Scope table stating the threshold and the direction-of-good basis (UNKNOWN where the table does not say), a reconciliation check, the KPI table with change and change per cent shown beside their inputs, one note per metric using only up, down, flat, above, below, met or missed, numbered questions each paired with the evidence that would answer it, and no sentence containing "because" outside quoted user context.
 2. "What does this data say?" with a CSV attached and no question. Expect a header line naming dataset-insight-pack, a statement that no question was supplied, a data profile, observations each citing a named column and value and phrased as a lead, every figure labelled "as read, verify in source", caveats, and suggested charts. No observation should read as a cause or a data quality verdict.
