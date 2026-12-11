@@ -5,6 +5,12 @@
 [![Licence: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![Skills](https://img.shields.io/badge/skills-137-blue)](skills/)
 
+**Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_free) is the four-step loop everything below assumes. One printable page.
+
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+
+**Same library on other platforms:** [AWS Quick, 136 skills](https://github.com/kesslernity/awesome-aws-quick-skills?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=sibling_aws) · [Mistral Vibe, 137 skills](https://github.com/kesslernity/awesome-mistral-vibe-skills?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=sibling_mistral)
+
 **Before you start.** Custom skills for declarative agents (the agents you set up in Agent Builder by describing their job, without code) are a preview feature. Microsoft Learn (pages dated 4 September 2026): "Custom skills in declarative agents are in preview for organizations that are part of the Microsoft Frontier Preview." You need a Microsoft 365 Copilot licence and your organisation must be in the Frontier program. If **Agents & Skills** does not appear in your Copilot chat, ask your admin to check three things: your Microsoft 365 Copilot licence, your Frontier access, and the agent settings for your account.
 
 **Not in the Frontier program?** Then Agent Builder is closed to you, but custom skills are not. The same `SKILL.md` folder shape runs in [Copilot Cowork](https://github.com/kesslernity/awesome-copilot-cowork-skills), which needs no preview access, and [Copilot in Excel and PowerPoint](https://github.com/kesslernity/awesome-copilot-office-skills) read the same format in their own pane. The files here are written for declarative agents specifically, so start from those repositories rather than porting these by hand. Thirty seven of the skills below began as Cowork skills; the originals are still maintained there.
