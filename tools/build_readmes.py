@@ -18,6 +18,35 @@ def section(body, heading):
     m = re.search(rf"^## {re.escape(heading)}\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
     return m.group(1).strip() if m else ""
 
+# Front-page headings, in the order a non-specialist reader looks for them: everyday jobs first, specialist paperwork last.
+# A category missing here still appears, after these, under its folder name.
+CAT_TITLES = {
+    "meetings": "Meetings", "email-inbox": "Email", "daily-briefings": "Start your day",
+    "writing-communication": "Writing and presenting", "project-management": "Running projects",
+    "reporting-analysis": "Reports", "dashboards-microapps": "Dashboards", "data-analytics": "Data",
+    "executive": "Executive office", "executive-review": "Get a document reviewed before a big meeting",
+    "hr-people": "HR and people", "learning-development": "Training and learning",
+    "marketing-communications": "Marketing and communications", "sales-bd": "Sales",
+    "customer-support": "Customer support", "finance": "Finance", "procurement": "Buying and suppliers",
+    "operations": "Operations", "quality-audit": "Quality and audit", "product-management": "Product management",
+    "it-operations": "IT and service desk", "security-grc": "Security and risk",
+    "legal-contracts": "Legal and contracts", "data-privacy": "Privacy",
+    "risk-ethics-compliance": "Compliance and ethics", "trade-compliance": "Export and trade rules",
+    "engineering-document-control": "Engineering documents", "engineering-pfd-to-pid": "Engineering drawings (PFD to P&ID)",
+    "meta-skills": "Building and checking agents",
+}
+
+def plain_short(desc):
+    """The front-page line: the description's first sentence, cut at its first colon and without bracketed lists,
+    so a reader sees what the skill does before the detail. Falls back to the full first sentence if that leaves too little."""
+    first = desc.split(". ")[0].rstrip(".")
+    short = re.sub(r"\s*\([^()]*\)", "", first.split(": ")[0]).strip()
+    for sep in (", and returns ", " and returns ", ", returning ", ", with ", ", covering ", ", plus "):
+        if sep in short and short.index(sep) >= 40: short = short[:short.index(sep)]
+    if len(short) > 200 and short.rfind(", ", 80, 200) > 0: short = short[:short.rfind(", ", 80, 200)]
+    short = short.rstrip(",")
+    return (short if len(short) >= 25 else first) + "."
+
 def md_ph(text):
     """Wrap bare <placeholder> tokens in backticks for Markdown PROSE: GitHub's sanitiser drops them as unknown HTML tags
     (a description such as "account review for <customer>" rendered as "account review for "). Existing code spans are left alone."""
@@ -117,11 +146,12 @@ def main():
     cats = sorted({r["category"] for r in rows})
     # directory
     dir_lines = []
-    for c in cats:
-        dir_lines.append(f"\n### {c.replace('-', ' ').title()}\n")
+    order = [c for c in CAT_TITLES if c in cats] + [c for c in cats if c not in CAT_TITLES]
+    for c in order:
+        dir_lines.append(f"\n### {CAT_TITLES.get(c, c.replace('-', ' ').title())}\n")
         dir_lines.append("| Skill | What it does | Download |"); dir_lines.append("|---|---|---|")
         for r in [r for r in rows if r["category"] == c]:
-            short = md_ph(r["desc"].split(". ")[0].rstrip(".") + ".")
+            short = md_ph(plain_short(r["desc"]))
             dir_lines.append(f"| [{r['title']}](skills/{c}/{r['name']}/) | {short} | [zip]({RAW}/dist/zips/{r['name']}.zip) |")
     packs = []
     for p in sorted(PACKS.iterdir()):
