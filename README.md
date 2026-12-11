@@ -1,35 +1,35 @@
 # Awesome Copilot Agent Skills
 
-> **137 custom skills for Microsoft 365 Copilot agents, across 29 disciplines. Pick a skill, download its zip, upload it in Copilot's own Agent Builder screen. Nothing to install, no code.**
+**137 custom skills that teach a Microsoft 365 Copilot agent to do one job well, across 29 disciplines:** write meeting minutes, triage support tickets, draft a status report, prepare a contract review and more. Download a small file, upload it in Copilot, and ask. No code.
 
-[![Licence: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-[![Skills](https://img.shields.io/badge/skills-137-blue)](skills/)
+## Try one now
 
-**Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_free) is the four-step loop everything below assumes. One printable page.
+1. Download [meeting-minutes-writer.zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/meeting-minutes-writer.zip).
+2. In Copilot chat, select **Agents & Skills**, then **New agent**. Open **Configure**, expand **Skills**, select **Add**, and upload the zip.
+3. Open **Preview** and type:
 
-**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+```
+Turn these rough notes into meeting minutes in the standard format:
+[paste your notes here]
+```
 
-**Same library on other platforms:** [AWS Quick, 136 skills](https://github.com/kesslernity/awesome-aws-quick-skills?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=sibling_aws) · [Mistral Vibe, 137 skills](https://github.com/kesslernity/awesome-mistral-vibe-skills?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=sibling_mistral)
+You get draft minutes with decisions, actions, owners and dates, and UNKNOWN wherever your notes did not say.
 
-**Before you start.** Custom skills for declarative agents (the agents you set up in Agent Builder by describing their job, without code) are a preview feature. Microsoft Learn (pages dated 4 September 2026): "Custom skills in declarative agents are in preview for organizations that are part of the Microsoft Frontier Preview." You need a Microsoft 365 Copilot licence and your organisation must be in the Frontier program. If **Agents & Skills** does not appear in your Copilot chat, ask your admin to check three things: your Microsoft 365 Copilot licence, your Frontier access, and the agent settings for your account.
+**Do not see Agents & Skills?** This is an early access feature. Your company has to be in Microsoft's Frontier program and you need a Microsoft 365 Copilot licence. Ask your IT team, or use the same kind of skills in [Copilot Cowork](https://github.com/kesslernity/awesome-copilot-cowork-skills) or [Excel and PowerPoint](https://github.com/kesslernity/awesome-copilot-office-skills), which need no early access. [The details](docs/details.md)
 
-**Not in the Frontier program?** Then Agent Builder is closed to you, but custom skills are not. The same `SKILL.md` folder shape runs in [Copilot Cowork](https://github.com/kesslernity/awesome-copilot-cowork-skills), which needs no preview access, and [Copilot in Excel and PowerPoint](https://github.com/kesslernity/awesome-copilot-office-skills) read the same format in their own pane. The files here are written for declarative agents specifically, so start from those repositories rather than porting these by hand. Thirty seven of the skills below began as Cowork skills; the originals are still maintained there.
+## Add any skill in three steps
 
-**What broke, dated.** On launch day, 17 September 2026, GitHub dropped 738 placeholder tokens across 128 skill files and 15 pack pages, so lines read "as of ." and four descriptions went blank. I fixed it the same day and rebuilt the pages and zips. Every skill here is written to prepare a draft, not to approve.
-
----
-
-## Use one skill in three steps
-
-1. **Find it.** Browse the [skills by discipline](#skills-by-discipline) below. Every skill has its own page with what to attach, what you get, example prompts and a download link.
-2. **Download it.** One small zip per skill, from the link on its page or in the table.
+1. **Find it.** Browse the [skills by what you need done](#pick-a-skill-by-what-you-need-done) below. Every skill has its own page with what to attach, what you get and example prompts.
+2. **Download it.** One small zip per skill, from the link in the table or on its page.
 3. **Upload it.** In Copilot chat, select **Agents & Skills**, then **New agent**. Open **Configure**, expand **Skills**, select **Add**, and upload the zip. Open **Preview** and type one of the example prompts from the skill's page.
 
 That is the whole installation. Up to eight skills fit in one agent.
 
+**New to Copilot?** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_free) is a free, printable page on how to ask Copilot for what you want.
+
 ## Or build a ready-made agent from a pack
 
-A pack is a set of up to eight skills that work together on one job, with the agent's Instructions text written for you. Download the pack bundle, then follow the four steps in the pack's page: paste the instructions, upload the zips, add the suggested opening prompts (Agent Builder calls them starters), run the test prompts.
+A pack is a set of up to eight skills that work together on one job, with the agent's instructions written for you. Download the bundle, then follow the four steps on the pack's page: paste the instructions, upload the zips, add the suggested opening prompts, and try the test prompts.
 
 <!-- packs:start -->
 | Pack | Skills | Download |
@@ -61,6 +61,306 @@ A pack is a set of up to eight skills that work together on one job, with the ag
 | [Writing and communication](packs/writing-communication/) | 5 | [bundle](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/packs/writing-communication.zip) |
 <!-- packs:end -->
 
+---
+
+## Pick a skill by what you need done
+
+Click a skill for its page. The zip link downloads the file you upload.
+
+<!-- directory:start -->
+### Meetings
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Meeting minutes writer](skills/meetings/meeting-minutes-writer/) | Turns one meeting transcript, recording recap or set of raw notes into concise DRAFT minutes returned in the chat as a single Markdown document. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/meeting-minutes-writer.zip) |
+| [Meeting prep one-pager](skills/meetings/meeting-prep-onepager/) | Builds a one-page meeting preparation brief from the calendar invite, recent mail threads with the attendees, chat messages and shared files. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/meeting-prep-onepager.zip) |
+| [Transcript to actions](skills/meetings/transcript-to-actions/) | Turns one meeting transcript or recap into a DRAFT action-items document, a task list ready for the user to enter into their task tracker, and one DRAFT follow-up email per action owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/transcript-to-actions.zip) |
+
+### Email
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Inbox triage](skills/email-inbox/inbox-triage/) | Sorts a personal inbox backlog into five buckets, writes DRAFT reply text for the messages that need an answer. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/inbox-triage.zip) |
+
+### Start your day
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Commitment Catcher](skills/daily-briefings/commitment-catcher/) | Sweeps the last 24 hours of email, chat messages and meeting transcripts for commitments in both directions, what the user promised others and what others promised the user. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/commitment-catcher.zip) |
+| [Custom Daily Brief](skills/daily-briefings/custom-daily-brief/) | Builds a role-tuned morning brief as a dated Markdown document covering emails that need replies, today's calendar with conflicts flagged, chat mentions and upcoming deadlines. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/custom-daily-brief.zip) |
+
+### Writing and presenting
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Branded deck builder](skills/writing-communication/branded-deck-builder/) | Builds a slide-by-slide presentation draft on the user's own slide template and checks every slide against written brand rules. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/branded-deck-builder.zip) |
+| [Claims evidence map](skills/writing-communication/claims-evidence-map/) | Builds an evidence map for one document, section or contested claim. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/claims-evidence-map.zip) |
+| [Document accessibility check](skills/writing-communication/document-accessibility-check/) | Reviews the text and structure of a document, slide deck or web page against the accessibility rules the user supplies, or a default set covering heading structure, image alternative text. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/document-accessibility-check.zip) |
+| [Weekly status update writer](skills/writing-communication/weekly-status-update-writer/) | Drafts one weekly status update or team status email from the notes, task lists, tracker exports and messages the user attaches, pastes or makes reachable. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/weekly-status-update-writer.zip) |
+| [Write like me](skills/writing-communication/write-like-me/) | Builds a personal voice profile from roughly 90 days of the user's own sent messages and meeting speech, then drafts emails and documents that match how the user actually writes. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/write-like-me.zip) |
+
+### Running projects
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Lessons learned synthesis](skills/project-management/lessons-learned-synthesis/) | Synthesises retrospective notes, closing reports and post-implementation reviews into a DRAFT lessons-learned document. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/lessons-learned-synthesis.zip) |
+| [Project status tracker](skills/project-management/project-status-tracker/) | Maintains four living project files from the mail, channel posts, documents and meeting notes the user attaches or the agent can reach. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/project-status-tracker.zip) |
+| [RAID log review](skills/project-management/raid-log-review/) | Reviews a RAID log line by line and returns a DRAFT review pack. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/raid-log-review.zip) |
+| [Schedule slip explainer](skills/project-management/schedule-slip-explainer/) | Turns a schedule extract and the period's status notes into a DRAFT plain-language slip explanation. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/schedule-slip-explainer.zip) |
+| [Sprint review summary](skills/project-management/sprint-review-summary/) | Summarises one sprint from the board export, sprint report and review or stand-up notes the user provides into a one-page DRAFT sprint review summary. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/sprint-review-summary.zip) |
+| [Stakeholder map builder](skills/project-management/stakeholder-map-builder/) | Builds a DRAFT stakeholder map for one project from the charter, organisation chart, RACI, governance terms, steering minutes, meeting notes and messages the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/stakeholder-map-builder.zip) |
+
+### Reports
+
+| Skill | What it does | Download |
+|---|---|---|
+| [KPI weekly report writer](skills/reporting-analysis/kpi-weekly-report-writer/) | Writes a DRAFT weekly KPI report from the figures the user pastes or attaches. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/kpi-weekly-report-writer.zip) |
+| [News Monitor Digest](skills/reporting-analysis/news-monitor-digest/) | Sweeps a named list of news sources and blogs for items relevant to the user's role. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/news-monitor-digest.zip) |
+| [Report Attachment Analyser](skills/reporting-analysis/report-attachment-analyzer/) | Prepares the trend update for a recurring emailed report. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/report-attachment-analyzer.zip) |
+
+### Dashboards
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Project dashboard builder](skills/dashboards-microapps/project-dashboard-builder/) | Builds a self-contained single-file HTML project dashboard from the project tracker files the user attaches, pastes or holds in configured knowledge sources. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/project-dashboard-builder.zip) |
+
+### Data
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Data dictionary builder](skills/data-analytics/data-dictionary-builder/) | Builds a DRAFT data dictionary from a schema export, table definition, sample rows or a partial existing dictionary. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/data-dictionary-builder.zip) |
+| [Data quality issue log](skills/data-analytics/data-quality-issue-log/) | Turns reported data problems into one DRAFT issue log. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/data-quality-issue-log.zip) |
+| [Dataset insight pack](skills/data-analytics/dataset-insight-pack/) | Reads one spreadsheet, CSV export or pasted table together with the user's question and drafts an insight pack. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/dataset-insight-pack.zip) |
+| [KPI definition sheet](skills/data-analytics/kpi-definition-sheet/) | Turns a list of KPIs or metrics into a DRAFT definition sheet. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/kpi-definition-sheet.zip) |
+
+### Executive office
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Architecture decision record](skills/executive/architecture-decision-record/) | Drafts an architecture or design decision record from the discussion notes, design review minutes, chat threads and diagram descriptions the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/architecture-decision-record.zip) |
+| [Board paper skeleton](skills/executive/board-paper-skeleton/) | Builds a DRAFT board paper skeleton from the sponsor's inputs. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/board-paper-skeleton.zip) |
+| [Decision memo builder](skills/executive/decision-memo-builder/) | Turns one decision discussion into a DRAFT one-page decision memo. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/decision-memo-builder.zip) |
+| [Executive briefing pack](skills/executive/executive-briefing-pack/) | Prepares a DRAFT leadership-meeting briefing pack from the reports, meeting notes, emails and dashboard exports the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/executive-briefing-pack.zip) |
+
+### Get a document reviewed before a big meeting
+
+| Skill | What it does | Download |
+|---|---|---|
+| [CBO Reviewer](skills/executive-review/cbo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Business Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cbo-reviewer.zip) |
+| [CDO Reviewer](skills/executive-review/cdo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Data Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cdo-reviewer.zip) |
+| [CFO Reviewer](skills/executive-review/cfo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Financial Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cfo-reviewer.zip) |
+| [CHRO Reviewer](skills/executive-review/chro-reviewer/) | Reviews a proposal, business case, deck, plan or restructuring paper in character as a Chief Human Resources Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/chro-reviewer.zip) |
+| [CISO Reviewer](skills/executive-review/ciso-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Information Security Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/ciso-reviewer.zip) |
+| [CMO Reviewer](skills/executive-review/cmo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Marketing Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cmo-reviewer.zip) |
+| [COO Reviewer](skills/executive-review/coo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Operating Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/coo-reviewer.zip) |
+| [CPO Reviewer](skills/executive-review/cpo-reviewer/) | Reviews a proposal, business case, deck or product plan in character as a Chief Product Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cpo-reviewer.zip) |
+| [CRO Reviewer](skills/executive-review/cro-reviewer/) | Reviews a proposal, business case, deck, pricing plan, go-to-market plan or forecast in character as a Chief Revenue Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cro-reviewer.zip) |
+| [CTO Reviewer](skills/executive-review/cto-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Technology Officer archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cto-reviewer.zip) |
+| [Customer Advocate Reviewer](skills/executive-review/customer-advocate-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Customer Advocate archetype, the seat for paying customers not in the room. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/customer-advocate-reviewer.zip) |
+| [Frontline Sceptic Reviewer](skills/executive-review/frontline-skeptic-reviewer/) | Reviews a proposal, business case, deck or rollout plan in character as a Frontline Sceptic archetype, the experienced staff member who will live with the change. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/frontline-skeptic-reviewer.zip) |
+| [General Counsel Reviewer](skills/executive-review/general-counsel-reviewer/) | Reviews a proposal, business case, deck, plan or contract summary in character as a General Counsel archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/general-counsel-reviewer.zip) |
+| [Investor Reviewer](skills/executive-review/investor-reviewer/) | Reviews a proposal, business case, deck or plan in character as an Investor archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/investor-reviewer.zip) |
+| [Procurement Reviewer](skills/executive-review/procurement-reviewer/) | Reviews a proposal, business case, deck or vendor contract in character as a Head of Procurement archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/procurement-reviewer.zip) |
+| [Works Council Reviewer](skills/executive-review/works-council-reviewer/) | Reviews a proposal, business case, deck or rollout plan in character as a Works Council Representative archetype. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/works-council-reviewer.zip) |
+
+### HR and people
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Change communication plan](skills/hr-people/change-communication-plan/) | Builds a DRAFT change-communication plan from a change description. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/change-communication-plan.zip) |
+| [Exit interview synthesis](skills/hr-people/exit-interview-synthesis/) | Synthesises exit interview notes or leaver survey responses into a DRAFT themed report. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/exit-interview-synthesis.zip) |
+| [Impact log builder](skills/hr-people/impact-log-builder/) | Builds and maintains a DRAFT impact log from notes, messages, status updates and completed work. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/impact-log-builder.zip) |
+| [Interview scorecard builder](skills/hr-people/interview-scorecard-builder/) | Builds a DRAFT structured interview scorecard from a job description. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/interview-scorecard-builder.zip) |
+| [Job description drafter](skills/hr-people/job-description-drafter/) | Drafts a DRAFT job description from a role brief, team context and the organisation's own template, in inclusive plain language. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/job-description-drafter.zip) |
+| [Onboarding plan builder](skills/hr-people/onboarding-plan-builder/) | Produces a DRAFT 30-60-90 day onboarding plan for a new hire from the role, the team context and the systems list. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/onboarding-plan-builder.zip) |
+| [Performance review drafter](skills/hr-people/performance-review-drafter/) | Drafts a DRAFT self-assessment, peer feedback note or manager review narrative from the evidence the writer supplies, in the review template where given. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/performance-review-drafter.zip) |
+| [Policy change briefing](skills/hr-people/policy-change-briefing/) | Compares a changed HR policy with the version it replaces and drafts a clause-by-clause change log, a plain-language DRAFT employee briefing. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/policy-change-briefing.zip) |
+| [Policy question answerer](skills/hr-people/policy-question-answerer/) | Answers an employee's or manager's HR policy question strictly from the policy documents the user supplies or the agent can reach as knowledge. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/policy-question-answerer.zip) |
+
+### Training and learning
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Course outline builder](skills/learning-development/course-outline-builder/) | Builds a DRAFT course outline from a training need and audience. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/course-outline-builder.zip) |
+| [Training needs synthesis](skills/learning-development/training-needs-synthesis/) | Synthesises training survey responses and manager notes into a DRAFT training needs report by role. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/training-needs-synthesis.zip) |
+| [Training quiz builder](skills/learning-development/training-quiz-builder/) | Builds a DRAFT quiz from the training content the user supplies. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/training-quiz-builder.zip) |
+
+### Marketing and communications
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Announcement drafter](skills/marketing-communications/announcement-drafter/) | Drafts one internal or external announcement in the organisation's voice from the facts, audience, sender and style guide the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/announcement-drafter.zip) |
+| [Campaign brief builder](skills/marketing-communications/campaign-brief-builder/) | Turns a campaign idea, its objectives and the supporting notes into one DRAFT one-page campaign brief. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/campaign-brief-builder.zip) |
+| [Case study drafter](skills/marketing-communications/case-study-drafter/) | Drafts one anonymised DRAFT case study from engagement notes, status reports, closing reports, emails and metrics extracts the user supplies. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/case-study-drafter.zip) |
+| [Communication pre-test panel](skills/marketing-communications/communication-pretest-panel/) | Pre-tests one message against two to six role personas the user supplies. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/communication-pretest-panel.zip) |
+| [Content calendar planner](skills/marketing-communications/content-calendar-planner/) | Builds a DRAFT content calendar for a stated period from the themes, channels, cadence rules, fixed dates and owners the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/content-calendar-planner.zip) |
+| [FAQ builder](skills/marketing-communications/faq-builder/) | Turns a set of questions plus the source documents the user supplies into a DRAFT FAQ grouped by theme. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/faq-builder.zip) |
+| [Internal newsletter drafter](skills/marketing-communications/internal-newsletter-drafter/) | Drafts one issue of an internal newsletter from the items the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/internal-newsletter-drafter.zip) |
+| [Message house builder](skills/marketing-communications/message-house-builder/) | Builds one DRAFT message house for a product, service, programme or initiative from the source material the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/message-house-builder.zip) |
+
+### Sales
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Account plan builder](skills/sales-bd/account-plan-builder/) | Drafts an account plan from the CRM notes, emails, meeting notes and contracts the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/account-plan-builder.zip) |
+| [Deal risk review](skills/sales-bd/deal-risk-review/) | Reviews one deal's notes and timeline for risk signals such as a single contact thread, no identified budget owner, slipped or missing dates, silence after a proposal. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/deal-risk-review.zip) |
+| [Discovery call prep](skills/sales-bd/discovery-call-prep/) | Prepares a discovery call brief from what the user has on a prospect. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/discovery-call-prep.zip) |
+| [Estimate to SOW](skills/sales-bd/estimate-to-sow/) | Converts a priced estimate spreadsheet into a DRAFT statement of work populated from the user's own SOW template, after checking that line items, hours, rates, subtotals and the grand total add up. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/estimate-to-sow.zip) |
+| [Lead qualification scorer](skills/sales-bd/lead-qualification-scorer/) | Scores inbound leads against the qualification rubric the user supplies. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/lead-qualification-scorer.zip) |
+| [Proposal skeleton](skills/sales-bd/proposal-skeleton/) | Builds a DRAFT proposal skeleton from a discovery summary and the organisation's own proposal template. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/proposal-skeleton.zip) |
+| [RFP response drafter](skills/sales-bd/rfp-response-drafter/) | Drafts answers to the questions in a received RFP, RFQ or tender from the organisation's past responses, answer library, case studies, policies and other documents provided. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/rfp-response-drafter.zip) |
+
+### Customer support
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Customer feedback theme synthesis](skills/customer-support/customer-feedback-theme-synthesis/) | Synthesises a batch of customer feedback into a DRAFT themed report. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/customer-feedback-theme-synthesis.zip) |
+| [Escalation summary](skills/customer-support/escalation-summary/) | Turns one long support ticket thread into a one-page DRAFT escalation summary. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/escalation-summary.zip) |
+| [Ticket triage pack](skills/customer-support/ticket-triage-pack/) | Triages a batch of customer support tickets into one row per ticket with category, urgency graded on the evidence in the ticket, suggested next action and owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/ticket-triage-pack.zip) |
+
+### Finance
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Budget variance explainer](skills/finance/budget-variance-explainer/) | Turns an actuals-versus-budget extract into a DRAFT variance table with absolute and percentage variances, favourable or adverse marking and a ranking by size. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/budget-variance-explainer.zip) |
+| [Capex request pack](skills/finance/capex-request-pack/) | Assembles a DRAFT capital expenditure request pack from the requester's inputs. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/capex-request-pack.zip) |
+| [Cash forecast assumptions sheet](skills/finance/cash-forecast-assumptions-sheet/) | Reads a cash forecast and returns a DRAFT assumptions sheet. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cash-forecast-assumptions-sheet.zip) |
+| [Expense policy precheck](skills/finance/expense-policy-precheck/) | Pre-checks one expense claim or travel plan, line by line, against the expense or travel policy the user supplies. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/expense-policy-precheck.zip) |
+| [Invoice exception review](skills/finance/invoice-exception-review/) | Reads an accounts payable exception list with any invoice, purchase order and receipt data supplied. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/invoice-exception-review.zip) |
+| [Month-end close checklist](skills/finance/month-end-close-checklist/) | Builds a DRAFT month-end, quarter-end or year-end close checklist and status table for a finance team from the close calendar. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/month-end-close-checklist.zip) |
+
+### Buying and suppliers
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Contract renewal radar](skills/procurement/contract-renewal-radar/) | Reads a contract list and returns a DRAFT renewal radar. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/contract-renewal-radar.zip) |
+| [Purchase order anomaly review](skills/procurement/purchase-order-anomaly-review/) | Reads a purchase order extract and returns a DRAFT question sheet for the buyer. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/purchase-order-anomaly-review.zip) |
+| [RFP comparison pack](skills/procurement/rfp-comparison-pack/) | Reads two or more supplier, bid or tender responses against a requirements list. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/rfp-comparison-pack.zip) |
+| [RFP requirements pack](skills/procurement/rfp-requirements-pack/) | Turns a business need and its constraints into a DRAFT RFP requirements pack. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/rfp-requirements-pack.zip) |
+| [Supplier evaluation matrix](skills/procurement/supplier-evaluation-matrix/) | Builds a DRAFT weighted supplier evaluation matrix from supplier responses and the panel's agreed criteria, weights and scale. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/supplier-evaluation-matrix.zip) |
+
+### Operations
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Request intake triage](skills/operations/request-intake-triage/) | Turns plain-language requests into one intake record per request and a triage table sorted for the operations lead to act on. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/request-intake-triage.zip) |
+| [SOP drafter](skills/operations/sop-drafter/) | Turns process notes, a walkthrough or interview transcript, a transcript of a meeting recording or a stale existing procedure into a draft standard operating procedure. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/sop-drafter.zip) |
+
+### Quality and audit
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Audit prep pack](skills/quality-audit/audit-prep-pack/) | Prepares a DRAFT internal audit pack from the audit plan. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/audit-prep-pack.zip) |
+| [Corrective action tracker](skills/quality-audit/corrective-action-tracker/) | Turns corrective and preventive actions from NCRs, audit reports, action forms, minutes or a tracker into one DRAFT tracker. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/corrective-action-tracker.zip) |
+| [Nonconformance report drafter](skills/quality-audit/nonconformance-report-drafter/) | Drafts a nonconformance report from inspection notes, test results and the governing specification or procedure. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/nonconformance-report-drafter.zip) |
+
+### Product management
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Product requirements draft](skills/product-management/product-requirements-draft/) | Produces a DRAFT product requirements document from the discovery notes, interview summaries, support themes, analytics notes and stakeholder messages the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/product-requirements-draft.zip) |
+| [Release notes writer](skills/product-management/release-notes-writer/) | Turns a list of merged changes, closed work items or commit messages the user provides into DRAFT release notes under the version heading and date the user supplies, grouped as features. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/release-notes-writer.zip) |
+| [User personas builder](skills/product-management/user-personas-builder/) | Builds DRAFT user personas from the research notes, interview summaries, survey free text and support themes the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/user-personas-builder.zip) |
+
+### IT and service desk
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Access review pack](skills/it-operations/access-review-pack/) | Turns an access export into a draft access review pack, one section per system owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/access-review-pack.zip) |
+| [Change request pack](skills/it-operations/change-request-pack/) | Prepares a change request pack from an engineer's notes, ticket or pull request description. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/change-request-pack.zip) |
+| [Incident postmortem drafter](skills/it-operations/incident-postmortem-drafter/) | Drafts a blameless incident postmortem from an incident channel export, ticket notes and any alert or change records. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/incident-postmortem-drafter.zip) |
+| [Knowledge article drafter](skills/it-operations/knowledge-article-drafter/) | Drafts one knowledge article or known-error article from a resolved incident or ticket thread. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/knowledge-article-drafter.zip) |
+| [Knowledge base hygiene review](skills/it-operations/knowledge-base-hygiene-review/) | Reviews a set of knowledge files or a knowledge base listing. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/knowledge-base-hygiene-review.zip) |
+| [Runbook drafter](skills/it-operations/runbook-drafter/) | Turns an engineer's notes, a ticket history or a chat thread into a draft step-by-step runbook with preconditions, stop conditions, numbered steps with checks, verification, rollback and escalation. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/runbook-drafter.zip) |
+| [Service catalogue entry](skills/it-operations/service-catalogue-entry/) | Drafts one service catalogue entry from the service team's notes, questionnaire answers or existing documents. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/service-catalogue-entry.zip) |
+| [SharePoint review sweeper](skills/it-operations/sharepoint-review-sweeper/) | Sweeps a SharePoint library listing for documents past their review date. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/sharepoint-review-sweeper.zip) |
+| [Software request review](skills/it-operations/software-request-review/) | Reviews one employee software request against the approved-tools list and the policies the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/software-request-review.zip) |
+
+### Security and risk
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Control evidence request pack](skills/security-grc/control-evidence-request-pack/) | Turns a control list and an audit scope into draft evidence requests grouped by control owner, each with the control as stated, the audit period. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/control-evidence-request-pack.zip) |
+| [Data incident impact brief](skills/security-grc/data-incident-impact-brief/) | Prepares a DRAFT data incident impact brief from the incident notes and data inventory the user provides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/data-incident-impact-brief.zip) |
+| [Policy gap review](skills/security-grc/policy-gap-review/) | Compares one policy against one requirement set clause by clause. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/policy-gap-review.zip) |
+| [Risk register update](skills/security-grc/risk-register-update/) | Reads a risk register together with meeting notes and incident reports. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/risk-register-update.zip) |
+| [Vendor risk screening brief](skills/security-grc/vendor-risk-screening-brief/) | Prepares a DRAFT vendor risk screening brief from the material the user provides on one vendor. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/vendor-risk-screening-brief.zip) |
+| [Vendor security questionnaire prefill](skills/security-grc/vendor-security-questionnaire-prefill/) | Pre-fills a customer's or prospect's security or third-party risk questionnaire from the organisation's own answer sources. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/vendor-security-questionnaire-prefill.zip) |
+
+### Legal and contracts
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Clause comparison table](skills/legal-contracts/clause-comparison-table/) | Compares one clause across several contracts, templates or successive versions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/clause-comparison-table.zip) |
+| [Contract review pack](skills/legal-contracts/contract-review-pack/) | Abstracts one contract into a key-terms table with clause references, compares each term against the user's playbook of standard positions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/contract-review-pack.zip) |
+| [NDA triage](skills/legal-contracts/nda-triage/) | Triages an incoming non-disclosure agreement against the organisation's written standard NDA positions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/nda-triage.zip) |
+| [Regulatory change impact note](skills/legal-contracts/regulatory-change-impact-note/) | Turns the text of a regulatory change into a DRAFT impact note. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/regulatory-change-impact-note.zip) |
+
+### Privacy
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Document de-identification pass](skills/data-privacy/document-deidentification-pass/) | Proposes redactions of personal identifiers in pasted text or an attached document. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/document-deidentification-pass.zip) |
+| [DPIA draft pack](skills/data-privacy/dpia-draft-pack/) | Reads a project or processing description. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/dpia-draft-pack.zip) |
+
+### Compliance and ethics
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Controls gap pack](skills/risk-ethics-compliance/controls-gap-pack/) | Produces a draft controls and gap pack from a requirement, regulation, standard or policy and the organisation's control descriptions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/controls-gap-pack.zip) |
+| [ESG report question pack](skills/risk-ethics-compliance/esg-report-question-pack/) | Turns sustainability or ESG reports the user provides into a DRAFT question pack for reviewers. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/esg-report-question-pack.zip) |
+| [Green claims review](skills/risk-ethics-compliance/green-claims-review/) | Reviews marketing, packaging, web or sustainability text against the environmental-claim rules the user supplies. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/green-claims-review.zip) |
+
+### Export and trade rules
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Export review pack](skills/trade-compliance/export-review-pack/) | Reads one export transaction, order or shipment description. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/export-review-pack.zip) |
+
+### Engineering documents
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Interface register builder](skills/engineering-document-control/interface-register-builder/) | Builds a DRAFT interface register between disciplines or parties from meeting notes, action lists and drawings or document lists. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/interface-register-builder.zip) |
+| [Management of change intake](skills/engineering-document-control/management-of-change-intake/) | Prepares a DRAFT management-of-change intake record from a change description. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/management-of-change-intake.zip) |
+| [Master document register check](skills/engineering-document-control/master-document-register-check/) | Checks a master document register extract for gaps. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/master-document-register-check.zip) |
+| [Transmittal drafter](skills/engineering-document-control/transmittal-drafter/) | Drafts a document transmittal from a document list and the project's transmittal template. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/transmittal-drafter.zip) |
+
+### Engineering drawings (PFD to P&ID)
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Instrumentation and control enrichment](skills/engineering-pfd-to-pid/instrumentation-and-control-enrichment/) | Proposes the instrumentation and control content a P&ID adds to an accepted PFD process model. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/instrumentation-and-control-enrichment.zip) |
+| [PFD intake and extraction](skills/engineering-pfd-to-pid/pfd-intake-and-extraction/) | Reads a process flow diagram with its job header. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/pfd-intake-and-extraction.zip) |
+| [P&ID tool readiness mapping](skills/engineering-pfd-to-pid/pid-tool-readiness-mapping/) | Maps every proposed P&ID object from an accepted enrichment draft to the generic family, catalogue class and required attributes the project's intelligent P&ID authoring tool would need. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/pid-tool-readiness-mapping.zip) |
+| [Piping enrichment](skills/engineering-pfd-to-pid/piping-enrichment/) | Proposes the piping content a P&ID adds to an accepted PFD process model. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/piping-enrichment.zip) |
+| [Process model check](skills/engineering-pfd-to-pid/process-model-check/) | Checks an extracted PFD register as a process model. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/process-model-check.zip) |
+| [Process safety flags](skills/engineering-pfd-to-pid/process-safety-flags/) | Flags where a P&ID draft raises a process safety question and points to the candidate evidence an engineer would review, as questions and quoted passages with UNKNOWN for missing documents. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/process-safety-flags.zip) |
+| [Tagging and numbering](skills/engineering-pfd-to-pid/tagging-and-numbering/) | Proposes tag and number structures for the new lines and instruments in a P&ID draft according to the project's numbering procedures. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/tagging-and-numbering.zip) |
+| [Validation and review package](skills/engineering-pfd-to-pid/validation-and-review-package/) | Runs twice in a PFD to P&ID job. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/validation-and-review-package.zip) |
+
+### Building and checking agents
+
+| Skill | What it does | Download |
+|---|---|---|
+| [Agent evaluation plan](skills/meta-skills/agent-evaluation-plan/) | Designs a pre-launch evaluation plan for a declarative agent from its instructions text, skills, capabilities, knowledge sources and sample requests. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/agent-evaluation-plan.zip) |
+| [Agent instructions drafter](skills/meta-skills/agent-instructions-drafter/) | Drafts the instructions field of a declarative agent that orchestrates a set of custom skills, under a character cap, from the skills' names and descriptions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/agent-instructions-drafter.zip) |
+| [Agent instructions red team](skills/meta-skills/agent-instructions-red-team/) | Reviews the instructions text and skills of a declarative agent. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/agent-instructions-red-team.zip) |
+| [No-delete guardrail](skills/meta-skills/no-delete-guardrail/) | Applies a change-safety review to any requested file, mail or calendar change. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/no-delete-guardrail.zip) |
+| [Skill file reviewer](skills/meta-skills/skill-file-reviewer/) | Reviews one SKILL.md against the format rules. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/skill-file-reviewer.zip) |
+| [Skills backup keeper](skills/meta-skills/skills-backup-keeper/) | Prepares the contents of a dated backup of a custom skills folder and drafts a session journal entry, both for the user to save, so work can be resumed after a crash, a context loss or a skills wipe. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/skills-backup-keeper.zip) |
+<!-- directory:end -->
+
+---
+
+## What every skill here promises
+
+- **It works with what you give it.** It reads what you attach or paste, and whatever knowledge source you have pointed your agent at. It does not reach into anything else.
+- **It drafts. You decide.** Tables, drafts, questions, evidence lists. The skill files add no ability to send, save, move or delete; those actions stay with you, and the skill is written to propose them rather than take them. What an agent can actually do is set by the capabilities your tenant enables on it, not by these files.
+- **It says UNKNOWN rather than guessing.** Each skill instructs the agent to mark missing information rather than fill it in. An instruction is not a guarantee, so check every output against your sources before you act on it.
+- **It never signs anything off.** No approvals, no safety or legal determinations, nothing that touches permits, isolations or operations. Where a skill proposes a category or a score, it labels it a draft for you to check.
+- **No code.** Just text files. Details in [SECURITY.md](SECURITY.md).
+
 ## Single skills or a finished agent
 
 | | This repository | [Copilot Agent Pack, Vol. 1](https://store.kesslernity.com/l/copilot-agent-pack-vol-1?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=agent_pack_compare_table) |
@@ -71,7 +371,7 @@ A pack is a set of up to eight skills that work together on one job, with the ag
 
 The [free sample](https://store.kesslernity.com/l/copilot-agent-pack-sample?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=free_agent_sample_compare_table) is one agent from the pack, if you want to see the difference before choosing.
 
-## From the same author
+## More from the same author
 
 Free, no email needed:
 
@@ -90,314 +390,15 @@ Paid. I am the author and the seller; these are commercial products with their o
 
 Prices as listed on 6 December 2026; the store page is authoritative.
 
-## Works in Excel and PowerPoint too
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
 
-Copilot in Excel and Copilot in PowerPoint take custom skills in the same `SKILL.md` format, outside any agent: personal skills uploaded in the Copilot pane or kept in a OneDrive Skills folder, and organization skills an admin deploys from the Microsoft 365 admin center. Twenty four app-native skills, twelve for each app, with personal zips, an organisation manifest template and pages for running the same files in Claude, ChatGPT, GitHub Copilot, Gemini CLI and Mistral Vibe, are in [awesome-copilot-office-skills](https://github.com/kesslernity/awesome-copilot-office-skills).
-
-## What a skill is, in plain words
-
-A skill is a folder with one plain text file called `SKILL.md`. The file says what the skill does, when to use it and how to do the job step by step. When you ask the agent something that matches, it reads that file and follows it. You can read the same file on GitHub before you upload anything, which is the point: every skill here is text you can check.
-
-## What every skill here promises
-
-- **It works with what you give it.** It reads what you attach or paste, and whatever knowledge source you have pointed your agent at. It does not reach into anything else.
-- **It drafts. You decide.** Tables, drafts, questions, evidence lists. The skill files add no ability to send, save, move or delete; those actions stay with you, and the skill is written to propose them rather than take them. What an agent can actually do is set by the capabilities your tenant enables on it, not by these files.
-- **It says UNKNOWN rather than guessing.** Each skill instructs the agent to mark missing information rather than fill it in. An instruction is not a guarantee, so check every output against your sources before you act on it.
-- **It never signs anything off.** No approvals, no safety or legal determinations, nothing that touches permits, isolations or operations. Where a skill proposes a category or a score, it labels it a draft for you to check.
-- **No code.** Just text files. Details in [SECURITY.md](SECURITY.md).
-
-## Skills by discipline
-
-Click a skill for its page. The zip link downloads the upload package.
-
-<!-- directory:start -->
-### Customer Support
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Customer feedback theme synthesis](skills/customer-support/customer-feedback-theme-synthesis/) | Synthesises a batch of customer feedback (survey answers, reviews, ticket and chat comments) into a DRAFT themed report: coded themes with record counts and shares, anonymised verbatim quotes cited to record codes, contradictions and unverified claims, and the follow-up questions to answer next. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/customer-feedback-theme-synthesis.zip) |
-| [Escalation summary](skills/customer-support/escalation-summary/) | Turns one long support ticket thread (helpdesk history, email chain, chat transcript, call notes) into a one-page DRAFT escalation summary: the customer's ask in their own words, account context as stated, a dated history, what was tried and the stated result of each attempt, the current state, and what is needed from whom by when, every line referenced to a message and every missing fact marked UNKNOWN. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/escalation-summary.zip) |
-| [Ticket triage pack](skills/customer-support/ticket-triage-pack/) | Triages a batch of customer support tickets (helpdesk export, shared mailbox, chat transcripts, web forms) into one row per ticket with category, urgency graded on the evidence in the ticket, suggested next action and owner, plus a DRAFT customer reply for every ticket that needs one, returned as one Markdown pack. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/ticket-triage-pack.zip) |
-
-### Daily Briefings
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Commitment Catcher](skills/daily-briefings/commitment-catcher/) | Sweeps the last 24 hours of email, chat messages and meeting transcripts for commitments in both directions, what the user promised others and what others promised the user, reconciles them against a running commitments ledger (open, done, overdue), lists overdue items first and returns the updated ledger plus a proposed task list as Markdown for the user to save. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/commitment-catcher.zip) |
-| [Custom Daily Brief](skills/daily-briefings/custom-daily-brief/) | Builds a role-tuned morning brief as a dated Markdown document covering emails that need replies, today's calendar with conflicts flagged, chat mentions and upcoming deadlines, in the section order set by a preset (project manager, executive assistant, IT admin, sales or custom) read from an editable config. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/custom-daily-brief.zip) |
-
-### Dashboards Microapps
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Project dashboard builder](skills/dashboards-microapps/project-dashboard-builder/) | Builds a self-contained single-file HTML project dashboard (status banner, milestones table, risks heat list, decisions log, links) from the project tracker files the user attaches, pastes or holds in configured knowledge sources, and returns the complete HTML source in chat ready to save as dashboard-project-date.html. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/project-dashboard-builder.zip) |
-
-### Data Analytics
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Data dictionary builder](skills/data-analytics/data-dictionary-builder/) | Builds a DRAFT data dictionary from a schema export, table definition, sample rows or a partial existing dictionary: one row per field with the name as stated, type as stated or observed, meaning quoted from the documentation supplied, owner, allowed values, and UNKNOWN wherever no source defines the field, plus a gap list for the data owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/data-dictionary-builder.zip) |
-| [Data quality issue log](skills/data-analytics/data-quality-issue-log/) | Turns reported data problems (messages, tickets, meeting notes, complaints) into one DRAFT issue log: one row per issue with the symptom as reported, dataset and fields named, reproduction steps, affected reports, first seen date, reporters, a suggested owner, and blank severity, root cause and status cells for the owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/data-quality-issue-log.zip) |
-| [Dataset insight pack](skills/data-analytics/dataset-insight-pack/) | Reads one spreadsheet, CSV export or pasted table together with the user's question and drafts an insight pack: a data profile, observations cited to named columns and values and framed as leads, caveats, and suggested charts and follow-up analyses. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/dataset-insight-pack.zip) |
-| [KPI definition sheet](skills/data-analytics/kpi-definition-sheet/) | Turns a list of KPIs or metrics into a DRAFT definition sheet: one row per KPI with the name as stated, formula quoted from a source, source system, owner, refresh cadence, unit, filters and known caveats, with UNKNOWN in every cell no source fills and a gap list grouped by data owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/kpi-definition-sheet.zip) |
-
-### Data Privacy
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Document de-identification pass](skills/data-privacy/document-deidentification-pass/) | Proposes redactions of personal identifiers in pasted text or an attached document (names, contact details, identification and account numbers, dates that identify, quasi-identifiers) and returns a DRAFT redacted copy with consistent placeholder tokens plus a redaction table stating what was replaced, where and why, with a confidence level and a blank reviewer decision per row. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/document-deidentification-pass.zip) |
-| [DPIA draft pack](skills/data-privacy/dpia-draft-pack/) | Reads a project or processing description and returns a DRAFT data protection impact assessment pack: processing description, necessity and proportionality questions, a risk table with blank rating cells, mitigations to consider and open questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/dpia-draft-pack.zip) |
-
-### Email Inbox
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Inbox triage](skills/email-inbox/inbox-triage/) | Sorts a personal inbox backlog into five buckets (needs-reply-today, needs-reply-this-week, waiting-on-others, FYI, noise), writes DRAFT reply text for the messages that need an answer (up to 10 per run), and returns a dated triage report as one Markdown document. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/inbox-triage.zip) |
-
-### Engineering Document Control
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Interface register builder](skills/engineering-document-control/interface-register-builder/) | Builds a DRAFT interface register between disciplines or parties from meeting notes, action lists and drawings or document lists: one row per interface with the requesting and providing party, the information needed, the related document number, the need-by date with its source, the status as minuted and a quoted source, plus UNKNOWN and questions where the notes are silent. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/interface-register-builder.zip) |
-| [Management of change intake](skills/engineering-document-control/management-of-change-intake/) | Prepares a DRAFT management-of-change intake record from a change description (email, meeting note, marked-up drawing or request form): what changes from what to what and where, the identifiers named, the candidate affected documents matched against the register, the disciplines to consult with the reason for each, and the numbered questions reviewers must answer, with UNKNOWN wherever the description is silent. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/management-of-change-intake.zip) |
-| [Master document register check](skills/engineering-document-control/master-document-register-check/) | Checks a master document register extract for gaps and returns a DRAFT question list for document control: missing or out-of-sequence revisions, overdue or slipping deliverables, numbering that breaks the project convention, duplicates and incomplete rows, each with row, test and quoted evidence. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/master-document-register-check.zip) |
-| [Transmittal drafter](skills/engineering-document-control/transmittal-drafter/) | Drafts a document transmittal (header, one line per document with revision and purpose of issue, distribution with action required, blank acknowledgement block) from a document list and the project's transmittal template, with UNKNOWN for anything not stated and questions for document control. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/transmittal-drafter.zip) |
-
-### Engineering Pfd To Pid
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Instrumentation and control enrichment](skills/engineering-pfd-to-pid/instrumentation-and-control-enrichment/) | Proposes the instrumentation and control content a P&ID adds to an accepted PFD process model: instruments drawn carried over as facts, measurement points and control loops the control philosophy requires, tag structure per the project instrument numbering procedure, system interfaces, and alarms, interlocks, trips and fail actions as quoted. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/instrumentation-and-control-enrichment.zip) |
-| [PFD intake and extraction](skills/engineering-pfd-to-pid/pfd-intake-and-extraction/) | Reads a process flow diagram (image, PDF or native export) with its job header and returns a provenance-tagged extraction register: equipment, streams, tags, connectivity, instruments already shown, notes and legends, connectivity findings and an explicit UNKNOWN list, then holds at gate G1. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/pfd-intake-and-extraction.zip) |
-| [P&ID tool readiness mapping](skills/engineering-pfd-to-pid/pid-tool-readiness-mapping/) | Maps every proposed P&ID object from an accepted enrichment draft to the generic family, catalogue class and required attributes the project's intelligent P&ID authoring tool would need, as a readiness table with UNKNOWN wherever the project catalogue extract is not provided, plus connectivity readiness per line and a numbered list of import blockers. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/pid-tool-readiness-mapping.zip) |
-| [Piping enrichment](skills/engineering-pfd-to-pid/piping-enrichment/) | Proposes the piping content a P&ID adds to an accepted PFD process model: line inventory with off-page continuity and required ancillary lines, line identification elements per the project line numbering procedure, connection items at nozzles matched to a quoted schedule, per quoted standards, specification break questions and observations. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/piping-enrichment.zip) |
-| [Process model check](skills/engineering-pfd-to-pid/process-model-check/) | Checks an extracted PFD register as a process model and returns findings and unknowns only: connectivity closure, stream numbering, presence of design conditions, equipment duty text, phase and service labels, package and off-sheet scope, boundaries, operating cases, and agreement between the drawing and attached process documents, then holds at gate G2. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/process-model-check.zip) |
-| [Process safety flags](skills/engineering-pfd-to-pid/process-safety-flags/) | Flags where a P&ID draft raises a process safety question and points to the candidate evidence an engineer would review (HAZOP register, relief study, SIL assessment, isolation philosophy), as questions and quoted passages with UNKNOWN for missing documents, plus safety functions, relief devices and isolation requirements carried over as stated. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/process-safety-flags.zip) |
-| [Tagging and numbering](skills/engineering-pfd-to-pid/tagging-and-numbering/) | Proposes tag and number structures for the new lines and instruments in a P&ID draft according to the project's numbering procedures, checks every tag extracted from the PFD against the quoted procedure format, and lists cross-section identifier mismatches and the registry checks a human must run. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/tagging-and-numbering.zip) |
-| [Validation and review package](skills/engineering-pfd-to-pid/validation-and-review-package/) | Runs twice in a PFD to P&ID job. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/validation-and-review-package.zip) |
-
-### Executive
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Architecture decision record](skills/executive/architecture-decision-record/) | Drafts an architecture or design decision record (ADR) from the discussion notes, design review minutes, chat threads and diagram descriptions the user provides: context, decision drivers, options considered with arguments as stated, the decision as the group worded it, consequences and a review date, with every factual claim tagged evidenced, asserted or UNKNOWN so unsupported claims are marked for the author to substantiate. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/architecture-decision-record.zip) |
-| [Board paper skeleton](skills/executive/board-paper-skeleton/) | Builds a DRAFT board paper skeleton from the sponsor's inputs: purpose, recommendation as the sponsor states it, options including do nothing, risks, financials exactly as provided, authority to decide and the decision sought, with every claim tagged evidenced, asserted or UNKNOWN so the sponsor sees what still needs support. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/board-paper-skeleton.zip) |
-| [Decision memo builder](skills/executive/decision-memo-builder/) | Turns one decision discussion (meeting transcript, chat thread, email chain or notes) into a DRAFT one-page decision memo: the decision as stated, status, options considered, evidence cited, dissent recorded verbatim, owner, effective date and review date, with UNKNOWN for anything the discussion did not settle. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/decision-memo-builder.zip) |
-| [Executive briefing pack](skills/executive/executive-briefing-pack/) | Prepares a DRAFT leadership-meeting briefing pack from the reports, meeting notes, emails and dashboard exports the user provides: one headline, metrics exactly as stated with period and source, decisions the meeting must take, risks as reported, talking points with anticipated questions, a source reference on every line and UNKNOWN where the material is silent. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/executive-briefing-pack.zip) |
-
-### Executive Review
-
-| Skill | What it does | Download |
-|---|---|---|
-| [CBO Reviewer](skills/executive-review/cbo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Business Officer archetype, covering commercial model, partnerships, deal structure, market positioning, strategic fit and opportunity cost, and returns a DRAFT review with a verdict, findings that cite the exact passage, commercial risks and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cbo-reviewer.zip) |
-| [CDO Reviewer](skills/executive-review/cdo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Data Officer archetype and returns a DRAFT review in the chat with a verdict, findings that cite the exact passage, data and AI governance risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cdo-reviewer.zip) |
-| [CFO Reviewer](skills/executive-review/cfo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Financial Officer archetype and returns a DRAFT review in the chat with a verdict, findings that cite the exact passage, finance risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cfo-reviewer.zip) |
-| [CHRO Reviewer](skills/executive-review/chro-reviewer/) | Reviews a proposal, business case, deck, plan or restructuring paper in character as a Chief Human Resources Officer archetype and returns a DRAFT review with a verdict, findings that cite the exact passage, people and organisation risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/chro-reviewer.zip) |
-| [CISO Reviewer](skills/executive-review/ciso-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Information Security Officer archetype and returns a DRAFT review with a verdict, findings cited to specific passages, security and compliance risks and the five interrogation questions a real CISO would ask. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/ciso-reviewer.zip) |
-| [CMO Reviewer](skills/executive-review/cmo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Marketing Officer archetype and returns a DRAFT review in the chat with a verdict, findings cited to specific passages, marketing risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cmo-reviewer.zip) |
-| [COO Reviewer](skills/executive-review/coo-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Operating Officer archetype and returns a DRAFT review in the chat with a verdict, findings cited to specific sections, delivery and operational risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/coo-reviewer.zip) |
-| [CPO Reviewer](skills/executive-review/cpo-reviewer/) | Reviews a proposal, business case, deck or product plan in character as a Chief Product Officer archetype and returns a DRAFT review in the chat with a verdict, findings that cite the exact passage, product and adoption risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cpo-reviewer.zip) |
-| [CRO Reviewer](skills/executive-review/cro-reviewer/) | Reviews a proposal, business case, deck, pricing plan, go-to-market plan or forecast in character as a Chief Revenue Officer archetype and returns a DRAFT review in the chat with a verdict, findings cited to exact passages, revenue risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cro-reviewer.zip) |
-| [CTO Reviewer](skills/executive-review/cto-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Chief Technology Officer archetype and returns a DRAFT review in the chat with a verdict, findings cited to the exact passage, technology risks (architecture, build versus buy, vendor lock-in, security of design, engineering capacity), what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cto-reviewer.zip) |
-| [Customer Advocate Reviewer](skills/executive-review/customer-advocate-reviewer/) | Reviews a proposal, business case, deck or plan in character as a Customer Advocate archetype, the seat for paying customers not in the room, and returns a DRAFT review in the chat with a verdict, findings that cite the exact passage, customer-side risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/customer-advocate-reviewer.zip) |
-| [Frontline Sceptic Reviewer](skills/executive-review/frontline-skeptic-reviewer/) | Reviews a proposal, business case, deck or rollout plan in character as a Frontline Sceptic archetype, the experienced staff member who will live with the change, and returns a DRAFT review in the chat with a verdict, findings that cite the exact passage, adoption risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/frontline-skeptic-reviewer.zip) |
-| [General Counsel Reviewer](skills/executive-review/general-counsel-reviewer/) | Reviews a proposal, business case, deck, plan or contract summary in character as a General Counsel archetype and returns a DRAFT review in the chat with a verdict, findings that cite the exact passage or clause, legal risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/general-counsel-reviewer.zip) |
-| [Investor Reviewer](skills/executive-review/investor-reviewer/) | Reviews a proposal, business case, deck or plan in character as an Investor archetype and returns a DRAFT review in the chat with a verdict whose conditions read as terms, findings that cite the exact passage, capital-allocation risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/investor-reviewer.zip) |
-| [Procurement Reviewer](skills/executive-review/procurement-reviewer/) | Reviews a proposal, business case, deck or vendor contract in character as a Head of Procurement archetype and returns a DRAFT review in the chat with a verdict, findings that cite the exact passage or clause, commercial risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/procurement-reviewer.zip) |
-| [Works Council Reviewer](skills/executive-review/works-council-reviewer/) | Reviews a proposal, business case, deck or rollout plan in character as a Works Council Representative archetype and returns a DRAFT review in the chat with a verdict, findings that cite the exact passage, employee-impact risks, what would change the verdict and five interrogation questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/works-council-reviewer.zip) |
-
-### Finance
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Budget variance explainer](skills/finance/budget-variance-explainer/) | Turns an actuals-versus-budget extract (spreadsheet, export or pasted table) into a DRAFT variance table with absolute and percentage variances, favourable or adverse marking and a ranking by size, then drafts plain-language driver hypotheses for each material variance as questions to verify with a named owner, never as asserted causes. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/budget-variance-explainer.zip) |
-| [Capex request pack](skills/finance/capex-request-pack/) | Assembles a DRAFT capital expenditure request pack from the requester's inputs: business need, options including do nothing, costs exactly as provided, benefits as stated, risks, assumptions, budget status and the approvals route read from the organisation's own delegation of authority, with UNKNOWN for every missing figure, date or name. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/capex-request-pack.zip) |
-| [Cash forecast assumptions sheet](skills/finance/cash-forecast-assumptions-sheet/) | Reads a cash forecast (spreadsheet, model export, pasted table or the narrative that accompanies it) and returns a DRAFT assumptions sheet: every assumption the forecast rests on, stated or implied by the figures, with its value as read, its location in the model, the cash lines it drives, its stated source or "not stated", the evidence that would test it, an owner, and one neutral challenge question, so a reviewer can work through the assumptions one by one. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/cash-forecast-assumptions-sheet.zip) |
-| [Expense policy precheck](skills/finance/expense-policy-precheck/) | Pre-checks one expense claim or travel plan, line by line, against the expense or travel policy the user supplies, and returns a DRAFT precheck sheet: the policy clause matched to each line, the limit quoted as the policy states it, whether the amount sits within, at or outside that limit, missing receipts, pre-approvals or justifications, and neutral questions for the approver and the claimant, with UNKNOWN wherever the policy or the claim is silent. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/expense-policy-precheck.zip) |
-| [Invoice exception review](skills/finance/invoice-exception-review/) | Reads an accounts payable exception list (mismatches, possible duplicates, missing or exhausted purchase orders, missing receipts, vendor or bank detail differences) with any invoice, purchase order and receipt data supplied, and returns a DRAFT action sheet: per line, the exception as stated, the facts as read, the difference where both sides exist, one proposed next action for the accounts payable clerk to perform, who or what it needs, and a draft query, with UNKNOWN wherever the data is silent. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/invoice-exception-review.zip) |
-| [Month-end close checklist](skills/finance/month-end-close-checklist/) | Builds a DRAFT month-end, quarter-end or year-end close checklist and status table for a finance team from the close calendar, the open items list and last month's close issues that the user attaches, pastes or the agent can reach, marks every task on time, due, late, at risk or blocked, and flags dependency chains and repeat issues. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/month-end-close-checklist.zip) |
-
-### Hr People
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Change communication plan](skills/hr-people/change-communication-plan/) | Builds a DRAFT change-communication plan from a change description: audience map, key messages per audience traced to the description, channels, sequence with dates or day offsets, owners, feedback loop and open questions, plus drafts of the first messages for the sponsor to approve. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/change-communication-plan.zip) |
-| [Exit interview synthesis](skills/hr-people/exit-interview-synthesis/) | Synthesises exit interview notes or leaver survey responses into a DRAFT themed report: coded themes with record counts and shares, anonymised verbatim evidence, breakdowns by broad group only for groups that meet a minimum group size, referred items and open questions for the people team, without naming or identifying any individual. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/exit-interview-synthesis.zip) |
-| [Impact log builder](skills/hr-people/impact-log-builder/) | Builds and maintains a DRAFT impact log from notes, messages, status updates and completed work: one row per outcome with its evidence and evidence level, date, who benefited and the source it traces to, plus a gap list of outcomes that still lack evidence, structured so a later review, appraisal or promotion case can draw on it. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/impact-log-builder.zip) |
-| [Interview scorecard builder](skills/hr-people/interview-scorecard-builder/) | Builds a DRAFT structured interview scorecard from a job description: five to eight competencies traced to it, past-behaviour and situational evidence questions with probes, four-level rating anchors written as observable behaviours, a blank scoring sheet, a panel plan and the items the hiring manager must confirm. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/interview-scorecard-builder.zip) |
-| [Job description drafter](skills/hr-people/job-description-drafter/) | Drafts a DRAFT job description from a role brief, team context and the organisation's own template, in inclusive plain language, with every requirement traced to its source, unconfirmed fields marked TBC and a numbered list of items the hiring manager must confirm before posting. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/job-description-drafter.zip) |
-| [Onboarding plan builder](skills/hr-people/onboarding-plan-builder/) | Produces a DRAFT 30-60-90 day onboarding plan for a new hire from the role, the team context and the systems list: phase outcomes traced to the role, activities with a named owner and due window, an access and equipment request table, learning items, manager checkpoints and the items the manager must confirm. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/onboarding-plan-builder.zip) |
-| [Performance review drafter](skills/hr-people/performance-review-drafter/) | Drafts a DRAFT self-assessment, peer feedback note or manager review narrative from the evidence the writer supplies (goals, examples, metrics, notes), in the review template where given: every sentence tied to a numbered evidence item, unsupported claims removed and logged, and a gaps list to complete before submitting. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/performance-review-drafter.zip) |
-| [Policy change briefing](skills/hr-people/policy-change-briefing/) | Compares a changed HR policy with the version it replaces and drafts a clause-by-clause change log, a plain-language DRAFT employee briefing, a manager FAQ answered only from the policy text with clause references, and a list of open questions the people team must settle before release. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/policy-change-briefing.zip) |
-| [Policy question answerer](skills/hr-people/policy-question-answerer/) | Answers an employee's or manager's HR policy question strictly from the policy documents the user supplies or the agent can reach as knowledge: a DRAFT answer that quotes the governing clause with its document, version and clause reference, lists the conditions and exceptions the text states, returns UNKNOWN where the documents are silent and names the role to ask. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/policy-question-answerer.zip) |
-
-### It Operations
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Access review pack](skills/it-operations/access-review-pack/) | Turns an access export (accounts, entitlements, grant and last-used dates per system) into a draft access review pack, one section per system owner: who has what, since when, anomalies to confirm and the decision each line needs, with a blank column for the owner's decision. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/access-review-pack.zip) |
-| [Change request pack](skills/it-operations/change-request-pack/) | Prepares a change request pack (description and justification, scope, schedule, implementation plan, risk as stated, rollback, test evidence as provided, communications, approvals route) from an engineer's notes, ticket or pull request description, with UNKNOWN for anything not provided and a question list for the engineer. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/change-request-pack.zip) |
-| [Incident postmortem drafter](skills/it-operations/incident-postmortem-drafter/) | Drafts a blameless incident postmortem (summary, impact, timeline, detection and response, contributing factors as candidates for review, action items) from an incident channel export, ticket notes and any alert or change records, with UNKNOWN for every fact the inputs do not contain. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/incident-postmortem-drafter.zip) |
-| [Knowledge article drafter](skills/it-operations/knowledge-article-drafter/) | Drafts one knowledge article or known-error article from a resolved incident or ticket thread: symptoms as reported, environment, cause exactly as the resolver stated it, resolution steps as performed, workaround with its limits, verification, things tried without effect, related records, keywords and proposed metadata, every statement traced to a ticket note or marked UNKNOWN, with a redaction log and a question list for the knowledge owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/knowledge-article-drafter.zip) |
-| [Knowledge base hygiene review](skills/it-operations/knowledge-base-hygiene-review/) | Reviews a set of knowledge files or a knowledge base listing and returns a draft hygiene table, one row per file: duplication signals with the matching file, staleness signals, conflicts between files on the same topic with both passages quoted, missing or unverified owners, and one proposed action per file (Keep, Update, Merge into, Retire, Assign owner, Confirm with owner) for the owner to decide. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/knowledge-base-hygiene-review.zip) |
-| [Runbook drafter](skills/it-operations/runbook-drafter/) | Turns an engineer's notes, a ticket history or a chat thread into a draft step-by-step runbook with preconditions, stop conditions, numbered steps with checks, verification, rollback and escalation, for the team to validate before use. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/runbook-drafter.zip) |
-| [Service catalogue entry](skills/it-operations/service-catalogue-entry/) | Drafts one service catalogue entry (description, scope in and out, owners and support groups, service levels exactly as provided, request path, dependencies, charging, lifecycle) from the service team's notes, questionnaire answers or existing documents, with UNKNOWN and a question list for every field the inputs do not cover. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/service-catalogue-entry.zip) |
-| [SharePoint review sweeper](skills/it-operations/sharepoint-review-sweeper/) | Sweeps a SharePoint library listing (an export or a listing the agent can reach, with file name, link, review-date column and owner column) for documents past their review date and returns a dated DRAFT review sweep report (Overdue, Due soon, No review date, Summary) plus one ready-to-paste reminder per document owner for the user to send. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/sharepoint-review-sweeper.zip) |
-| [Software request review](skills/it-operations/software-request-review/) | Reviews one employee software request (tool, purpose, users, data handled, cost, urgency) against the approved-tools list and the policies the user provides and returns a draft review for the reviewer: match state on the list with the row quoted, approved tools the list itself describes as covering the same need, policy clauses that bear on the request with quoted text, questions for the requester and the reviewer, and one suggested decision with its basis. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/software-request-review.zip) |
-
-### Learning Development
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Course outline builder](skills/learning-development/course-outline-builder/) | Builds a DRAFT course outline from a training need and audience: learning objectives with an observable verb, condition and standard, modules in a stated order with a duration basis and sources, activities and an assessment plan aligned objective by objective, and a coverage table showing what each objective still lacks. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/course-outline-builder.zip) |
-| [Training needs synthesis](skills/learning-development/training-needs-synthesis/) | Synthesises training survey responses and manager notes into a DRAFT training needs report by role: coded needs with record counts per role (n of N), the evidence type behind each count, anonymised quotes cited to record codes, disagreements between what staff report and what managers observe, gaps where a role is under-represented or a required skill has no evidence, and follow-up questions to settle before any course is designed. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/training-needs-synthesis.zip) |
-| [Training quiz builder](skills/learning-development/training-quiz-builder/) | Builds a DRAFT quiz from the training content the user supplies (slide deck, manual, e-learning script, session transcript, procedure): numbered questions with the correct answer, distractors drawn from the content itself, an explanation quoting the source passage with its location, a difficulty tag (Recall, Apply, Analyse) with its basis, and a coverage table showing which sections and objectives each question tests and which are left uncovered. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/training-quiz-builder.zip) |
-
-### Legal Contracts
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Clause comparison table](skills/legal-contracts/clause-comparison-table/) | Compares one clause (liability, termination, confidentiality or any other) across several contracts, templates or successive versions and returns a DRAFT comparison table: verbatim clause text per document, the clause split into elements with every difference from the baseline highlighted and categorised, and neutral questions for counsel. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/clause-comparison-table.zip) |
-| [Contract review pack](skills/legal-contracts/contract-review-pack/) | Abstracts one contract into a key-terms table with clause references, compares each term against the user's playbook of standard positions, and returns a DRAFT contract review pack: deviations and issues, open questions and a reviewer checklist. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/contract-review-pack.zip) |
-| [NDA triage](skills/legal-contracts/nda-triage/) | Triages an incoming non-disclosure agreement against the organisation's written standard NDA positions and returns a DRAFT triage pack: a clause-by-clause deviations table with a severity band, a suggested response per clause quoted from the positions document, open questions and a governing-law flag, all for counsel to decide. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/nda-triage.zip) |
-| [Regulatory change impact note](skills/legal-contracts/regulatory-change-impact-note/) | Turns the text of a regulatory change (new regulation, amendment, rule, guidance or standard revision) into a DRAFT impact note: what changed against the prior text where supplied, who is affected as the text scopes it, an obligations table with dates and owners to confirm, and open interpretation questions for legal. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/regulatory-change-impact-note.zip) |
-
-### Marketing Communications
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Announcement drafter](skills/marketing-communications/announcement-drafter/) | Drafts one internal or external announcement (email, intranet post, town hall script, customer notice or press statement) in the organisation's voice from the facts, audience, sender and style guide the user provides, with a fact trace, reader-questions check, pre-send checks and an approvals checklist left blank for the named approvers. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/announcement-drafter.zip) |
-| [Campaign brief builder](skills/marketing-communications/campaign-brief-builder/) | Turns a campaign idea, its objectives and the supporting notes (audience material, offer facts, budget and dates, channel list) into one DRAFT one-page campaign brief: objectives, audience, one single-minded message with sourced proof points, channels and timeline, success measures with baselines, mandatories, risks and numbered open questions for the campaign owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/campaign-brief-builder.zip) |
-| [Case study drafter](skills/marketing-communications/case-study-drafter/) | Drafts one anonymised DRAFT case study (situation, approach, outcome as evidenced, optional lessons) from engagement notes, status reports, closing reports, emails and metrics extracts the user supplies, with a fact trace to the notes, an evidence grade on every result, quotes only where the user supplied them with speaker role and permission, an anonymisation log and a confidentiality checklist that must be completed before publication. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/case-study-drafter.zip) |
-| [Communication pre-test panel](skills/marketing-communications/communication-pretest-panel/) | Pre-tests one message (email, announcement, intranet post, town hall script, customer notice or slide) against two to six role personas the user supplies and returns a DRAFT panel report: each persona's likely first reaction, objections, unanswered questions, misreadings and what they would do next, every point tied to the passage that triggers it, plus suggested edits that add no fact the message does not already hold. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/communication-pretest-panel.zip) |
-| [Content calendar planner](skills/marketing-communications/content-calendar-planner/) | Builds a DRAFT content calendar for a stated period from the themes, channels, cadence rules, fixed dates and owners the user provides: one dated row per planned item with theme, channel, format, working title, owner, status and source, plus a cadence check with its arithmetic, theme balance, owner load and the slots left open. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/content-calendar-planner.zip) |
-| [FAQ builder](skills/marketing-communications/faq-builder/) | Turns a set of questions (form exports, helpdesk logs, meeting Q and A, chat threads, a plain list) plus the source documents the user supplies into a DRAFT FAQ grouped by theme: every answer quoted or paraphrased from a named source with a reference, verbatim quotes for dates, figures, eligibility and obligations, UNKNOWN where the sources are silent, a source register with precedence, a conflicts table and a routing list of unanswered questions to owners. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/faq-builder.zip) |
-| [Internal newsletter drafter](skills/marketing-communications/internal-newsletter-drafter/) | Drafts one issue of an internal newsletter from the items the user provides (notes, messages, snippets, meeting outputs, contributor submissions): a running order with the reason for each position, a factual headline and one paragraph per item with its source line, one call to action per item with date and route, two subject-line options, an item register accounting for every item supplied, and a list of items that need an owner's confirmation before send. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/internal-newsletter-drafter.zip) |
-| [Message house builder](skills/marketing-communications/message-house-builder/) | Builds one DRAFT message house for a product, service, programme or initiative from the source material the user provides: an umbrella statement, two to four pillars and graded proof points under each, with every proof point that lacks a source flagged, a claim sensitivity table, an audience coverage check and open questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/message-house-builder.zip) |
-
-### Meetings
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Meeting minutes writer](skills/meetings/meeting-minutes-writer/) | Turns one meeting transcript, recording recap or set of raw notes into concise DRAFT minutes returned in the chat as a single Markdown document: header metadata, attendance and apologies, agenda items each with a short neutral summary and outcome, numbered decisions with an owner, numbered action items with owner and due date, open questions, carried-over actions and the next-meeting line, every entry backed by a short verbatim source fragment and every missing fact marked UNKNOWN. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/meeting-minutes-writer.zip) |
-| [Meeting prep one-pager](skills/meetings/meeting-prep-onepager/) | Builds a one-page meeting preparation brief from the calendar invite, recent mail threads with the attendees, chat messages and shared files: purpose, what each attendee likely wants, open threads, key files, talking points and risks. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/meeting-prep-onepager.zip) |
-| [Transcript to actions](skills/meetings/transcript-to-actions/) | Turns one meeting transcript or recap into a DRAFT action-items document (decisions, owned and dated action items with verbatim source quotes, open questions), a task list ready for the user to enter into their task tracker, and one DRAFT follow-up email per action owner, all returned in the chat for the user to store, create or send. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/transcript-to-actions.zip) |
-
-### Meta Skills
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Agent evaluation plan](skills/meta-skills/agent-evaluation-plan/) | Designs a pre-launch evaluation plan for a declarative agent from its instructions text, skills, capabilities, knowledge sources and sample requests: a behaviour contract of testable statements quoted from the text, test prompts by scenario family and tier with setup, expected behaviour, pass and fail criteria and red flags, a red-flag catalogue, a blank scoring sheet, a coverage table and a go or no-go checklist the owner completes and decides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/agent-evaluation-plan.zip) |
-| [Agent instructions drafter](skills/meta-skills/agent-instructions-drafter/) | Drafts the instructions field of a declarative agent that orchestrates a set of custom skills, under a character cap (default 8,000), from the skills' names and descriptions: role and scope, one routing rule per skill, workflow order, gates written as workflow holds, global rules, output format and what the agent never does. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/agent-instructions-drafter.zip) |
-| [Agent instructions red team](skills/meta-skills/agent-instructions-red-team/) | Reviews the instructions text and skills of a declarative agent, with its stated capabilities, knowledge sources and audience, for prompt-injection exposure, data-leakage paths, over-broad permissions and missing refusals, and returns an attack-surface map, a findings table with severity, quoted evidence and attack path, one pasteable fix per finding, a probe pack the owner can run and a refusal-coverage table. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/agent-instructions-red-team.zip) |
-| [No-delete guardrail](skills/meta-skills/no-delete-guardrail/) | Applies a change-safety review to any requested file, mail or calendar change: lists every create, modify, move, rename, archive or delete before proposing it, marks destructive items as requiring the user's typed confirmation, proposes versioned file names instead of overwrites, declines to draft bulk destructive operations, and drafts a change journal entry for the user to keep. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/no-delete-guardrail.zip) |
-| [Skill file reviewer](skills/meta-skills/skill-file-reviewer/) | Reviews one SKILL.md against the format rules and returns a findings table: strict YAML front matter with exactly name and description, name equal to the folder, description as the trigger, the eight-heading skeleton, capability-neutral wording, safety boundaries. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/skill-file-reviewer.zip) |
-| [Skills backup keeper](skills/meta-skills/skills-backup-keeper/) | Prepares the contents of a dated backup of a custom skills folder and drafts a session journal entry, both for the user to save, so work can be resumed after a crash, a context loss or a skills wipe. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/skills-backup-keeper.zip) |
-
-### Operations
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Request intake triage](skills/operations/request-intake-triage/) | Turns plain-language requests (emails, chat messages, form submissions, meeting asks, voicemail or call notes) into one intake record per request (what is asked, who asks and for whom, urgency as evidenced, category, suggested owner, missing information with draft clarifying questions) and a triage table sorted for the operations lead to act on. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/request-intake-triage.zip) |
-| [SOP drafter](skills/operations/sop-drafter/) | Turns process notes, a walkthrough or interview transcript, a transcript of a meeting recording or a stale existing procedure into a draft standard operating procedure: purpose and trigger, scope, definitions, roles with a RACI table, numbered steps with the check that closes each one, records produced, controls as stated, and open questions for the process owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/sop-drafter.zip) |
-
-### Procurement
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Contract renewal radar](skills/procurement/contract-renewal-radar/) | Reads a contract list (spreadsheet, CSV or pasted table) and returns a DRAFT renewal radar: each active contract's end date, notice deadline with its arithmetic, days remaining, renewal type, owner and the decision it needs as options, sorted by urgency, with owner action lists and a deadline calendar. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/contract-renewal-radar.zip) |
-| [Purchase order anomaly review](skills/procurement/purchase-order-anomaly-review/) | Reads a purchase order extract (spreadsheet, CSV or pasted table) and returns a DRAFT question sheet for the buyer: possible split orders, round amounts, amounts just under an approval threshold, first-seen or near-duplicate vendors, duplicate orders and missing or self approvals, each a neutral question naming the PO numbers, never a finding. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/purchase-order-anomaly-review.zip) |
-| [RFP comparison pack](skills/procurement/rfp-comparison-pack/) | Reads two or more supplier, bid or tender responses against a requirements list and returns a DRAFT comparison pack: a requirement-by-supplier matrix, gaps per supplier, clarification questions and neutral observations, for an evaluation panel. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/rfp-comparison-pack.zip) |
-| [RFP requirements pack](skills/procurement/rfp-requirements-pack/) | Turns a business need and its constraints into a DRAFT RFP requirements pack: traced functional and non-functional requirements with priorities, mandatory gates, evaluation criteria with weights left to the business owner, and fact-seeking supplier questions. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/rfp-requirements-pack.zip) |
-| [Supplier evaluation matrix](skills/procurement/supplier-evaluation-matrix/) | Builds a DRAFT weighted supplier evaluation matrix from supplier responses and the panel's agreed criteria, weights and scale: a provisional score per cell with the quoted evidence and anchor behind it, a register of every missing or partial answer, and calibration and sensitivity flags. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/supplier-evaluation-matrix.zip) |
-
-### Product Management
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Product requirements draft](skills/product-management/product-requirements-draft/) | Produces a DRAFT product requirements document from the discovery notes, interview summaries, support themes, analytics notes and stakeholder messages the user provides: problem statement, target users, goals with measures as stated, numbered requirements each with a testable acceptance criterion, non-goals, constraints, dependencies and open questions, with every statement tagged evidenced, assumed or UNKNOWN so each assumption is visible for the product owner to confirm. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/product-requirements-draft.zip) |
-| [Release notes writer](skills/product-management/release-notes-writer/) | Turns a list of merged changes, closed work items or commit messages the user provides into DRAFT release notes under the version heading and date the user supplies, grouped as features, fixes and other, in the organisation's tone from the style guide or prior notes given, with every entry traced to its source item, breaking changes and required actions flagged first, and internal-only items held back for the release owner to confirm. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/release-notes-writer.zip) |
-| [User personas builder](skills/product-management/user-personas-builder/) | Builds DRAFT user personas from the research notes, interview summaries, survey free text and support themes the user provides: for each persona the goals, pains, jobs to be done, context of use, quotes exactly as supplied with their participant codes, and the evidence count behind every attribute, with names, demographics and any detail no participant stated left UNKNOWN rather than invented. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/user-personas-builder.zip) |
-
-### Project Management
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Lessons learned synthesis](skills/project-management/lessons-learned-synthesis/) | Synthesises retrospective notes, closing reports and post-implementation reviews into a DRAFT lessons-learned document: themed lessons with source counts, anonymised quoted evidence graded by strength, repeats against a prior register, contradictions, and a recommended owner with a stated basis for each follow-up. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/lessons-learned-synthesis.zip) |
-| [Project status tracker](skills/project-management/project-status-tracker/) | Maintains four living project files (overview and progress log, decision log, RAID log, links) from the mail, channel posts, documents and meeting notes the user attaches or the agent can reach, returns each touched file complete in the chat for the user to save, and builds a weekly DRAFT status report from those files. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/project-status-tracker.zip) |
-| [RAID log review](skills/project-management/raid-log-review/) | Reviews a RAID log (risks, assumptions, issues, dependencies) line by line and returns a DRAFT review pack: which entries are stale, overdue, duplicated, ownerless, incomplete or misfiled, why, and a proposed update per line as current text against proposed text with the decision the project manager must take. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/raid-log-review.zip) |
-| [Schedule slip explainer](skills/project-management/schedule-slip-explainer/) | Turns a schedule extract (milestone list or planning tool export) and the period's status notes into a DRAFT plain-language slip explanation: which milestones and activities slipped and by how many working days, arithmetic shown, why per the notes as verbatim fragments with source and date, what each slip pushes next per the extract, and the decision each slip needs framed as a question with the options the notes propose and the owner the governance documents name, every missing fact marked UNKNOWN. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/schedule-slip-explainer.zip) |
-| [Sprint review summary](skills/project-management/sprint-review-summary/) | Summarises one sprint from the board export, sprint report and review or stand-up notes the user provides into a one-page DRAFT sprint review summary: the sprint goal as written, items delivered, items not delivered with the reasons the sources state, carry-over, impediments, metrics exactly as given, and numbered questions for the retrospective, every row referenced to a work item or note fragment and every missing fact marked UNKNOWN. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/sprint-review-summary.zip) |
-| [Stakeholder map builder](skills/project-management/stakeholder-map-builder/) | Builds a DRAFT stakeholder map for one project from the charter, organisation chart, RACI, governance terms, steering minutes, meeting notes and messages the user provides: a stakeholder register, interest and influence ratings each with its stated basis, stance as evidenced by a verbatim fragment with source and date, gaps, and a proposed engagement plan per stakeholder, every line traced to a source and every missing fact marked UNKNOWN. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/stakeholder-map-builder.zip) |
-
-### Quality Audit
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Audit prep pack](skills/quality-audit/audit-prep-pack/) | Prepares a DRAFT internal audit pack from the audit plan: scope as stated, criteria with clauses quoted from the documents provided, document requests per auditee with due dates, open interview questions per process and role, previous findings to follow up and a readiness checklist. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/audit-prep-pack.zip) |
-| [Corrective action tracker](skills/quality-audit/corrective-action-tracker/) | Turns corrective and preventive actions from NCRs, audit reports, action forms, minutes or a tracker into one DRAFT tracker: action as stated, source, owner, due date, evidence expected and status, with flags for overdue, unowned, undated, stale and closed-without-evidence items and one question per flag. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/corrective-action-tracker.zip) |
-| [Nonconformance report drafter](skills/quality-audit/nonconformance-report-drafter/) | Drafts a nonconformance report from inspection notes, test results and the governing specification or procedure: what was observed, where, the evidence with references, the requirement cited quoted verbatim with the departure from it, and containment proposals for the quality lead to decide. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/nonconformance-report-drafter.zip) |
-
-### Reporting Analysis
-
-| Skill | What it does | Download |
-|---|---|---|
-| [KPI weekly report writer](skills/reporting-analysis/kpi-weekly-report-writer/) | Writes a DRAFT weekly KPI report from the figures the user pastes or attaches (this week, last week, optionally target and earlier weeks): a metrics table with change versus last week computed only from the stated figures, plain-language notes per metric, and numbered questions on every figure that moved more than the agreed threshold, crossed its target or broke its run. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/kpi-weekly-report-writer.zip) |
-| [News Monitor Digest](skills/reporting-analysis/news-monitor-digest/) | Sweeps a named list of news sources and blogs for items relevant to the user's role and returns a dated digest of 5 to 8 items, each with a one-line so-what, a source URL and a publication date, as a Markdown document or a ready-to-paste email. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/news-monitor-digest.zip) |
-| [Report Attachment Analyser](skills/reporting-analysis/report-attachment-analyzer/) | Prepares the trend update for a recurring emailed report: identifies report emails not yet processed, extracts the configured metrics from their spreadsheet, CSV or PDF attachments, returns new rows for an append-only trends sheet and writes a DRAFT summary with period-on-period deltas and flagged anomalies. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/report-attachment-analyzer.zip) |
-
-### Risk Ethics Compliance
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Controls gap pack](skills/risk-ethics-compliance/controls-gap-pack/) | Produces a draft controls and gap pack from a requirement, regulation, standard or policy and the organisation's control descriptions: obligations broken out of the source text, the controls that appear to address each, apparent coverage, gaps, questions for control owners and actions to assess. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/controls-gap-pack.zip) |
-| [ESG report question pack](skills/risk-ethics-compliance/esg-report-question-pack/) | Turns sustainability or ESG reports the user provides into a DRAFT question pack for reviewers: every quantitative disclosure as stated with unit, period, boundary and page, year-over-year changes computed only from the stated figures with the arithmetic shown, targets with stated and computed progress, restatements and inconsistencies, gaps and specific questions to the report owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/esg-report-question-pack.zip) |
-| [Green claims review](skills/risk-ethics-compliance/green-claims-review/) | Reviews marketing, packaging, web or sustainability text against the environmental-claim rules the user supplies (house policy, regulator guidance extract, industry code) and returns a DRAFT claims review: every environmental claim quoted verbatim with location and family, the evidence the text or evidence pack offers for it with date and scope, the supplied rule passages that bear on each claim, observations as read, and separate question lists for legal and for marketing. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/green-claims-review.zip) |
-
-### Sales Bd
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Account plan builder](skills/sales-bd/account-plan-builder/) | Drafts an account plan from the CRM notes, emails, meeting notes and contracts the user provides: situation, stakeholder map, opportunities as recorded, risks, open commitments and proposed next actions, every line traced to a source and gaps marked UNKNOWN. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/account-plan-builder.zip) |
-| [Deal risk review](skills/sales-bd/deal-risk-review/) | Reviews one deal's notes and timeline (CRM opportunity record, activity log, emails, meeting notes, forecast entries) for risk signals such as a single contact thread, no identified budget owner, slipped or missing dates, silence after a proposal, an undefined decision process or a competitor named late, and returns a DRAFT risk register: each signal with the quoted evidence and its date, a severity on a stated scale, and one proposed next action with an owner role for the user to decide on. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/deal-risk-review.zip) |
-| [Discovery call prep](skills/sales-bd/discovery-call-prep/) | Prepares a discovery call brief from what the user has on a prospect (CRM record, inbound form, emails, notes, public material the user supplies): what is known with sources, gaps against the qualification dimensions, hypotheses to test, questions in priority order and what to listen for. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/discovery-call-prep.zip) |
-| [Estimate to SOW](skills/sales-bd/estimate-to-sow/) | Converts a priced estimate spreadsheet into a DRAFT statement of work populated from the user's own SOW template, after checking that line items, hours, rates, subtotals and the grand total add up. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/estimate-to-sow.zip) |
-| [Lead qualification scorer](skills/sales-bd/lead-qualification-scorer/) | Scores inbound leads against the qualification rubric the user supplies (criteria, scale, weights, thresholds and disqualifiers as given): one DRAFT scorecard per lead with the evidence quoted per criterion, UNKNOWN wherever the lead's information is missing, totals shown with and without the UNKNOWN criteria, a ranked list and a suggested next step such as a qualification call, a request for missing details, nurture or a courteous decline. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/lead-qualification-scorer.zip) |
-| [Proposal skeleton](skills/sales-bd/proposal-skeleton/) | Builds a DRAFT proposal skeleton from a discovery summary (call notes, discovery brief, CRM record, emails) and the organisation's own proposal template: every template section in order, pre-filled only where the discovery material supports it with the source beside each line, and every section still needing a human input marked HUMAN INPUT with the owner role and the question to answer. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/proposal-skeleton.zip) |
-| [RFP response drafter](skills/sales-bd/rfp-response-drafter/) | Drafts answers to the questions in a received RFP, RFQ or tender from the organisation's past responses, answer library, case studies, policies and other documents provided: one row per buyer question with a draft answer marked Reused, Adapted or Missing, its source and date, and a legal or pricing review flag on every answer touching terms, liability, warranties, insurance, data protection or price. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/rfp-response-drafter.zip) |
-
-### Security Grc
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Control evidence request pack](skills/security-grc/control-evidence-request-pack/) | Turns a control list and an audit scope into draft evidence requests grouped by control owner, each with the control as stated, the audit period, evidence examples (commonly requested) and a proposed due date derived from the fieldwork dates. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/control-evidence-request-pack.zip) |
-| [Data incident impact brief](skills/security-grc/data-incident-impact-brief/) | Prepares a DRAFT data incident impact brief from the incident notes and data inventory the user provides: the timeline as stated, systems involved matched to the inventory, data categories held and evidenced as involved, people and record counts potentially affected with the source and method behind every figure, third parties, notification questions for legal and the data protection officer, and every UNKNOWN with the evidence that would settle it. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/data-incident-impact-brief.zip) |
-| [Policy gap review](skills/security-grc/policy-gap-review/) | Compares one policy against one requirement set (standard, regulation, contract schedule or customer requirement) clause by clause and returns a draft gap review: each requirement element, the policy clause that appears to address it, an apparent match state, and every gap as a question with the clause reference on both sides. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/policy-gap-review.zip) |
-| [Risk register update](skills/security-grc/risk-register-update/) | Reads a risk register together with meeting notes and incident reports and returns a draft update pack: existing risks whose exposure, controls, ownership or status the sources say have changed, new risk candidates, closure candidates, and the one owner decision each item needs. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/risk-register-update.zip) |
-| [Vendor risk screening brief](skills/security-grc/vendor-risk-screening-brief/) | Prepares a DRAFT vendor risk screening brief from the material the user provides on one vendor (questionnaire answers, certificates, assurance reports, policies, contract extracts): per screening topic, what a document evidences with reference, date and scope, what is only asserted, what is missing or contradicted, certificate and report details as stated, and ready-to-send questions for the vendor and the internal owners. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/vendor-risk-screening-brief.zip) |
-| [Vendor security questionnaire prefill](skills/security-grc/vendor-security-questionnaire-prefill/) | Pre-fills a customer's or prospect's security or third-party risk questionnaire from the organisation's own answer sources (prior questionnaires, answer library, policies), returning one row per question with a draft answer marked Reused, Adapted, Missing or Routed, its source, date, scope match and owner, plus the Missing list by owner. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/vendor-security-questionnaire-prefill.zip) |
-
-### Trade Compliance
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Export review pack](skills/trade-compliance/export-review-pack/) | Reads one export transaction, order or shipment description and returns a DRAFT export review pack: parties to screen with a screening checklist, an item classification worksheet, a red-flag review, licence-determination questions and open items. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/export-review-pack.zip) |
-
-### Writing Communication
-
-| Skill | What it does | Download |
-|---|---|---|
-| [Branded deck builder](skills/writing-communication/branded-deck-builder/) | Builds a slide-by-slide presentation draft on the user's own slide template and checks every slide against written brand rules (colours with hex codes, fonts, logo placement, slide archetypes, tone, banned visuals), returning the approved outline, the DRAFT deck content and a compliance report as Markdown. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/branded-deck-builder.zip) |
-| [Claims evidence map](skills/writing-communication/claims-evidence-map/) | Builds an evidence map for one document, section or contested claim: every factual claim extracted verbatim and numbered, its supporting passage in the supplied sources or UNKNOWN, the strength of that support as evidenced, contradictions between sources, and the specific question or document that would close each gap, returned in the chat as Markdown tables for the author or reviewer. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/claims-evidence-map.zip) |
-| [Document accessibility check](skills/writing-communication/document-accessibility-check/) | Reviews the text and structure of a document, slide deck or web page against the accessibility rules the user supplies, or a default set covering heading structure, image alternative text, colour used as the only cue, link text, reading order, tables and language, and returns numbered findings with location, rule, severity and a ready-to-apply fix for the author, plus proposed alt text and a list of checks that need a tool or a person. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/document-accessibility-check.zip) |
-| [Weekly status update writer](skills/writing-communication/weekly-status-update-writer/) | Drafts one weekly status update or team status email (done, in progress, blocked, next, asks) from the notes, task lists, tracker exports and messages the user attaches, pastes or makes reachable, every bullet traced to a source and every gap marked UNKNOWN, returned in the chat as Markdown for the user to review and send. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/weekly-status-update-writer.zip) |
-| [Write like me](skills/writing-communication/write-like-me/) | Builds a personal voice profile from roughly 90 days of the user's own sent messages and meeting speech, then drafts emails and documents that match how the user actually writes, returning the profile and every draft as Markdown for the user to keep, paste or send themselves. | [zip](https://github.com/kesslernity/awesome-copilot-agent-skills/raw/main/dist/zips/write-like-me.zip) |
-<!-- directory:end -->
+**Same library on other platforms:** [AWS Quick, 136 skills](https://github.com/kesslernity/awesome-aws-quick-skills?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=sibling_aws) · [Mistral Vibe, 137 skills](https://github.com/kesslernity/awesome-mistral-vibe-skills?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=sibling_mistral)
 
 ## Questions
 
 - [FAQ](FAQ.md): licences, the preview, the eight-skill limit, why an upload can fail, whether these work in Copilot Cowork.
 - [Setup guide](docs/SETUP-GUIDE.md): the same three steps with screenshots-level detail, a troubleshooting table, and a section for admins and developers (limits, the Agents Toolkit, governance).
+- [Background and setup details](docs/details.md): the preview requirements, what to do without Frontier access, and a dated note on what broke at launch.
 - [Contributing](CONTRIBUTING.md): how to add a skill.
 
 ## Licence
