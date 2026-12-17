@@ -27,6 +27,8 @@ That is the whole installation. Up to eight skills fit in one agent.
 
 **New to Copilot?** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_free) is a free, printable page on how to ask Copilot for what you want.
 
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+
 ## Or build a ready-made agent from a pack
 
 A pack is a set of up to eight skills that work together on one job, with the agent's instructions written for you. Download the bundle, then follow the four steps on the pack's page: paste the instructions, upload the zips, add the suggested opening prompts, and try the test prompts.
@@ -391,8 +393,6 @@ Paid. I am the author and the seller; these are commercial products with their o
 **Which one first:** the Design Guide ($19) if you write agents, the Hardening Baseline if you own the tenant.
 
 Prices as listed on 6 December 2026; the store page is authoritative.
-
-**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
 
 **Same library on other platforms:** [AWS Quick, 136 skills](https://github.com/kesslernity/awesome-aws-quick-skills?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=sibling_aws) · [Mistral Vibe, 137 skills](https://github.com/kesslernity/awesome-mistral-vibe-skills?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=sibling_mistral)
 
