@@ -27,7 +27,7 @@ That is the whole installation. Up to eight skills fit in one agent.
 
 **New to Copilot?** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_free) is a free, printable page on how to ask Copilot for what you want.
 
-**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates.
 
 ## Or build a ready-made agent from a pack
 
@@ -394,10 +394,10 @@ Free, no email needed:
 
 Paid. I am the author and the seller; these are commercial products with their own terms, separate from this repository's licence:
 
-- [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo/BLOCK12?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_design_guide), $19: twelve patterns for an agent's Instructions field. Code BLOCK12, 15% off until 31 December 2026: $16.15.
-- [Copilot Agent Pack, Vol. 1](https://store.kesslernity.com/l/copilot-agent-pack-vol-1/AGENTVOL1?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_agent_pack), $29: finished agents with their instructions, tests and rollout notes. Code AGENTVOL1, 15% off until 31 December 2026: $24.65.
-- [Securing Agents in Microsoft 365 Copilot](https://store.kesslernity.com/l/copilotagentsecurity/AGENTSEC?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_agent_security), $69, or the [team edition](https://store.kesslernity.com/l/copilotagentsecurityteam?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_agent_security_team), $97: a control-by-control verification kit for declarative agents. Code AGENTSEC on the $69 edition, 15% off until 31 December 2026: $58.65.
-- [Copilot Hardening Baseline](https://store.kesslernity.com/l/copilot-hardening-baseline/HARDEN26?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_baseline), $199: 176 tenant settings checks, each mapped to MITRE ATLAS (collection 2026.08) and the CIS Microsoft 365 Foundations Benchmark v7.0.0. Mapped to, not certified by. Code HARDEN26, 15% off until 31 December 2026: $169.15.
+- [Agent Instruction Block Design Guide](https://store.kesslernity.com/l/eyeauo?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_design_guide), $19: twelve patterns for an agent's Instructions field.
+- [Copilot Agent Pack, Vol. 1](https://store.kesslernity.com/l/copilot-agent-pack-vol-1?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_agent_pack), $29: finished agents with their instructions, tests and rollout notes.
+- [Securing Agents in Microsoft 365 Copilot](https://store.kesslernity.com/l/copilotagentsecurity?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_agent_security), $69, or the [team edition](https://store.kesslernity.com/l/copilotagentsecurityteam?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_agent_security_team), $97: a control-by-control verification kit for declarative agents.
+- [Copilot Hardening Baseline](https://store.kesslernity.com/l/copilot-hardening-baseline?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_baseline), $199: 176 tenant settings checks, each mapped to MITRE ATLAS (collection 2026.08) and the CIS Microsoft 365 Foundations Benchmark v7.0.0. Mapped to, not certified by.
 - [M365 Copilot Deployment Kit](https://www.kesslernity.com/kit?utm_source=github&utm_medium=readme&utm_campaign=agent_skills_repo&utm_content=paid_kit), $97: the rollout kit for the deployment lead.
 
 **Which one first:** the Design Guide ($19) if you write agents, the Hardening Baseline if you own the tenant.
